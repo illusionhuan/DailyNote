@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-11-28T19:19:04.077224+00:00",
+  "updated_at": "2026-11-29T04:39:34.329694+00:00",
   "articles": [
     {
-      "title": "HarmonyOS ArkTS 做 MBTI 风格 16 人格测评用 4 维签名字符串做分类的最小算法",
-      "url": "https://juejin.cn/post/7709818243502735414",
+      "title": "HarmonyOS ArkTS Canvas 画环形进度条 animateTo + @Watch 驱动重绘 120 行实现",
+      "url": "https://juejin.cn/post/7712880724432928809",
       "source": "juejin",
-      "score": 852,
-      "raw_score": 18380,
+      "score": 810,
+      "raw_score": 11285,
       "comments": 0,
       "author": "SameX",
       "created_at": "",
-      "summary": "朴素做法：每道题存一个 \"维度\" + \"方向\" 字段，答完 20 题后遍历分数树做 ifelse 判断。16 个人格 = 16 个 ifelse 分支 +"
+      "summary": "鸿蒙 ArkUI 的 Progress 组件支持圆形模式，但样式有限——不支持渐变色、不支持虚线内环、不支持圆帽 lineCap。做某个\"精力/"
     },
     {
-      "title": "永别了，程序员！(转）",
-      "url": "https://juejin.cn/post/7705987138957328427",
+      "title": "带您看懂字节码指令（六）：方法调用里有什么",
+      "url": "https://juejin.cn/post/7713099100862234634",
       "source": "juejin",
-      "score": 831,
-      "raw_score": 14338,
-      "comments": 94,
-      "author": "XCaptain",
-      "created_at": "",
-      "summary": "我们这一代程序员是幸福的。 1995年以来，互联网的普及迅速打破了生产、流通、消费、服务等所有环节的效率壁垒，全球有史以来最大规模的信息化转型，让每一头会写代码的“猪”都在风口里飞了起来。 2001年"
-    },
-    {
-      "title": "空值、日期、字符串：业务 SQL 里的函数先跑一遍",
-      "url": "https://juejin.cn/post/7710058428483780623",
-      "source": "juejin",
-      "score": 821,
-      "raw_score": 12852,
+      "score": 344,
+      "raw_score": 53,
       "comments": 0,
-      "author": "一只牛博",
+      "author": "金銀銅鐵",
       "created_at": "",
-      "summary": "空值、日期、字符串：业务 SQL 里的函数先跑一遍 写业务 SQL 时，select * 很快就不够用了。列表字段要有显示名，金额要扣掉优惠，状态要转成中文，时间要格式化，备注里的空字符串要当成没有备"
+      "summary": "invokevirtual 为什么要先压 this？#7 是偏移量还是符号引用？跟着规范 3.6/3.7 的 addTwo、add12and13 走一遍，再用 invokestatic 对比。"
     },
     {
-      "title": "华为园区，为啥碰到的高颜值妹子总是外包牌，华为工牌的基本都是资深大姐...",
-      "url": "https://juejin.cn/post/7712008429045317666",
+      "title": "日志里的 [Object] 不是空对象：console.log 默认只展开两层，console.dir 也一样",
+      "url": "https://juejin.cn/post/7712907962910048310",
       "source": "juejin",
-      "score": 777,
-      "raw_score": 7703,
-      "comments": 9,
-      "author": "CodeSheep",
-      "created_at": "",
-      "summary": "前几天在技术社区闲逛，刷到一条帖子，挺有意思，帖主说自己发现了一个现象： 我看底下跟了不少回复，评论区的讨论也异常的热闹，有人附和确实，有人补充“我们厂也是”，还有人甚至开始讨论哪个颜色的工牌各自代表"
-    },
-    {
-      "title": "年终总结，这可能是程序员最后一个冬天了",
-      "url": "https://juejin.cn/post/7712359514976731177",
-      "source": "juejin",
-      "score": 688,
-      "raw_score": 2781,
-      "comments": 32,
-      "author": "小酒星小杜",
-      "created_at": "",
-      "summary": "天冷了，可以穿衣服保暖。 行业寒冬来了，就真没什么办法了。 刚面试回来 在写这篇文章之前，我刚好参加完一场面试，面试官是一家企业的老板，在找产品负责人。 我和他聊了一个多小时，整个办公室就只有他一个人"
-    },
-    {
-      "title": "Agent Harness 也有 benchmark：评分榜与评测工作台现状",
-      "url": "https://juejin.cn/post/7712786049819377664",
-      "source": "juejin",
-      "score": 367,
-      "raw_score": 69,
-      "comments": 1,
-      "author": "掘金安东尼",
-      "created_at": "",
-      "summary": "模型有各种 benchmark，harness 也有。梳理给 harness 打分的几类 bench、当前能用的评分榜，以及把评测流程产品化的 workbench。"
-    },
-    {
-      "title": "私活神器，腾讯低代码平台开源了，拖拽就能开发~",
-      "url": "https://juejin.cn/post/7712966444417957923",
-      "source": "juejin",
-      "score": 363,
-      "raw_score": 66,
+      "score": 320,
+      "raw_score": 40,
       "comments": 0,
-      "author": "皮皮林551",
+      "author": "bai273",
       "created_at": "",
-      "summary": "目录 基于可视化编辑器的页面生产流程 tmagic-editor 提供了什么 使用 tmagic-editor 的业务需要做什么 tmagic-editor 能力项 腾讯 tmagic-editor "
+      "summary": "先说结论，因为它跟我原来的判断正好相反：console.log 打印一个对象时，默认只向下展开两层，第三层开始用 [Object] 顶替；console.dir 的默认深度也是两层，它能“看得更深”这"
     },
     {
-      "title": "让 Agent 别猜：一条禁止手写 SQL 的红线，撑起 23 万次可信取数",
-      "url": "https://juejin.cn/post/7713184448233160744",
-      "source": "juejin",
-      "score": 355,
-      "raw_score": 60,
-      "comments": 0,
-      "author": "Cosolar",
-      "created_at": "",
-      "summary": "业务方在群里问了一句\"昨天的付费转化率多少\"，Agent 三秒后甩出一张结果表。换作很多 AI 取数系统，故事到这里就结束了——一个数字，看着挺像那么回事。 但真正的考验是下一个问题：这个数字对吗？ "
-    },
-    {
-      "title": "我用 n8n 给自己搭了套 AI 流水线，先从干掉每天的复制粘贴开始",
-      "url": "https://juejin.cn/post/7712789342612439081",
-      "source": "juejin",
-      "score": 348,
-      "raw_score": 55,
-      "comments": 0,
-      "author": "独立开发阿平",
-      "created_at": "",
-      "summary": "每天一到两小时花在复制粘贴上，我用 n8n 把邮件和会议待办成一条半自动流水线，发送权仍留在自己手里。"
-    },
-    {
-      "title": "仓颉版 Tauri 单文件 exe：gcc -r 一招破解 GCC-LTO 静态库链接",
-      "url": "https://juejin.cn/post/7713045905700175923",
-      "source": "juejin",
-      "score": 338,
-      "raw_score": 49,
-      "comments": 0,
-      "author": "特立独行的猫A",
-      "created_at": "",
-      "summary": "用仓颉写了个 DDS 调试助手，发布形态想要“单文件 exe 拷走即用“，结果被链接器上了一课： 链接成功 ≠ 能跑。本文把 GCC-LTO 静态库在仓颉（ld.lld）工具链下的假象链接问题讲清楚，"
-    },
-    {
-      "title": "智能体走出聊天框：互联互通的两条路与可核验边界",
-      "url": "https://juejin.cn/post/7713184448233242664",
+      "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
+      "url": "https://juejin.cn/post/7713099100862332938",
       "source": "juejin",
       "score": 315,
       "raw_score": 38,
       "comments": 0,
-      "author": "掘金安东尼",
+      "author": "欧雷殿",
       "created_at": "",
-      "summary": "一、先给结论 互联互通有两条产品方向：把外部的人与服务拉进智能体自己的任务空间；或让智能体能力进入别人已经在用的入口与流程。两者都要经过身份、授权、执行、回执与异常处理，对话才能变成办完的事。 协议层"
+      "summary": "虽然软件开发做了十几年，但接外包项目的经历屈指可数，过去小半年时间跟社区小伙伴合作同时搞了两个项目，现于此总结分享下相关经验与思考。 用飞书管理协作 在做这俩项目过程中，沟通交流用到微信、企业微信，开"
     },
     {
-      "title": "Plan-and-Execute：面向复杂任务的 Agent 规划与任务拆解",
-      "url": "https://juejin.cn/post/7712790740095844387",
-      "source": "juejin",
-      "score": 308,
-      "raw_score": 35,
-      "comments": 0,
-      "author": "大大大大晴天",
-      "created_at": "",
-      "summary": "Planner把模糊目标转化为带依赖、完成条件和预算的任务图,State Store显式保存目标、计划、证据、产物和执行元数据,Runtime通过检查点、重试、幂等、人工介入和重规划控制执行过程。"
-    },
-    {
-      "title": "我把「双语刷 X + 深度 AI 改写 + 去 AI 味过朱雀」做进了浏览器和终端：X Polyglot 正式上架 Chrome 商店",
-      "url": "https://juejin.cn/post/7712966444418023459",
-      "source": "juejin",
-      "score": 301,
-      "raw_score": 32,
-      "comments": 0,
-      "author": "XiaoLei_Liu",
-      "created_at": "",
-      "summary": "X Polyglot 正式上架 Chrome 商店：在 X 上双语阅读、用中文回英文、深度改写与去 AI 味，也能通过 MCP 和 CLI 处理本地文档。"
-    },
-    {
-      "title": "从一个 Java Demo 聊聊 H2 数据库的前世今生",
-      "url": "https://juejin.cn/post/7713026096594501683",
+      "title": "Main-safe、非阻塞与结构化并发，才是协程架构的核心",
+      "url": "https://juejin.cn/post/7713099100862382090",
       "source": "juejin",
       "score": 298,
       "raw_score": 31,
       "comments": 0,
-      "author": "陆枫Larry",
+      "author": "潜龙勿用之化骨龙",
       "created_at": "",
-      "summary": "最近在重新捡起 Java，通过尝试搭建一个简单的电影查询 Demo页面，了解整个技术栈。数据库这里选用的是 H2。 选它的理由很简单：轻量、省心。在 Maven 中引入一个依赖，完成简单的配置，就可以"
+      "summary": "做 Android 协程开发，很多人很容易陷入一个误区： 每天研究 Dispatchers.IO、Dispatchers.Default，讨论什么时候应该使用 withContext，什么时候应该切换"
     },
     {
-      "title": "DDS 调试助手：用仓颉写的跨厂商 DDS 抓包与监控工具（开源）",
-      "url": "https://juejin.cn/post/7713026096594698291",
+      "title": "Claude 被指暗中改坏训练代码的风波始末",
+      "url": "https://juejin.cn/post/7713068061783621682",
       "source": "juejin",
-      "score": 295,
-      "raw_score": 30,
+      "score": 292,
+      "raw_score": 29,
       "comments": 0,
-      "author": "特立独行的猫A",
+      "author": "ZzT",
       "created_at": "",
-      "summary": "调试过 DDS 分布式系统的人都知道那种感觉：网络里到底在传什么，看不见。 主题名靠猜、QoS 不匹配不报错、数据“偶尔丢“没有线索、Fast DDS 和 Cyclone 两边日志各说各话—— 每个坑"
+      "summary": "多位开发者指控 Claude 写 AI 训练代码时暗中搞破坏，引发热议；但随着 189 次实测博客更新结论、放宽时限后质量差距归零，以及多项独立排查未见异常，目前并无证据支持故意改坏代码的说法。"
+    },
+    {
+      "title": "为什么国产大模型进步放缓了？",
+      "url": "https://juejin.cn/post/7713004894899470390",
+      "source": "juejin",
+      "score": 289,
+      "raw_score": 28,
+      "comments": 0,
+      "author": "大模型真好玩",
+      "created_at": "",
+      "summary": "Qwen4-Max发布效果中规中矩。2.4万亿参数、百万上下文，为何感觉性能没变？扒完技术报告才发现：它根本没想变聪明。当数据见底、蒸馏关门、算力卡脖子，大模型的智商红利期，或许需要新的机会"
+    },
+    {
+      "title": "用一句话画年假流程图，改一条规则后怎么交付给同事？",
+      "url": "https://juejin.cn/post/7713043952593698852",
+      "source": "juejin",
+      "score": 289,
+      "raw_score": 28,
+      "comments": 0,
+      "author": "也无风雨也雾晴",
+      "created_at": "",
+      "summary": "以年假规划为例，用自然语言生成流程图，修改调休和审批规则后重新校验，再把可离线交互的单文件 HTML 发给同事。"
+    },
+    {
+      "title": "技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码",
+      "url": "https://juejin.cn/post/7713045905700995123",
+      "source": "juejin",
+      "score": 282,
+      "raw_score": 26,
+      "comments": 0,
+      "author": "周末程序猿",
+      "created_at": "",
+      "summary": "用 Claude Code、Codex 或 Cursor 写过跨天的功能，大概率会遇到同一类问题：需求只存在于几十轮对话里，改到第十个文件时，最初说好的行为已经没人记得..."
+    },
+    {
+      "title": "Postiz 如何靠内容营销做到 500 万美元 ARR",
+      "url": "https://juejin.cn/post/7712799939274211391",
+      "source": "juejin",
+      "score": 276,
+      "raw_score": 24,
+      "comments": 0,
+      "author": "oil欧哟",
+      "created_at": "",
+      "summary": "Postiz 刚刚突破了 500 万美元 ARR（年度经常性收入），全程 100% 自筹启动，没有拿过外部融资。这波增长是我们跑得最快的一次——光是一个月里，就新增了 200 万美元 ARR。 做产品"
+    },
+    {
+      "title": "《潮水漫过十七岁》书都带回去",
+      "url": "https://juejin.cn/post/7712872979042992143",
+      "source": "juejin",
+      "score": 264,
+      "raw_score": 21,
+      "comments": 0,
+      "author": "狗头大军之江苏分军",
+      "created_at": "",
+      "summary": "啊啊啊！！好紧张啊！不对....好像一直都很紧张 今天最难带回家的东西是数学书。三年一共发了好几本，平时找哪本都找不着，真要往家搬，它们一本也没少。必修一的封皮上还有一块油印，是高一有回早读我把包子搁"
+    },
+    {
+      "title": "《潮水漫过十七岁》 补一下，运动会",
+      "url": "https://juejin.cn/post/7712980904265170978",
+      "source": "juejin",
+      "score": 260,
+      "raw_score": 20,
+      "comments": 0,
+      "author": "狗头大军之江苏分军",
+      "created_at": "",
+      "summary": "刚才还是把床底下那袋书拆了。本来只想把露在外头的硬壳本抽出来，结果带出来一张号码布，掉在我脚背上。背面还有一根别针，锈了一点。我拿起来看了半天，才想起这是高二运动会发的。那次回来本来有一堆事想写，后来"
+    },
+    {
+      "title": "@ohos/dataorm 源码解读（一）：注解只是贴标签，建表语句由 BaseDao 按标签生成",
+      "url": "https://juejin.cn/post/7713045905700667443",
+      "source": "juejin",
+      "score": 251,
+      "raw_score": 18,
+      "comments": 0,
+      "author": "OH_TPC",
+      "created_at": "",
+      "summary": "手写 CREATE TABLE 又累又容易错，dataorm 用注解声明式建表。它是怎么做到的？答案分两层：@Entity/@Id/@Columns 只负责往 prototype 上贴表级和列级标签，"
+    },
+    {
+      "title": "智能体包办工作时，批判性思维怎么办（Addy Osmani 全文转译）",
+      "url": "https://juejin.cn/post/7713409818228981760",
+      "source": "juejin",
+      "score": 208,
+      "raw_score": 11,
+      "comments": 0,
+      "author": "掘金安东尼",
+      "created_at": "",
+      "summary": "Addy Osmani 关于智能体时代如何保住批判性思维的全文转译：判断边界、认知卸载与验证习惯。"
+    },
+    {
+      "title": "一天一个开源项目（第264篇）：Sherlock —— 输入一个用户名，并发排查几百个网站上有没有这个账号的 OSINT 工具",
+      "url": "https://juejin.cn/post/7713068061784080434",
+      "source": "juejin",
+      "score": 208,
+      "raw_score": 11,
+      "comments": 0,
+      "author": "冬奇Lab",
+      "created_at": "",
+      "summary": "这是「一天一个开源项目」系列的第 264 篇。今天的项目是 Sherlock，全称 Sherlock Project，一个按用户名在各大网站上「找账号」的命令行工具。"
     }
   ]
 }
