@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-11-29T04:39:34.329694+00:00",
+  "updated_at": "2026-11-29T19:42:25.362058+00:00",
   "articles": [
     {
       "title": "HarmonyOS ArkTS Canvas 画环形进度条 animateTo + @Watch 驱动重绘 120 行实现",
       "url": "https://juejin.cn/post/7712880724432928809",
       "source": "juejin",
-      "score": 810,
-      "raw_score": 11285,
+      "score": 852,
+      "raw_score": 18205,
       "comments": 0,
       "author": "SameX",
       "created_at": "",
       "summary": "鸿蒙 ArkUI 的 Progress 组件支持圆形模式，但样式有限——不支持渐变色、不支持虚线内环、不支持圆帽 lineCap。做某个\"精力/"
     },
     {
-      "title": "带您看懂字节码指令（六）：方法调用里有什么",
-      "url": "https://juejin.cn/post/7713099100862234634",
+      "title": "华为园区，为啥碰到的高颜值妹子总是外包牌，华为工牌的基本都是资深大姐...",
+      "url": "https://juejin.cn/post/7712008429045317666",
       "source": "juejin",
-      "score": 344,
-      "raw_score": 53,
-      "comments": 0,
-      "author": "金銀銅鐵",
+      "score": 782,
+      "raw_score": 8184,
+      "comments": 9,
+      "author": "CodeSheep",
       "created_at": "",
-      "summary": "invokevirtual 为什么要先压 this？#7 是偏移量还是符号引用？跟着规范 3.6/3.7 的 addTwo、add12and13 走一遍，再用 invokestatic 对比。"
+      "summary": "前几天在技术社区闲逛，刷到一条帖子，挺有意思，帖主说自己发现了一个现象： 我看底下跟了不少回复，评论区的讨论也异常的热闹，有人附和确实，有人补充“我们厂也是”，还有人甚至开始讨论哪个颜色的工牌各自代表"
     },
     {
-      "title": "日志里的 [Object] 不是空对象：console.log 默认只展开两层，console.dir 也一样",
-      "url": "https://juejin.cn/post/7712907962910048310",
+      "title": "Google 官方这个开源项目推荐给大家",
+      "url": "https://juejin.cn/post/7713119725757087771",
+      "source": "juejin",
+      "score": 393,
+      "raw_score": 93,
+      "comments": 0,
+      "author": "stormzhangV",
+      "created_at": "",
+      "summary": "推荐 Google 官方开源项目 DemoLab，核心含 21 行深度调研指南 deep-research 与反 AI 味前端规范，附 Antigravity 专属安装方法。"
+    },
+    {
+      "title": "别再截图贴报错了，让 AI 自己打开 Chrome 查 bug",
+      "url": "https://juejin.cn/post/7713201438893948969",
+      "source": "juejin",
+      "score": 365,
+      "raw_score": 67,
+      "comments": 0,
+      "author": "BruceVan",
+      "created_at": "",
+      "summary": "让 AI 自己开 Chrome：看控制台、抓请求、跑 Lighthouse，三个真实案例实测 Chrome DevTools MCP"
+    },
+    {
+      "title": "用惯了 Claude Code，我给 Antigravity CLI 换上了 Claude Code 的界面（开源）",
+      "url": "https://juejin.cn/post/7713195892995637258",
+      "source": "juejin",
+      "score": 357,
+      "raw_score": 61,
+      "comments": 0,
+      "author": "JasonWuuu",
+      "created_at": "",
+      "summary": "开源命令行工具 ccish：通过 ACP 启动 Google Antigravity CLI，用 Claude Code 的终端界面渲染会话。介绍效果、用法，以及协议归一化、界面实测与分层测试。"
+    },
+    {
+      "title": "Nginx 故障案例库：16 张卡的现象、证据、根因与防复发",
+      "url": "https://juejin.cn/post/7713056559132524559",
+      "source": "juejin",
+      "score": 341,
+      "raw_score": 51,
+      "comments": 0,
+      "author": "知行砚",
+      "created_at": "",
+      "summary": "1. 先跑起来（5 分钟实验） 两张最便宜的卡——413 与 rewrite 死循环——一个容器、三条请求就能当场立案： 命令 预期输出（实测） 对应卡 2 MB POST → /x upload=4"
+    },
+    {
+      "title": "WorkBuddy 使用指南：技能、专家、连接器",
+      "url": "https://juejin.cn/post/7713156703869190179",
+      "source": "juejin",
+      "score": 330,
+      "raw_score": 45,
+      "comments": 0,
+      "author": "知行砚",
+      "created_at": "",
+      "summary": "用 AI 工作台时，最容易犯的错误是：一遇到「做不到」，就冲动地去装技能、专家、连接器。结果装了一堆，问题依旧——因为装错了类型。 这篇给一套可复用的判断流程：先确认「是不是能力问题」，再决定「装哪一"
+    },
+    {
+      "title": "WorkBuddy 使用指南：上下文、记忆、检索与任务交接单",
+      "url": "https://juejin.cn/post/7713116528963371043",
       "source": "juejin",
       "score": 320,
       "raw_score": 40,
       "comments": 0,
-      "author": "bai273",
+      "author": "知行砚",
       "created_at": "",
-      "summary": "先说结论，因为它跟我原来的判断正好相反：console.log 打印一个对象时，默认只向下展开两层，第三层开始用 [Object] 顶替；console.dir 的默认深度也是两层，它能“看得更深”这"
+      "summary": "问题 很多人把一个对话当成一个「项目」，以为说过的、读过的，换个对话还会记得。结果换了新对话，AI「忘了」，你以为它坏了——其实是「上下文」的边界被误解了。 直接给结论：一个对话承载一次任务，不等于整"
     },
     {
-      "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
-      "url": "https://juejin.cn/post/7713099100862332938",
+      "title": "XXL-AI v1.8.0 发布｜AI应用开发平台（可观测、定时任务、长期记忆强化）",
+      "url": "https://juejin.cn/post/7713146616175165466",
       "source": "juejin",
-      "score": 315,
-      "raw_score": 38,
+      "score": 311,
+      "raw_score": 36,
       "comments": 0,
-      "author": "欧雷殿",
+      "author": "许雪里",
       "created_at": "",
-      "summary": "虽然软件开发做了十几年，但接外包项目的经历屈指可数，过去小半年时间跟社区小伙伴合作同时搞了两个项目，现于此总结分享下相关经验与思考。 用飞书管理协作 在做这俩项目过程中，沟通交流用到微信、企业微信，开"
+      "summary": "XXL-AI 是一个「云本结合」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用："
     },
     {
-      "title": "Main-safe、非阻塞与结构化并发，才是协程架构的核心",
-      "url": "https://juejin.cn/post/7713099100862382090",
+      "title": "Agent 的“手和脚”：工具接口如何做到安全、可靠与可治理",
+      "url": "https://juejin.cn/post/7713156703869321251",
+      "source": "juejin",
+      "score": 311,
+      "raw_score": 36,
+      "comments": 0,
+      "author": "大大大大晴天",
+      "created_at": "",
+      "summary": "Agent工具层连接概率性模型和确定性业务系统，模型负责提出动作，执行平台负责判断该动作是否允许、怎样执行以及失败后如何恢复；未来的Agent工具平台会接近“面向智能体的API管理和工作流控制平面”。"
+    },
+    {
+      "title": "我和 rust-anything：AI 时代，重写代码不再靠“信心“，而靠“证据“",
+      "url": "https://juejin.cn/post/7713510606993571875",
+      "source": "juejin",
+      "score": 308,
+      "raw_score": 35,
+      "comments": 0,
+      "author": "吴佳浩Alben",
+      "created_at": "",
+      "summary": "我和 rust-anything：AI 时代，重写代码不再靠\"信心\"，而靠\"证据\" 开篇｜如果 AI 一天能写几十万行代码，重构会变简单吗？ 先问一个问题： 如果未来 AI 可以一天生成几十万行代码，"
+    },
+    {
+      "title": "简化 Maven 项目依赖：优雅去除未使用 Jar 包",
+      "url": "https://juejin.cn/post/7713139284078018610",
+      "source": "juejin",
+      "score": 301,
+      "raw_score": 32,
+      "comments": 0,
+      "author": "皮皮林551",
+      "created_at": "",
+      "summary": "目录 一、为什么要做这件事？ 二、怎么做？ Used undeclared dependencies found Unused declared dependencies found 三、什么时候做？"
+    },
+    {
+      "title": ".NET 8 速成笔记 9:C# 项目常见场景(基础设施篇)",
+      "url": "https://juejin.cn/post/7713146616175034394",
       "source": "juejin",
       "score": 298,
       "raw_score": 31,
       "comments": 0,
-      "author": "潜龙勿用之化骨龙",
+      "author": "WATCHJOJO",
       "created_at": "",
-      "summary": "做 Android 协程开发，很多人很容易陷入一个误区： 每天研究 Dispatchers.IO、Dispatchers.Default，讨论什么时候应该使用 withContext，什么时候应该切换"
+      "summary": "配置、日志、JWT 认证、HttpClient、后台任务、缓存、CORS、健康检查、文件上传与取消令牌,.NET 8 基础设施场景实测。"
     },
     {
-      "title": "Claude 被指暗中改坏训练代码的风波始末",
-      "url": "https://juejin.cn/post/7713068061783621682",
+      "title": ".NET 8 速成笔记 1:用 VS Code 做 C# / .NET 开发",
+      "url": "https://juejin.cn/post/7713146616174886938",
       "source": "juejin",
       "score": 292,
       "raw_score": 29,
       "comments": 0,
-      "author": "ZzT",
+      "author": "WATCHJOJO",
       "created_at": "",
-      "summary": "多位开发者指控 Claude 写 AI 训练代码时暗中搞破坏，引发热议；但随着 189 次实测博客更新结论、放宽时限后质量差距归零，以及多项独立排查未见异常，目前并无证据支持故意改坏代码的说法。"
+      "summary": "手把手配置 VS Code 的 C#/.NET 开发环境:装扩展、用命令行或向导从零创建项目与解决方案、断点调试、测试面板和常用快捷键。"
     },
     {
-      "title": "为什么国产大模型进步放缓了？",
-      "url": "https://juejin.cn/post/7713004894899470390",
+      "title": ".NET 8 速成笔记 10:拿到公司的 C# 项目,怎么读、怎么改",
+      "url": "https://juejin.cn/post/7713250468327718922",
       "source": "juejin",
-      "score": 289,
-      "raw_score": 28,
+      "score": 292,
+      "raw_score": 29,
       "comments": 0,
-      "author": "大模型真好玩",
+      "author": "WATCHJOJO",
       "created_at": "",
-      "summary": "Qwen4-Max发布效果中规中矩。2.4万亿参数、百万上下文，为何感觉性能没变？扒完技术报告才发现：它根本没想变聪明。当数据见底、蒸馏关门、算力卡脖子，大模型的智商红利期，或许需要新的机会"
-    },
-    {
-      "title": "用一句话画年假流程图，改一条规则后怎么交付给同事？",
-      "url": "https://juejin.cn/post/7713043952593698852",
-      "source": "juejin",
-      "score": 289,
-      "raw_score": 28,
-      "comments": 0,
-      "author": "也无风雨也雾晴",
-      "created_at": "",
-      "summary": "以年假规划为例，用自然语言生成流程图，修改调休和审批规则后重新校验，再把可离线交互的单文件 HTML 发给同事。"
-    },
-    {
-      "title": "技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码",
-      "url": "https://juejin.cn/post/7713045905700995123",
-      "source": "juejin",
-      "score": 282,
-      "raw_score": 26,
-      "comments": 0,
-      "author": "周末程序猿",
-      "created_at": "",
-      "summary": "用 Claude Code、Codex 或 Cursor 写过跨天的功能，大概率会遇到同一类问题：需求只存在于几十轮对话里，改到第十个文件时，最初说好的行为已经没人记得..."
-    },
-    {
-      "title": "Postiz 如何靠内容营销做到 500 万美元 ARR",
-      "url": "https://juejin.cn/post/7712799939274211391",
-      "source": "juejin",
-      "score": 276,
-      "raw_score": 24,
-      "comments": 0,
-      "author": "oil欧哟",
-      "created_at": "",
-      "summary": "Postiz 刚刚突破了 500 万美元 ARR（年度经常性收入），全程 100% 自筹启动，没有拿过外部融资。这波增长是我们跑得最快的一次——光是一个月里，就新增了 200 万美元 ARR。 做产品"
-    },
-    {
-      "title": "《潮水漫过十七岁》书都带回去",
-      "url": "https://juejin.cn/post/7712872979042992143",
-      "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 0,
-      "author": "狗头大军之江苏分军",
-      "created_at": "",
-      "summary": "啊啊啊！！好紧张啊！不对....好像一直都很紧张 今天最难带回家的东西是数学书。三年一共发了好几本，平时找哪本都找不着，真要往家搬，它们一本也没少。必修一的封皮上还有一块油印，是高一有回早读我把包子搁"
-    },
-    {
-      "title": "《潮水漫过十七岁》 补一下，运动会",
-      "url": "https://juejin.cn/post/7712980904265170978",
-      "source": "juejin",
-      "score": 260,
-      "raw_score": 20,
-      "comments": 0,
-      "author": "狗头大军之江苏分军",
-      "created_at": "",
-      "summary": "刚才还是把床底下那袋书拆了。本来只想把露在外头的硬壳本抽出来，结果带出来一张号码布，掉在我脚背上。背面还有一根别针，锈了一点。我拿起来看了半天，才想起这是高二运动会发的。那次回来本来有一堆事想写，后来"
-    },
-    {
-      "title": "@ohos/dataorm 源码解读（一）：注解只是贴标签，建表语句由 BaseDao 按标签生成",
-      "url": "https://juejin.cn/post/7713045905700667443",
-      "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
-      "comments": 0,
-      "author": "OH_TPC",
-      "created_at": "",
-      "summary": "手写 CREATE TABLE 又累又容易错，dataorm 用注解声明式建表。它是怎么做到的？答案分两层：@Entity/@Id/@Columns 只负责往 prototype 上贴表级和列级标签，"
-    },
-    {
-      "title": "智能体包办工作时，批判性思维怎么办（Addy Osmani 全文转译）",
-      "url": "https://juejin.cn/post/7713409818228981760",
-      "source": "juejin",
-      "score": 208,
-      "raw_score": 11,
-      "comments": 0,
-      "author": "掘金安东尼",
-      "created_at": "",
-      "summary": "Addy Osmani 关于智能体时代如何保住批判性思维的全文转译：判断边界、认知卸载与验证习惯。"
-    },
-    {
-      "title": "一天一个开源项目（第264篇）：Sherlock —— 输入一个用户名，并发排查几百个网站上有没有这个账号的 OSINT 工具",
-      "url": "https://juejin.cn/post/7713068061784080434",
-      "source": "juejin",
-      "score": 208,
-      "raw_score": 11,
-      "comments": 0,
-      "author": "冬奇Lab",
-      "created_at": "",
-      "summary": "这是「一天一个开源项目」系列的第 264 篇。今天的项目是 Sherlock，全称 Sherlock Project，一个按用户名在各大网站上「找账号」的命令行工具。"
+      "summary": "拿到公司 C# 项目怎么读:阅读顺序、常见分层、第三方库速认(MediatR/AutoMapper 等)、加需求的标准路径与排错套路。"
     }
   ]
 }
