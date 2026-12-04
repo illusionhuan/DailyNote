@@ -1,159 +1,170 @@
 {
-  "updated_at": "2026-12-03T14:08:05.044198+00:00",
+  "updated_at": "2026-12-04T12:04:45.357687+00:00",
   "articles": [
     {
       "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
       "url": "https://juejin.cn/post/7714541774019067930",
       "source": "juejin",
-      "score": 708,
-      "raw_score": 3490,
+      "score": 760,
+      "raw_score": 6346,
       "comments": 0,
       "author": "一只牛博",
       "created_at": "",
       "summary": "之前我把 SenseNova U1.5 亲自部署到服务器上跑过一遍，网络和依赖都留下了一些经验。 SenseNova U1.6 上线后，我先把 Python 推理这条路线单独重新跑通"
     },
     {
-      "title": "阿里又来一王炸，QBot 能组团干活了",
-      "url": "https://juejin.cn/post/7715033963223334950",
+      "title": "MiniMaxM4不用试了，已经用不起了！",
+      "url": "https://juejin.cn/post/7715067232682770474",
       "source": "juejin",
-      "score": 375,
-      "raw_score": 75,
-      "comments": 0,
-      "author": "cxuanAI",
+      "score": 571,
+      "raw_score": 722,
+      "comments": 4,
+      "author": "甲维斯",
       "created_at": "",
-      "summary": "12 月 2 日，我听了一下阿里云 AI Coding 嘉年华「码上 2027」大会，重点听了 Qoder 产品线总裁丁宇的分享。 这次 Qoder 在研发能力上做了不小的升级，推出了 Forge 模"
+      "summary": "一夜之间，“凤雏”又牛逼起来了！ “好评如潮，股价大涨” 肯定又有一批人吹牛逼，一批人被带坑里了。 我其实本来是想安安静静搞创作去了。耐不住好奇心掏出了我那尘封已久布满灰尘的入门级年订阅账号，然后搞得"
     },
     {
-      "title": "2027 制药行业 ERP 系统架构选型笔记：从 GMP 合规追溯到动态 MCP 接入",
-      "url": "https://juejin.cn/post/7715034013349642280",
+      "title": "一线大厂的Git规范",
+      "url": "https://juejin.cn/post/7715284568966037554",
       "source": "juejin",
-      "score": 357,
-      "raw_score": 61,
+      "score": 404,
+      "raw_score": 105,
       "comments": 0,
-      "author": "ErpanOmer",
+      "author": "苏三说技术",
       "created_at": "",
-      "summary": "针对2027年制药业在GMP合规追溯、批次效价核算与智能体协同方面的转型需求，本文以中立行业观察视角对比万达宝（Multiable）、用友、金蝶及浪潮4家主流ERP厂商的核心特点、适用边界与动态MCP能力。"
+      "summary": "前言 最近有球友问：三哥，有没有好一点的Git规范，可以发我参考一下？ 今天这篇文章，我就把一线大厂都在用的Git规范从头到尾给你拆解一遍。 希望对你会有所帮助。 更多项目实战在Java突击队网：su"
     },
     {
-      "title": "AI 面试官筛前端简历，先出局的不是写代码慢的",
-      "url": "https://juejin.cn/post/7714917442400878632",
+      "title": "用 SolidJS 复刻 DeepSeek Chat —— 顺便把 ew-solid-ui 拷打了一遍",
+      "url": "https://juejin.cn/post/7715263486980440105",
+      "source": "juejin",
+      "score": 354,
+      "raw_score": 59,
+      "comments": 2,
+      "author": "夕水",
+      "created_at": "",
+      "summary": "一、起因 ew-solid-ui 到 0.0.9 的时候，文档写了，示例写了，单测也全绿，看起来一片祥和。但我心里清楚，这些东西说明不了太多问题：一个按钮一个页面，一个弹窗一个页面，一个下拉框再一个页"
+    },
+    {
+      "title": "Agent Harness 架构演进与核心设计原则：基于 Pi、OpenCode、Hermes、OpenClaw 的对比研究",
+      "url": "https://juejin.cn/post/7715269542658015266",
       "source": "juejin",
       "score": 352,
       "raw_score": 58,
       "comments": 0,
-      "author": "kyriewen",
+      "author": "Cosolar",
       "created_at": "",
-      "summary": "65.3% 的企业在校招中引入 AI 工具。我用同一个 AI 面试官筛了三份合成简历：包装型 86 分第一，八年老兵 75 分擦线，转行实干者 55 分淘汰。"
+      "summary": "LLM 本身，说穿了是一台\"文本进、文本出\"的机器：读 token，生成 token。它有一个很少被强调的性质——无状态。它不记得上一轮说了什么，也不会因为你多聊几句就改变自己。"
     },
     {
-      "title": "WorkBuddy 接入 Step 5，干活太爽了",
-      "url": "https://juejin.cn/post/7714936973630865434",
+      "title": "再见 Claude，国模 SOTA 模型来了",
+      "url": "https://juejin.cn/post/7715275686123438089",
       "source": "juejin",
-      "score": 332,
-      "raw_score": 46,
+      "score": 339,
+      "raw_score": 50,
       "comments": 0,
       "author": "cxuanAI",
       "created_at": "",
-      "summary": "这两天 Qoder 和 StepFun 官方也是公布了之前 Qoder 和 OpenCode 上的匿名模型 HungerG 的真实样貌，它就是 Step 5。 看到这个，怎么说呢，其实我是有点感慨的，"
+      "summary": "12 月 3 日晚上，MiniMax 发布了 M4 模型，这是一个 2.74 万亿参数、单 token 激活 660 亿参数、支持百万上下文，同时也是 MiniMax 家的最强模型。 这是唯一可以大规"
     },
     {
-      "title": "预算不多怎么做出完美的 AI 视频？",
-      "url": "https://juejin.cn/post/7714915147803967526",
+      "title": "抖音官方 CLI 上线：一句话搜同行爆款、扒文案，实测全记录",
+      "url": "https://juejin.cn/post/7715389914153533483",
+      "source": "juejin",
+      "score": 330,
+      "raw_score": 45,
+      "comments": 0,
+      "author": "孟健AI编程",
+      "created_at": "",
+      "summary": "抖音开放平台推出 douyin-open-cli 及配套 Skill。本文实测安装、鉴权、检索同行爆款视频、秒级提取文案流程，并梳理 --dry-run 与 --yes 等写操作安全机制。"
+    },
+    {
+      "title": "夯爆了，影视界的 Codex 来了！",
+      "url": "https://juejin.cn/post/7715272637536174131",
+      "source": "juejin",
+      "score": 326,
+      "raw_score": 43,
+      "comments": 0,
+      "author": "cxuanAI",
+      "created_at": "",
+      "summary": "前两天我刚测完 LibTV 手机端，聊的是怎么把地铁、开会、带娃这些碎片时间利用起来，掏出手机随手跑几条有意思的小短片。 但真坐回电脑前，开始正儿八经做一条几十上百个镜头的商业片、AI 影视或者复杂分"
+    },
+    {
+      "title": "深入理解 Spring @RefreshScope：从入门用法到源码原理，再到举一反三实战扩展",
+      "url": "https://juejin.cn/post/7715275686123061257",
       "source": "juejin",
       "score": 301,
       "raw_score": 32,
       "comments": 0,
-      "author": "努力的小雨",
+      "author": "李白的手机",
       "created_at": "",
-      "summary": "这几天做《巷口照相馆》，我一直在琢磨怎么少抽几次卡。有时候点一次生成就得八块十块，出来走位不对，又得掏一次钱。一开始我只敢做 15 秒样片，先把这十几秒拍明白了再说。 先审提示词 最开始就是跟大模型反"
+      "summary": "如果你还停留在加了@RefreshScope就能刷新配置的浅层认识，快来了解核心变更处理流程，可能与你想的完全不一样，如果稍不注意可能引发额外问题"
     },
     {
-      "title": "王兴一句话释放美团AI「降温」信号：明年资本开支要压下来",
-      "url": "https://juejin.cn/post/7715045210580992040",
+      "title": "DSH 插件一个月涨了近万个，可近一半没有标准安装入口",
+      "url": "https://juejin.cn/post/7715263486981324841",
       "source": "juejin",
-      "score": 298,
-      "raw_score": 31,
+      "score": 295,
+      "raw_score": 30,
       "comments": 0,
-      "author": "钱栈up",
+      "author": "BruceVan",
       "created_at": "",
-      "summary": "王兴一句话释放美团AI「降温」信号：明年资本开支要压下来 一句话里的两个信号 11月27日，美团王兴在公开场合说了两件事：一是与微信小微的合作「按计划推进」，二是预计明年AI资本开支将低于今年。"
+      "summary": "3.2 万个 DSH 插件盘了一遍：近一半没有标准安装入口，绝大多数不到 10 Star。讲讲怎么挑才不踩坑。"
     },
     {
-      "title": "从 RAG 到 Agent：大模型应用为什么「演示很惊艳，上线就翻车」",
-      "url": "https://juejin.cn/post/7715046618051051530",
+      "title": "淘宝搜不到的东西，能不能去全世界找？一个程序员的创业尝试",
+      "url": "https://juejin.cn/post/7715390924095963151",
       "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 0,
-      "author": "Wellijohn",
+      "score": 292,
+      "raw_score": 29,
+      "comments": 1,
+      "author": "雨中飘荡的记忆",
       "created_at": "",
-      "summary": "RAG 的失败八成发生在检索而非生成；Agent 的关键不是自主性而是三道闸；没有 trace 和评估集的大模型应用不能上线。"
+      "summary": "一、商品越来越多，为什么找东西还是这么难？ 刷短视频看到一个喜欢的杯子，却不知道品牌；在民宿拍下一把椅子，回家后搜遍电商平台，也没找到同款。想购买国外的小众商品，更是不知道从哪里下手。 最近研究创业需"
     },
     {
-      "title": "分布式事务方案设计与选型思考：消息队列",
-      "url": "https://juejin.cn/post/7715045210581106728",
+      "title": "当了领导才知道，有些时候，骂人的话真的忍不住",
+      "url": "https://juejin.cn/post/7715283323451310107",
       "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
+      "score": 272,
+      "raw_score": 23,
       "comments": 0,
-      "author": "stark张宇",
+      "author": "码事漫谈",
       "created_at": "",
-      "summary": "本文对比三大主流消息队列的特性与适用场景，并讲解本地消息表、RocketMQ 事务消息两种基于 MQ 实现分布式事务最终一致性的落地思路与异常保障方案。"
+      "summary": "你骂过 AI 没有？ 我说的不是那种\"这破玩意儿\"式的抱怨，而是真动了气——手指悬在键盘上，想打几句难听的，又觉得跟一段代码较劲有点丢人，最后只打出两个字：重做。 我骂过，而且不止一次。 为什么骂它 "
     },
     {
-      "title": "因 Google Ads 投流图片太暴露，险些导致谷歌包被下架",
-      "url": "https://juejin.cn/post/7714906316322422827",
+      "title": "测不出上限，但能摸清模型下限",
+      "url": "https://juejin.cn/post/7715094216569733163",
+      "source": "juejin",
+      "score": 268,
+      "raw_score": 22,
+      "comments": 0,
+      "author": "程序员老刘",
+      "created_at": "",
+      "summary": "新模型扎堆发布、跑分真假难辨，切主力干活又怕翻车。老刘分享一个零打扰暗测模型的方法，借高频生成会话标题的复杂边缘上下文，低成本摸清模型的指令遵循下限。"
+    },
+    {
+      "title": "我让 4 位 AI 面试官打分，同一个我差了 40 分",
+      "url": "https://juejin.cn/post/7715269542658736162",
       "source": "juejin",
       "score": 235,
       "raw_score": 15,
       "comments": 0,
-      "author": "CocoaKier",
+      "author": "kyriewen",
       "created_at": "",
-      "summary": "可最近一次违规警告有点离奇，Google说我们的图片过于暴露，可我们翻遍了Google Play后台都没有找到Google附件里提到的违规图片"
+      "summary": "同一个候选人、同一份答案、一字不改，4 种设定的 AI 面试官打出 42 到 82 分。追问重合率只有 17.6%，你准备的答案只覆盖某一种面试。附可复用的四设定自测 prompt。"
     },
     {
-      "title": "我把一张健身 Excel 表，做成了一个能聊天的健身助手",
-      "url": "https://juejin.cn/post/7715045210581205032",
-      "source": "juejin",
-      "score": 222,
-      "raw_score": 13,
-      "comments": 0,
-      "author": "无奈何杨",
-      "created_at": "",
-      "summary": "引用 https://www.bilibili.com/video/BV1zu4m1N76R https://github.com/Snouzy/workout-cool https://mp.wei"
-    },
-    {
-      "title": "当 Harness 标准化后，工程师还剩什么？",
-      "url": "https://juejin.cn/post/7715045210581221416",
+      "title": "Dart 之文件读写",
+      "url": "https://juejin.cn/post/7715333317914378249",
       "source": "juejin",
       "score": 208,
       "raw_score": 11,
       "comments": 0,
-      "author": "Cosolar",
+      "author": "好的佩奇",
       "created_at": "",
-      "summary": "当 Harness 标准化后，工程师还剩什么？用钱、对、权三个问题重拆 Agent 的工程决策：O(N²) 账单与缓存、工具契约与 Pass^k 评测、三层安全纵深与记忆防投毒，落点是约束优先于指导。"
-    },
-    {
-      "title": "大模型推理为什么这么贵？从 KV Cache 到投机解码的一线优化实录",
-      "url": "https://juejin.cn/post/7715046466588426266",
-      "source": "juejin",
-      "score": 190,
-      "raw_score": 9,
-      "comments": 0,
-      "author": "Wellijohn",
-      "created_at": "",
-      "summary": "一次 7B 模型请求的真实账单拆解：KV Cache 该占多少显存、连续批处理为何能把吞吐拉高数倍、投机解码什么时候值得上。附可直接照做的优化顺序与实测数据。"
-    },
-    {
-      "title": "任务成功率从 60% 做到 99%：Strands Evals 的运行框架优化",
-      "url": "https://juejin.cn/post/7715046466588508186",
-      "source": "juejin",
-      "score": 180,
-      "raw_score": 8,
-      "comments": 0,
-      "author": "掘金安东尼",
-      "created_at": "",
-      "summary": "AWS Strands 在 Strands Evals 中加入 harness 优化，在 τ²-bench telecom 上将 Claude Haiku 5.5 任务成功率从 60% 提到 99%，token 成本降 16%。"
+      "summary": "从保存购物清单讲起，介绍 Dart 文件路径的定位、文本和字节的读写、覆盖与追加及目录管理，并用日志示例解释分块读取、等待写入完成和处理文件错误。"
     }
   ]
 }
