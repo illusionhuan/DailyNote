@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-11T04:59:27.609935+00:00",
+  "updated_at": "2026-12-12T04:47:18.718941+00:00",
   "articles": [
     {
-      "title": "AI 做出来的页面，为什么一眼就能看出来",
-      "url": "https://juejin.cn/post/7717589133097435190",
+      "title": "手搓一个能看穴位的3D网页：当我把300年前的古书变成了可执行代码",
+      "url": "https://juejin.cn/post/7717885604922703891",
       "source": "juejin",
-      "score": 343,
-      "raw_score": 52,
+      "score": 339,
+      "raw_score": 50,
       "comments": 0,
-      "author": "尘世中一位迷途小书童",
+      "author": "yuki蜜语",
       "created_at": "",
-      "summary": "用 Cursor、Claude Code 之类工具写页面，速度是真快。功能能跑、布局也能看，但发出去以后，评论区常有人说一句：「这页一眼 AI。」 这句话通常不是在骂模型笨。更准确的说法是：模型在没有"
+      "summary": "可体验链接：https://share.traecontent.cn/artifact/C2I87JC_DQ6S_9 三十秒：从「肺·虚」到身体上的四个点 查一个古法针方，现在只要三步：输入「肺」，选"
     },
     {
-      "title": "设计师的生图提示词实战：写出稳定可控的视觉效果",
-      "url": "https://juejin.cn/post/7717591358976458795",
+      "title": "模型趋同了，拼的是你的 Skill 库",
+      "url": "https://juejin.cn/post/7717900009581461519",
       "source": "juejin",
-      "score": 303,
-      "raw_score": 33,
+      "score": 289,
+      "raw_score": 28,
       "comments": 0,
-      "author": "oil欧哟",
+      "author": "唐悦玮",
       "created_at": "",
-      "summary": "Recraft V4 的底层训练逻辑直接对标视觉设计师的工作方式。无论你只给出一句简短的画面意图，还是像写设计任务书一样详尽规定构图、风格系统、字体层级与制作约束，模型都能输出符合专业设计水准的画面。"
+      "summary": "12 月的模型榜单，你如果盯着看，会有点泄气。 Claude Fable 5.2 大约 65 分，GPT-6.2 Astra 大约 62 分，Gemini 4 Neon 61 到 61.5 分。"
     },
     {
-      "title": "Agent loop 的并发机制",
-      "url": "https://juejin.cn/post/7717587223537811494",
+      "title": "数组里有什么——为什么 int[] 用 newarray、Thread[] 就得 anewarray？",
+      "url": "https://juejin.cn/post/7717963403164254258",
       "source": "juejin",
-      "score": 298,
-      "raw_score": 31,
+      "score": 289,
+      "raw_score": 28,
       "comments": 0,
-      "author": "袋鼠云数栈UED团队",
+      "author": "金銀銅鐵",
       "created_at": "",
-      "summary": "前言 在之前的 Agent Loop 文章中，我们提到了 Agent 的核心是一个循环。在这里有一个问题会被忽略：当模型在一轮循环中想同时做好几件事情，Agent 是一件一件做还是同时全做？ \"帮我分"
+      "summary": "数组也是对象，为什么 new int[100] 不走 new？newarray 用类型码、anewarray 用类引用、multianewarray 用维度，配 3.9 的三个例子单步看堆和栈。"
     },
     {
-      "title": "AI CLI 安全防线实战：CC 权限与 PreToolUse、Codex 沙箱审批与 AGY 策略层级配置",
-      "url": "https://juejin.cn/post/7717586399415418920",
+      "title": "Python算账：AI成本差4.3倍，24小时更贵",
+      "url": "https://juejin.cn/post/7717885604923637779",
       "source": "juejin",
-      "score": 298,
-      "raw_score": 31,
+      "score": 286,
+      "raw_score": 27,
       "comments": 0,
-      "author": "ZzT",
+      "author": "leo在掘金",
       "created_at": "",
-      "summary": "对照 Claude Code、Codex 与 Antigravity 官方文档，拆解权限策略、PreToolUse 钩子与内核沙箱三层防线，实测 60ms 拦截脚本。"
+      "summary": "今天几组数字放一起很有意思：GPT-6.3 Astra 每任务成本 6.13 美元，Claude Fable 5.2 是 26.54 美元；词元单价降 84% 但总支出涨 8.4 倍；MiniMax "
     },
     {
-      "title": "11-[速通python]迭代器 vs 生成器",
-      "url": "https://juejin.cn/post/7717589133097599030",
+      "title": "从线性调用到图驱动：Agent 的全局状态、检查点与人工介入",
+      "url": "https://juejin.cn/post/7717886060827361306",
       "source": "juejin",
       "score": 279,
       "raw_score": 25,
       "comments": 0,
-      "author": "东东吖",
+      "author": "小小_tiny",
       "created_at": "",
-      "summary": "11 · 迭代器 vs 生成器 一、三个概念 概念 说明 例子 可迭代对象 Iterable 能被 for 遍历的对象，实现了 __iter__ list / dict / str / set 迭代器"
+      "summary": "从线性调用到图驱动：Agent 的全局状态、检查点与人工介入 写第一个 Agent 的时候，几乎所有人都会写成一条直线：拼提示词、调模型、解析工具调用、再调模型、直到某个条件满足就退出。二十行代码能跑"
     },
     {
-      "title": "10-[速通python]模块与包",
-      "url": "https://juejin.cn/post/7717591358976933931",
+      "title": "我把项目里的 Axios 封装全删了：重写 200 行原生请求代码，消灭了 80% 的玄学 Bug",
+      "url": "https://juejin.cn/post/7717881371324186687",
       "source": "juejin",
       "score": 268,
       "raw_score": 22,
       "comments": 0,
-      "author": "东东吖",
+      "author": "涛涛ing",
       "created_at": "",
-      "summary": "10 · 模块与包 一、导入的四种方式 模块：一个 .py 文件就是一个模块。 包：包含 __init__.py（3.3+ 可省略，但建议保留）的文件夹。 二、__name__ == \"__main_"
+      "summary": "结合掘金前端区偏爱“架构重构翻车”、“痛点实战”和“反常识解局”的调性，这次咱们聊一个特别容易被忽视，但一炸就会导致全线崩溃的领域：网络请求层（API 层）的设计。 AI 写单个组件的请求逻辑简直神速"
     },
     {
-      "title": "把本地 Ollama 接进 Go 后台：三条自检命令和七个坑",
-      "url": "https://juejin.cn/post/7717612663694508082",
+      "title": "Anthropic 是如何重新设计源码版本控制系统的",
+      "url": "https://juejin.cn/post/7717881371324055615",
       "source": "juejin",
-      "score": 260,
-      "raw_score": 20,
+      "score": 268,
+      "raw_score": 22,
       "comments": 0,
-      "author": "喵个咪",
+      "author": "oil欧哟",
       "created_at": "",
-      "summary": "把本地 Ollama 接进 Go 后台：三条自检命令和七个坑 内网项目做 AI，条件通常是固定的：数据不能出域，没有 GPU 集群，能给一台带独显的机器。需求也不复杂，一般是知识库问答、可视化编排的 "
+      "summary": "在 Anthropic，写代码本身已经不再是构建系统或推进研究的瓶颈了。Claude 能够以前所未有的速度和规模，自主迭代研究闭环、对复杂程序做微观性能优化，以及从零搭建全新的后端服务。如今真正的瓶颈"
     },
     {
-      "title": "14-[速通python]协程",
-      "url": "https://juejin.cn/post/7717599322926039059",
-      "source": "juejin",
-      "score": 255,
-      "raw_score": 19,
-      "comments": 0,
-      "author": "东东吖",
-      "created_at": "",
-      "summary": "14 · 协程 一、什么是协程 协程（Coroutine）是用户态的轻量级线程，由程序员控制切换时机，不需要操作系统调度。 单线程内实现并发，遇到 I/O 等待就主动让出控制权，去执行其他任务。 开销"
-    },
-    {
-      "title": "12-[速通python]文件操作",
-      "url": "https://juejin.cn/post/7717605446487949354",
+      "title": "我给自己的 AI 办公台做了个减法：零后端、零登录，Key 只进系统密钥箱",
+      "url": "https://juejin.cn/post/7717970112086999049",
       "source": "juejin",
       "score": 255,
       "raw_score": 19,
       "comments": 0,
-      "author": "东东吖",
+      "author": "Wellijohn",
       "created_at": "",
-      "summary": "12 · 文件操作 一、open() 基础 推荐写法（with 自动关闭）： 模式速查： 模式 含义 说明 r 只读（默认） 文件不存在报错 w 写入 覆盖原文件，不存在则创建 a 追加 在末尾写，不"
+      "summary": "用 Electron + React 写一个本地优先的 AI 工作台，真正难的不是接模型，而是 Provider 抽象、工具权限和双平台适配。附 6 个实际遇到的坑。"
     },
     {
-      "title": "等保 2.0 测评倒计时：开发能用开源脚手架过关吗？",
-      "url": "https://juejin.cn/post/7717637905732304934",
+      "title": "本地请求也会绕路？一次异步关闭回归的代理干扰排查",
+      "url": "https://juejin.cn/post/7717886060827459610",
       "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
+      "score": 255,
+      "raw_score": 19,
       "comments": 0,
-      "author": "喵个咪",
+      "author": "ColinLin",
       "created_at": "",
-      "summary": "等保 2.0 测评倒计时：开发能用开源脚手架过关吗？ 差距测评表发下来的时候，通常离现场测评只剩几周。「安全计算环境」一栏里归开发的条目往往还空着一半：口令复杂度、登录失败处理、双因子、审计留存、备份"
+      "summary": "从DeerFlow异步关闭回归排查HTTP_PROXY对回环连接的干扰，用受控502代理验证路径，并说明pytest函数级NO_PROXY隔离和真实停机断言的边界。"
     },
     {
-      "title": "13-[速通python]进程与线程",
-      "url": "https://juejin.cn/post/7717589133097648182",
-      "source": "juejin",
-      "score": 246,
-      "raw_score": 17,
-      "comments": 0,
-      "author": "东东吖",
-      "created_at": "",
-      "summary": "13 · 进程与线程 一、核心概念 概念 说明 类比 进程 Process 程序的一次运行实例，资源分配的最小单位，有独立内存空间 一家公司 线程 Thread 进程内的执行单元，CPU 调度的最小单"
-    },
-    {
-      "title": "06 -[速通python]数据容器",
-      "url": "https://juejin.cn/post/7717597612391874603",
+      "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！",
+      "url": "https://juejin.cn/post/7717966830875017266",
       "source": "juejin",
       "score": 240,
       "raw_score": 16,
       "comments": 0,
-      "author": "东东吖",
+      "author": "蝎子莱莱爱打怪",
       "created_at": "",
-      "summary": "06 · 数据容器 一、四大容器速查 容器 关键字 可变 有序 JS 对应 例子 列表 list ✅ ✅ Array [1, 2, 3] 元组 tuple ❌ ✅ 无（类似冻结数组） (1, 2, 3"
+      "summary": "2026 年 12 月 11 日，赶上 OpenAI 成立 11 周年，官方直接放出新旗舰 GPT-6.3 Astra。距离上一代 GPT-6.2 Astra 上线，中间还不到 25 天，呵呵，这速度"
     },
     {
-      "title": "一套 Go 后端，三套前端：为什么这么干，代价是什么",
-      "url": "https://juejin.cn/post/7717617856900874278",
+      "title": "SPA 静态快照漏了页脚：为什么百度搜不到你的备案号",
+      "url": "https://juejin.cn/post/7717859239301873699",
+      "source": "juejin",
+      "score": 240,
+      "raw_score": 16,
+      "comments": 0,
+      "author": "hackhase",
+      "created_at": "",
+      "summary": "浏览器打开站点，页脚里备案号好好的；可在百度搜自己域名、看搜索结果时，却显示 \"暂无备案数据\"。用 curl 看一眼裸 HTML 才发现：<footer> 一个都没有，备案号根本不在静态源码里。"
+    },
+    {
+      "title": "我不允许你还不知道：华为每天白送 5 亿 Token，DeepSeek V4.1 Flash 登录就能用",
+      "url": "https://juejin.cn/post/7717963403164467250",
       "source": "juejin",
       "score": 229,
       "raw_score": 14,
       "comments": 0,
-      "author": "喵个咪",
+      "author": "万少",
       "created_at": "",
-      "summary": "一套 Go 后端，三套前端：为什么这么干，代价是什么 这个项目被问得最多的问题是：为什么要写三套前端，维护得过来吗？ 答案不复杂。三套是给不同技术栈团队的三个并列选项，不是让谁同时维护三套；能养得起三"
+      "summary": "前言 　　后台最近又有人问我：DeepSeek V4.1 Flash 写代码确实顺手，但 API 按量计费，一个长任务跑下来肉疼。 　　我说你先别充钱。华为这边有个口子，很多人还没发现：现在装完 De"
     },
     {
-      "title": "07-[速通python]面向对象",
-      "url": "https://juejin.cn/post/7717599322925760531",
+      "title": "使用 Rokid AIUI 做了个只用镜腿轻拍的眼镜游戏「小绿矿工」",
+      "url": "https://juejin.cn/post/7717938508912066595",
       "source": "juejin",
       "score": 229,
       "raw_score": 14,
       "comments": 0,
-      "author": "东东吖",
+      "author": "羑悻",
       "created_at": "",
-      "summary": "07 · 面向对象 一、类与对象 class 定义类，与 JS ES6 class 语法接近。 __init__ 是构造方法（JS 是 constructor），创建实例时自动调用。 self 相当于"
+      "summary": "@[toc] 一、开篇 「小绿矿工」把经典的「黄金矿工」搬进眼镜。玩家站在井口，钩子来回摆，轻拍镜腿抛钩，抓回金块、钻石和福袋；收绳时再拍一次「猛拉」，这一趟收得更快；每关 55 秒，抓够本关目标金额"
     },
     {
-      "title": "增长指标应该看什么",
-      "url": "https://juejin.cn/post/7717586208813891610",
+      "title": "我写了一个零依赖的小工具，把 arXiv 检索结果自动整理成 Markdown 笔记",
+      "url": "https://juejin.cn/post/7717859239301890083",
       "source": "juejin",
-      "score": 215,
-      "raw_score": 12,
+      "score": 222,
+      "raw_score": 13,
       "comments": 0,
-      "author": "Harries",
+      "author": "拾码人",
       "created_at": "",
-      "summary": "增长指标不是越多越好。 指标太多，团队会被数据淹没；指标太少，又容易被单点数字误导。 早期产品最需要看的，不是“看起来热闹”的数字，而是能帮助你做决策的指标。 一个好指标应该回答： 不要迷信虚荣指标 "
+      "summary": "一、先说痛点 做研究或写技术文章时，我经常要在 arXiv 上按关键词检索论文。但 arXiv 给的只是一列结果，真正让人头疼的是后面那串动作： 一篇篇点开看标题、作者、摘要 把值得读的抄进笔记软件 "
+    },
+    {
+      "title": "RSI 是什么？AI 能用这一轮的进步，研发更强的下一代吗？",
+      "url": "https://juejin.cn/post/7717947250534498340",
+      "source": "juejin",
+      "score": 208,
+      "raw_score": 11,
+      "comments": 0,
+      "author": "MobotStone",
+      "created_at": "",
+      "summary": "判断一个系统走到了哪一步，可以问三个问题。**这一轮改了 AI 系统的什么？改动在新任务上还有效吗？改进后的系统有没有让下一轮研发做得更好？** 第三个问题，最能看出这种进步能不能接着积累。"
     }
   ]
 }
