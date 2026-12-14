@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-13T03:33:21.330414+00:00",
+  "updated_at": "2026-12-14T02:55:48.574689+00:00",
   "articles": [
     {
-      "title": "HarmonyOS ArkTS Canvas 画环形进度条 animateTo + @Watch 驱动重绘 120 行实现",
-      "url": "https://juejin.cn/post/7712880724432928809",
+      "title": "栗子前端技术周刊第 158 期 - TypeScript 7.1 RC、ESM 生态普及、React 十大工具...",
+      "url": "https://juejin.cn/post/7718610604923600937",
       "source": "juejin",
-      "score": 854,
-      "raw_score": 18632,
-      "comments": 0,
-      "author": "SameX",
-      "created_at": "",
-      "summary": "鸿蒙 ArkUI 的 Progress 组件支持圆形模式，但样式有限——不支持渐变色、不支持虚线内环、不支持圆帽 lineCap。做某个\"精力/"
-    },
-    {
-      "title": "前端转行干能干什么？我转行试了下（被迫）",
-      "url": "https://juejin.cn/post/7714118505072017408",
-      "source": "juejin",
-      "score": 839,
-      "raw_score": 15701,
-      "comments": 119,
-      "author": "狗头大军之江苏分军",
-      "created_at": "",
-      "summary": "本帅背景介绍 我大概是2024年毕业的，大学是在南京上的。今年9月份，我刚好25岁。 今年4月份左右，我开始和公司谈离职。因为一些原因，公司当时没有正式让我离开。后来我的人虽然已经不怎么去公司了，但还"
-    },
-    {
-      "title": "Code Review？还Review个球啊！",
-      "url": "https://juejin.cn/post/7717548407396532267",
-      "source": "juejin",
-      "score": 682,
-      "raw_score": 2579,
-      "comments": 11,
-      "author": "why技术",
-      "created_at": "",
-      "summary": "你好呀，我是歪歪。 自从公司开始大力拥抱 AI 之后，内部要求超过 80% 的需求必须使用 AI 辅助开发。 效果确实立竿见影。 大家提交 PR 的频率明显提高，需求交付速度也比以前快了不少。但效率提"
-    },
-    {
-      "title": "为什么越来越多人用Kong？",
-      "url": "https://juejin.cn/post/7717485594670432266",
-      "source": "juejin",
-      "score": 635,
-      "raw_score": 1506,
-      "comments": 8,
-      "author": "苏三说技术",
-      "created_at": "",
-      "summary": "前言 前几天技术群有位读者问我：“三哥，公司网关一般用的啥？我们最近在选型，老板让我调研一下Kong，但我看Spring Cloud Gateway用得也挺好，为啥非得折腾？” 我还没开口，群里另一个"
-    },
-    {
-      "title": "GPT6.3Astra卖家秀和买家秀完整版！",
-      "url": "https://juejin.cn/post/7718214018808512522",
-      "source": "juejin",
-      "score": 449,
-      "raw_score": 176,
-      "comments": 0,
-      "author": "甲维斯",
-      "created_at": "",
-      "summary": "OpenAI 时刻到了！“凹凸曼”带着皮鞭，哦不，是 GPT-6.3 Astra 来了！ 这一幕“喜闻乐见”！ AI 飞轮从 Gemini 转到了 OpenAI！ 刚入手Google AI Pro 的"
-    },
-    {
-      "title": "Android 17 QPR2 解读，看下谷歌还有什么花活",
-      "url": "https://juejin.cn/post/7718207197440507913",
-      "source": "juejin",
-      "score": 436,
-      "raw_score": 153,
+      "score": 390,
+      "raw_score": 90,
       "comments": 1,
+      "author": "晓得迷路了",
+      "created_at": "",
+      "summary": "🌰栗子前端技术周刊第 158 期 (2026.12.07 - 2026.12.13)：浏览前端一周最新消息，学习国内外优秀文章，让我们保持对前端的好奇心。 📰 技术资讯 TypeScript 7.1 "
+    },
+    {
+      "title": "Flutter Deferred Components 终于要支持 Play Feature Delivery",
+      "url": "https://juejin.cn/post/7718602594708504586",
+      "source": "juejin",
+      "score": 365,
+      "raw_score": 67,
+      "comments": 0,
       "author": "恋猫de小郭",
       "created_at": "",
-      "summary": "Google 正式推了 Android 17 QPR2 到了 AOSP，对应的是 SDK 37.2，这次还是又整了不少好东西，比如： App 可以自己定义内存预算 SurfaceView 可以监听帧的"
+      "summary": "Flutter Android 最近的 #197794 准备把 Deferred Components 从旧的 Play Core 库迁移到 Play Feature Delivery 2.1.0。 "
     },
     {
-      "title": "说下 GPT-6.3-Astra 到底怎么样？",
-      "url": "https://juejin.cn/post/7718046720219463730",
+      "title": "离职一年，我竟仍被前司的AI客服追着杀",
+      "url": "https://juejin.cn/post/7718652604989259802",
       "source": "juejin",
-      "score": 417,
-      "raw_score": 123,
+      "score": 330,
+      "raw_score": 45,
       "comments": 0,
-      "author": "stormzhangV",
+      "author": "橙序员小站",
       "created_at": "",
-      "summary": "昨晚 OpenAI 发布 GPT-6.3-Astra，本文从视觉审美、3D 与视频、编程、写作与语义理解、额度速度及 AOG 选型六个维度给出实测速评：整体很强且补齐短板，但不建议盲目全迁。"
+      "summary": "（以下经历纯属个人遭遇，如有雷同纯属巧合） 都说互联网大厂离职后好聚好散，但我万万没想到，都离职一年了，还能被前司的系统按在地上摩擦。 起因特别简单：我只是想安安静静刷个新闻，APP弹出一个实名认证。"
     },
     {
-      "title": "GPT-6.3 Astra 发布！重回巅峰，3 倍使用额度｜深度实测！",
-      "url": "https://juejin.cn/post/7718062430710808616",
+      "title": "把一个 20 分的 AGENTS.md 补到 100：3 个文件、41 行，从「写了」到「真的跑」",
+      "url": "https://juejin.cn/post/7718388156840591411",
       "source": "juejin",
-      "score": 415,
-      "raw_score": 119,
+      "score": 330,
+      "raw_score": 45,
       "comments": 0,
-      "author": "JavaGuide",
+      "author": "莪_幻尘",
       "created_at": "",
-      "summary": "你好，我是小 G。 我去，OpenAI 这次真的成了啊！GPT-6.3 Astra 太牛逼了！ 原谅我这么激动。之前 6.2 Astra 那么拉胯，我这个 Codex 老用户每个月还照样掏 200 美"
+      "summary": "把一个 20 分的 AGENTS.md 补到 100：3 个文件、41 行，从「写了」到「真的跑」 上一篇《我扫了 30 个 AGENTS.md》发出去后，评论区最常见的问题是： 这篇不写“AGENT"
     },
     {
-      "title": "Java 程序员搞 Agent：8 个核心概念讲透，从面试吹牛到生产落地",
-      "url": "https://juejin.cn/post/7718018167831560226",
+      "title": "电商埋点系统实战：10 万 QPS 下如何做到不丢、不重、PV/UV 秒级出数，附完整DEMO",
+      "url": "https://juejin.cn/post/7718649895091503139",
       "source": "juejin",
-      "score": 295,
-      "raw_score": 30,
+      "score": 326,
+      "raw_score": 43,
       "comments": 0,
       "author": "Rain的Java大神之路",
       "created_at": "",
-      "summary": "上周团队接了个\"智能客服 Agent\"的需求，本以为调调大模型 API 就完事，结果上线第一周：模型半夜在两个工具之间来回横跳，token 账单直接炸了。折腾一圈才明白——Agent 不是一个更聪明的"
+      "summary": "大促零点，商品页点击埋点瞬时冲到 10 万 QPS，数据丢了、重了、PV 虚高了，业务方追着数据团队拍桌子。这篇文章把电商商品页埋点系统从 Vue3 SDK、Java 后端到 PV/UV 统计的完整设"
     },
     {
-      "title": "localeCompare 详解：按国家语言规则比较字符串与首字母排序",
-      "url": "https://juejin.cn/post/7718247214300413990",
+      "title": "AI炼丹·大结局】三天刷爆两张 A100，萧炎今天开炉散丹！1→3 屏无缝续画条漫双引擎 LoRA 免费开源",
+      "url": "https://juejin.cn/post/7718388631976099855",
       "source": "juejin",
-      "score": 282,
-      "raw_score": 26,
+      "score": 322,
+      "raw_score": 41,
       "comments": 0,
-      "author": "excel",
+      "author": "小酒星小杜",
       "created_at": "",
-      "summary": "在前端开发中，我们经常需要对字符串进行排序，例如： 按姓名首字母排序 按商品名称排序 按城市、国家或语言名称排序 区分或忽略大小写 根据用户所在国家或浏览器语言自动采用不同的排序规则 JavaScri"
+      "summary": "事情是这样的 上周五发完上篇《我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的》，今天终于迎来了大结局。 本来周末我是打算躺平回血的。 星期五晚上临睡前，我美滋滋地把第三炉跑出 9.12 / 10 高分"
     },
     {
-      "title": "jquick-pdf 交付率看板：JChartType.LineBar 的配置清单与三处静默失效",
-      "url": "https://juejin.cn/post/7718005494057893923",
+      "title": "LangChain - 结构化输出",
+      "url": "https://juejin.cn/post/7718652604988899354",
       "source": "juejin",
-      "score": 282,
-      "raw_score": 26,
-      "comments": 1,
-      "author": "泡海椒",
+      "score": 308,
+      "raw_score": 35,
+      "comments": 0,
+      "author": "刘师兄",
       "created_at": "",
-      "summary": "jquick-pdf 折线柱混合图实战：双 Y 轴 API 速查与自动取整的坑 摘要（meta description）：月度交付项目数走左轴，按时交付率走右轴，一张图两条量纲——JChartType"
+      "summary": "什么是结构化输出 LangChain的结构户输出指的是： 要求模型最终返回一个符合预定义结构的数据对象，例如固定字段的JSON、pydantic模型、TypedDict、而不再是无格式的自然语言文本。"
     },
     {
-      "title": "如何生成可复用的透明背景设计素材：核心原理与实战拆解",
-      "url": "https://juejin.cn/post/7718228467153813519",
+      "title": "零显卡依赖！PySide6 + ONNX Runtime 手搓的离线修图工具",
+      "url": "https://juejin.cn/post/7718652604989095962",
       "source": "juejin",
-      "score": 255,
-      "raw_score": 19,
+      "score": 279,
+      "raw_score": 25,
+      "comments": 0,
+      "author": "SimonKing",
+      "created_at": "",
+      "summary": "之前分享了一个抠图软件image-matting，受该项目启发，就让AI搓了一个项目，已经托管到GitHub上，顺便介绍一下用AI搓的项目：image-studio"
+    },
+    {
+      "title": "MCP 实战：从零实现 HTTP 版 MCP Server 与 Client",
+      "url": "https://juejin.cn/post/7718652604989292570",
+      "source": "juejin",
+      "score": 276,
+      "raw_score": 24,
+      "comments": 0,
+      "author": "云浪",
+      "created_at": "",
+      "summary": "MCP 是什么 MCP（Model Context Protocol，模型上下文协议）是AI 应用与外部能力之间的标准接口。它规定：AI 应用如何发现\"外部能做什么\"，以及如何调用它们。 角色分工： "
+    },
+    {
+      "title": "拆解 Codex 的 Agent 核心循环",
+      "url": "https://juejin.cn/post/7718607495048822819",
+      "source": "juejin",
+      "score": 264,
+      "raw_score": 21,
       "comments": 0,
       "author": "oil欧哟",
       "created_at": "",
-      "summary": "一张真正好用的视觉素材，放在任何背景底色上都应该自然服帖。如果生成的图片自带原生透明背景（Alpha 通道），我们就可以把同一套视觉元素反复应用在活动落地页、品牌网站、演示文稿和商品目录里，既不会在深"
+      "summary": "Codex CLI 是 OpenAI 打造的跨平台本地编程 Agent，核心目标是安全、高效地在开发者的本地电脑上运行，并稳定交付高质量的代码变更。 自今年 4 月首次发布这款命令行工具以来，我们在构"
     },
     {
-      "title": "周末零成交，怎么证明流水线还活着",
-      "url": "https://juejin.cn/post/7718056763593883711",
+      "title": "GIS 前端每日知识点・第 1 期",
+      "url": "https://juejin.cn/post/7718388631975985167",
       "source": "juejin",
-      "score": 235,
-      "raw_score": 15,
+      "score": 240,
+      "raw_score": 16,
       "comments": 0,
-      "author": "lyshlc",
+      "author": "小鹿小陆",
       "created_at": "",
-      "summary": "周日早上八点四十，我打开看板，成交那一栏是 0。 第一反应不是\"周末嘛\"，而是\"它是不是死了\"。这两个念头长得一模一样，区别只在于你手里有没有能分辨它们的证据。 0 成交是设计，0 决策才是事故 非交"
+      "summary": "GeoJSON 是用 JSON 描述地理矢量要素的标准格式，要素分 **点（Point）、线（LineString）、面（Polygon）** ，以及把多个要素合在一起的 FeatureCollect"
     },
     {
-      "title": "如何安全地存储Access Token和Refresh Token",
-      "url": "https://juejin.cn/post/7718217221273583658",
+      "title": "【开源项目】MaxKB4J基于java开发的工作流和 RAG智能体的知识库问答系统",
+      "url": "https://juejin.cn/post/7718643211417550848",
+      "source": "juejin",
+      "score": 240,
+      "raw_score": 16,
+      "comments": 0,
+      "author": "洛阳泰山",
+      "created_at": "",
+      "summary": "MaxKB4j = Max Knowledge Base for Java，是一款基于Java语言开发的LLM工作流应用和 RAG 的开源LLMOps平台，项目主要借鉴了MaxKB和FastGPT,并"
+    },
+    {
+      "title": "数据库管理工具怎么选？聊聊电科金仓KStudio在开发中的实际用法",
+      "url": "https://juejin.cn/post/7718649895092240419",
+      "source": "juejin",
+      "score": 200,
+      "raw_score": 10,
+      "comments": 0,
+      "author": "掘金者阿豪",
+      "created_at": "",
+      "summary": "数据库管理工具怎么选？聊聊电科金仓KStudio在开发中的实际用法 平时做后端开发，数据库客户端基本是每天都要打开的东西。刚开始项目规模不大的时候，很多人对数据库管理工具没有太多要求，能连接数据库、执"
+    },
+    {
+      "title": "写了 9 年 Java，我为什么决定从零手写一个 Tiny Coding Agent",
+      "url": "https://juejin.cn/post/7718748788789887018",
       "source": "juejin",
       "score": 190,
       "raw_score": 9,
       "comments": 0,
-      "author": "我是大龄程序员",
+      "author": "AgentLee",
       "created_at": "",
-      "summary": "安全存储的核心原则是：‌**Access Token 和 Refresh Token 分开存，且根据运行环境选择最合适的存储方式**‌。简单说就是：‌**短令牌防泄露，长令牌严加看管**‌。"
+      "summary": "我熟悉的那套做法，被 AI 掀了桌子， 今年之前，我还在手写代码、做技术设计。 今年 Agent 爆发，我也在不停地用 AI 做项目，到现在已经有了一套比较完整的 SDD 工作流，很久不写代码了"
     },
     {
-      "title": "双Token登录与刷新",
-      "url": "https://juejin.cn/post/7718056763594227775",
+      "title": "RAG 索引滞后 3 天，召回率 92% 也白搭",
+      "url": "https://juejin.cn/post/7718607495048986659",
       "source": "juejin",
-      "score": 139,
-      "raw_score": 5,
+      "score": 180,
+      "raw_score": 8,
       "comments": 0,
-      "author": "我是大龄程序员",
+      "author": "王中阳讲AI",
       "created_at": "",
-      "summary": "双 Token 机制的前端核心在于‌拦截器协同‌：请求时自动携带 Access Token，响应遇到 401 时用 Refresh Token 静默刷新并‌重试原请求‌。"
+      "summary": "同步任务全绿，AI 还在引 7 月的旧制度。滞后要在检索端量：四个指标、四类漏同步，和一道把过期候选挡在 prompt 外的闸。"
     }
   ]
 }
