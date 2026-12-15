@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-14T02:55:48.574689+00:00",
+  "updated_at": "2026-12-15T09:08:18.920723+00:00",
   "articles": [
     {
-      "title": "栗子前端技术周刊第 158 期 - TypeScript 7.1 RC、ESM 生态普及、React 十大工具...",
-      "url": "https://juejin.cn/post/7718610604923600937",
+      "title": "用 GPT-6.3 Astra 做实时 3D，重现《江城子·密州出猎》",
+      "url": "https://juejin.cn/post/7719049794891071514",
       "source": "juejin",
-      "score": 390,
-      "raw_score": 90,
+      "score": 599,
+      "raw_score": 993,
+      "comments": 4,
+      "author": "柳杉",
+      "created_at": "",
+      "summary": "因为之前使用gpt astra 6.2 做了一版江城子·密州出猎，用户看到觉得很土，所以给他换了另外一个风格的3D场景，效果用户很满意。趁着6.3出来了，赶紧捡起这个旧的项目重新试一下。做完后直接一个"
+    },
+    {
+      "title": "DS1214顶风更新，勇气可嘉，实力...",
+      "url": "https://juejin.cn/post/7719074274628042787",
+      "source": "juejin",
+      "score": 534,
+      "raw_score": 468,
       "comments": 1,
-      "author": "晓得迷路了",
+      "author": "甲维斯",
       "created_at": "",
-      "summary": "🌰栗子前端技术周刊第 158 期 (2026.12.07 - 2026.12.13)：浏览前端一周最新消息，学习国内外优秀文章，让我们保持对前端的好奇心。 📰 技术资讯 TypeScript 7.1 "
+      "summary": "“大肥鱼”选择在这个时间点更新，确实很猛，“肌肉男版梁文峰.jpg”在脑海中浮现。 但是，很可惜“实力不允许啊”，GPT-6.3 Astra 已经是 Next Level 了。 曾经用开源痛击 Clo"
     },
     {
-      "title": "Flutter Deferred Components 终于要支持 Play Feature Delivery",
-      "url": "https://juejin.cn/post/7718602594708504586",
+      "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
+      "url": "https://juejin.cn/post/7719089686044246050",
       "source": "juejin",
-      "score": 365,
-      "raw_score": 67,
+      "score": 477,
+      "raw_score": 243,
+      "comments": 1,
+      "author": "蝎子莱莱爱打怪",
+      "created_at": "",
+      "summary": "昨天（12 月 14 日），DeepSeek 悄悄放了一个新版本：DeepSeek-V4.1-Flash-1214。 网页端、App 和 API（路由名依然是 deepseek-flash）已经无缝切"
+    },
+    {
+      "title": "别再给 AI Agent 安排产品经理、技术总监和程序员了",
+      "url": "https://juejin.cn/post/7719149243932852233",
+      "source": "juejin",
+      "score": 460,
+      "raw_score": 200,
       "comments": 0,
-      "author": "恋猫de小郭",
+      "author": "不一样的少年_",
       "created_at": "",
-      "summary": "Flutter Android 最近的 #197794 准备把 Deferred Components 从旧的 Play Core 库迁移到 Play Feature Delivery 2.1.0。 "
+      "summary": "把AI包装成“产品、总监、开发”互相传话，越用越慢还常误报。本文结合本地多Agent控制台踩坑，改用程序自动记账与直查，统计从31秒降到18毫秒，把AI留给真正需要判断的事。"
     },
     {
-      "title": "离职一年，我竟仍被前司的AI客服追着杀",
-      "url": "https://juejin.cn/post/7718652604989259802",
+      "title": "浙大博一学生宣称“彻底解决 JEPA”，先别急着给大模型判死刑",
+      "url": "https://juejin.cn/post/7719096262659260456",
       "source": "juejin",
-      "score": 330,
-      "raw_score": 45,
+      "score": 456,
+      "raw_score": 191,
+      "comments": 0,
+      "author": "程序员_小雨",
+      "created_at": "",
+      "summary": "12 月 13 日晚上，AI 圈因为一条只有三句话的推文闹翻了。 发帖的是浙江大学计算机系博一学生孙俊涵（@DavidSunok47）。他在 X 上直接写：自己已经彻底解决了 JEPA，多模态的新时代"
+    },
+    {
+      "title": "DeepSeek 1214实测：稳稳接住长任务",
+      "url": "https://juejin.cn/post/7719149243932753929",
+      "source": "juejin",
+      "score": 415,
+      "raw_score": 120,
       "comments": 0,
       "author": "橙序员小站",
       "created_at": "",
-      "summary": "（以下经历纯属个人遭遇，如有雷同纯属巧合） 都说互联网大厂离职后好聚好散，但我万万没想到，都离职一年了，还能被前司的系统按在地上摩擦。 起因特别简单：我只是想安安静静刷个新闻，APP弹出一个实名认证。"
+      "summary": "12月14日，DeepSeek 将 V4.1 Flash 更新到 V4.1-Flash-1214。官方更新日志把重点放在长程复杂任务、并行工具调用和 Computer Use 上；API 调用方式与价"
     },
     {
-      "title": "把一个 20 分的 AGENTS.md 补到 100：3 个文件、41 行，从「写了」到「真的跑」",
-      "url": "https://juejin.cn/post/7718388156840591411",
+      "title": "让 Agent 成为企业生产力丨Alibaba Cloud AgentCore 企业智能体构建与治理沙龙·深圳站精彩回顾 & PPT 下载",
+      "url": "https://juejin.cn/post/7719161776450846720",
+      "source": "juejin",
+      "score": 339,
+      "raw_score": 50,
+      "comments": 0,
+      "author": "阿里云云原生",
+      "created_at": "",
+      "summary": "近日，让 Agent 成为企业生产力丨Alibaba Cloud AgentCore 企业智能体构建与治理沙龙·深圳站圆满落幕。"
+    },
+    {
+      "title": "GPT-6.3 Astra 怎么配，才能花更少的钱拿到更好的结果？",
+      "url": "https://juejin.cn/post/7719326543907241994",
       "source": "juejin",
       "score": 330,
       "raw_score": 45,
       "comments": 0,
-      "author": "莪_幻尘",
+      "author": "Moment",
       "created_at": "",
-      "summary": "把一个 20 分的 AGENTS.md 补到 100：3 个文件、41 行，从「写了」到「真的跑」 上一篇《我扫了 30 个 AGENTS.md》发出去后，评论区最常见的问题是： 这篇不写“AGENT"
+      "summary": "GPT-6.3 Astra 是 OpenAI 迄今推出的最强模型，可在我看来，95% 的人都没用对。其实只要改几项设置，效果就会大不一样。下面是我的完整配置。👇 GPT-6.3 Astra 配置指南｜"
     },
     {
-      "title": "电商埋点系统实战：10 万 QPS 下如何做到不丢、不重、PV/UV 秒级出数，附完整DEMO",
-      "url": "https://juejin.cn/post/7718649895091503139",
+      "title": "动态多目标优化：变化环境下的进化搜索与自适应机制",
+      "url": "https://juejin.cn/post/7719107685405622281",
       "source": "juejin",
       "score": 326,
       "raw_score": 43,
       "comments": 0,
-      "author": "Rain的Java大神之路",
+      "author": "猿人谷",
       "created_at": "",
-      "summary": "大促零点，商品页点击埋点瞬时冲到 10 万 QPS，数据丢了、重了、PV 虚高了，业务方追着数据团队拍桌子。这篇文章把电商商品页埋点系统从 Vue3 SDK、Java 后端到 PV/UV 统计的完整设"
+      "summary": "把一个月的请求、故障和切换代价放在一起，应该怎样选？环境变化后，算法需要多快才能找回好方案？环境变化前，我们又能否选出一套经得起变化的方案？"
     },
     {
-      "title": "AI炼丹·大结局】三天刷爆两张 A100，萧炎今天开炉散丹！1→3 屏无缝续画条漫双引擎 LoRA 免费开源",
-      "url": "https://juejin.cn/post/7718388631976099855",
+      "title": "脚本往编辑器里贴了 11,000 字，点发布却点空了三次",
+      "url": "https://juejin.cn/post/7719149243932196873",
       "source": "juejin",
-      "score": 322,
-      "raw_score": 41,
+      "score": 246,
+      "raw_score": 17,
       "comments": 0,
-      "author": "小酒星小杜",
+      "author": "badhope",
       "created_at": "",
-      "summary": "事情是这样的 上周五发完上篇《我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的》，今天终于迎来了大结局。 本来周末我是打算躺平回血的。 星期五晚上临睡前，我美滋滋地把第三炉跑出 9.12 / 10 高分"
+      "summary": "三种编辑器内核、两次回读、六个坑：一份能直接抄的编辑器适配层方案，含坐标漂移、字段误读、图片上传的验证代码和三个判定信号。"
     },
     {
-      "title": "LangChain - 结构化输出",
-      "url": "https://juejin.cn/post/7718652604988899354",
+      "title": "MQTT 协议原理 | 优雅停机了，遗嘱还是发出去了",
+      "url": "https://juejin.cn/post/7719071800999690290",
       "source": "juejin",
-      "score": 308,
-      "raw_score": 35,
+      "score": 215,
+      "raw_score": 12,
       "comments": 0,
-      "author": "刘师兄",
+      "author": "IT规划师",
       "created_at": "",
-      "summary": "什么是结构化输出 LangChain的结构户输出指的是： 要求模型最终返回一个符合预定义结构的数据对象，例如固定字段的JSON、pydantic模型、TypedDict、而不再是无格式的自然语言文本。"
+      "summary": "本篇只讨论 DISCONNECT 与 AUTH 两个控制报文：字节结构、在连接生命周期里的位置、状态机出口，以及由此衍生的工程选择。遗嘱消费、证书体系、Broker 会话存储与集群同步、KeepAli"
     },
     {
-      "title": "零显卡依赖！PySide6 + ONNX Runtime 手搓的离线修图工具",
-      "url": "https://juejin.cn/post/7718652604989095962",
+      "title": "Python logging 够用吗？用 cells-log ，你不需要再关心如何初始化，如何结构化你的日志",
+      "url": "https://juejin.cn/post/7719096262658949160",
       "source": "juejin",
-      "score": 279,
-      "raw_score": 25,
+      "score": 215,
+      "raw_score": 12,
       "comments": 0,
-      "author": "SimonKing",
+      "author": "HarmonSir",
       "created_at": "",
-      "summary": "之前分享了一个抠图软件image-matting，受该项目启发，就让AI搓了一个项目，已经托管到GitHub上，顺便介绍一下用AI搓的项目：image-studio"
+      "summary": "logging 能用，但每条日志都在替你做决定：字符串还是结构、控制台还是文件、异步还是可靠。cells-log 把这些决定一次做完，并用benchmark告诉你每秒10万记录的成本，五分钟即可上手。"
     },
     {
-      "title": "MCP 实战：从零实现 HTTP 版 MCP Server 与 Client",
-      "url": "https://juejin.cn/post/7718652604989292570",
-      "source": "juejin",
-      "score": 276,
-      "raw_score": 24,
-      "comments": 0,
-      "author": "云浪",
-      "created_at": "",
-      "summary": "MCP 是什么 MCP（Model Context Protocol，模型上下文协议）是AI 应用与外部能力之间的标准接口。它规定：AI 应用如何发现\"外部能做什么\"，以及如何调用它们。 角色分工： "
-    },
-    {
-      "title": "拆解 Codex 的 Agent 核心循环",
-      "url": "https://juejin.cn/post/7718607495048822819",
-      "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 0,
-      "author": "oil欧哟",
-      "created_at": "",
-      "summary": "Codex CLI 是 OpenAI 打造的跨平台本地编程 Agent，核心目标是安全、高效地在开发者的本地电脑上运行，并稳定交付高质量的代码变更。 自今年 4 月首次发布这款命令行工具以来，我们在构"
-    },
-    {
-      "title": "GIS 前端每日知识点・第 1 期",
-      "url": "https://juejin.cn/post/7718388631975985167",
-      "source": "juejin",
-      "score": 240,
-      "raw_score": 16,
-      "comments": 0,
-      "author": "小鹿小陆",
-      "created_at": "",
-      "summary": "GeoJSON 是用 JSON 描述地理矢量要素的标准格式，要素分 **点（Point）、线（LineString）、面（Polygon）** ，以及把多个要素合在一起的 FeatureCollect"
-    },
-    {
-      "title": "【开源项目】MaxKB4J基于java开发的工作流和 RAG智能体的知识库问答系统",
-      "url": "https://juejin.cn/post/7718643211417550848",
-      "source": "juejin",
-      "score": 240,
-      "raw_score": 16,
-      "comments": 0,
-      "author": "洛阳泰山",
-      "created_at": "",
-      "summary": "MaxKB4j = Max Knowledge Base for Java，是一款基于Java语言开发的LLM工作流应用和 RAG 的开源LLMOps平台，项目主要借鉴了MaxKB和FastGPT,并"
-    },
-    {
-      "title": "数据库管理工具怎么选？聊聊电科金仓KStudio在开发中的实际用法",
-      "url": "https://juejin.cn/post/7718649895092240419",
+      "title": "连合规卡也停了？英伟达暂停对华交付四款 AI 显卡",
+      "url": "https://juejin.cn/post/7719335441975410728",
       "source": "juejin",
       "score": 200,
       "raw_score": 10,
       "comments": 0,
-      "author": "掘金者阿豪",
+      "author": "蝎子莱莱爱打怪",
       "created_at": "",
-      "summary": "数据库管理工具怎么选？聊聊电科金仓KStudio在开发中的实际用法 平时做后端开发，数据库客户端基本是每天都要打开的东西。刚开始项目规模不大的时候，很多人对数据库管理工具没有太多要求，能连接数据库、执"
+      "summary": "今天（12 月 15 日）科技圈都在传：英伟达要对中国断供 RTX 显卡了。 先说结论，免得大家白紧张：不是你买来打游戏的 GeForce RTX 消费级显卡，而是企业拿来跑 AI 的专业卡。 但这件"
     },
     {
-      "title": "写了 9 年 Java，我为什么决定从零手写一个 Tiny Coding Agent",
-      "url": "https://juejin.cn/post/7718748788789887018",
+      "title": "Redis 持久化 | fork 停了 69 ms，慢日志里一条慢命令都没有",
+      "url": "https://juejin.cn/post/7719071800999657522",
       "source": "juejin",
       "score": 190,
       "raw_score": 9,
       "comments": 0,
-      "author": "AgentLee",
+      "author": "IT规划师",
       "created_at": "",
-      "summary": "我熟悉的那套做法，被 AI 掀了桌子， 今年之前，我还在手写代码、做技术设计。 今年 Agent 爆发，我也在不停地用 AI 做项目，到现在已经有了一套比较完整的 SDD 工作流，很久不写代码了"
+      "summary": "凌晨的一次手动快照，让一个 8 GiB 实例的主线程停了 69 ms、物理内存多占了 127 MB。监控上 P99 几乎没动，只有 max 从 3.0 ms 跳到 115.8 ms，慢日志里一条慢命令"
     },
     {
-      "title": "RAG 索引滞后 3 天，召回率 92% 也白搭",
-      "url": "https://juejin.cn/post/7718607495048986659",
+      "title": "流式接口的并发限流：Semaphore 别只包住 create()",
+      "url": "https://juejin.cn/post/7719180554167451674",
       "source": "juejin",
-      "score": 180,
-      "raw_score": 8,
+      "score": 190,
+      "raw_score": 9,
       "comments": 0,
-      "author": "王中阳讲AI",
+      "author": "凡凡百炼成仙",
       "created_at": "",
-      "summary": "同步任务全绿，AI 还在引 7 月的旧制度。滞后要在检索端量：四个指标、四类漏同步，和一道把过期候选挡在 prompt 外的闸。"
+      "summary": "流式接口的并发限流：Semaphore 别只包住 create() 压测那天我们把 LLM 网关的并发上限设成 8，Semaphore(8) 写得清清楚楚。上线一周，429 没少过"
     }
   ]
 }
