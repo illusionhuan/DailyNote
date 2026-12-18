@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-18T03:14:24.307094+00:00",
+  "updated_at": "2026-12-18T17:06:29.770655+00:00",
   "articles": [
     {
-      "title": "2026 年生产环境 AI 现状",
-      "url": "https://juejin.cn/post/7720174859372019752",
+      "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
+      "url": "https://juejin.cn/post/7719435503519891471",
       "source": "juejin",
-      "score": 394,
-      "raw_score": 94,
-      "comments": 0,
-      "author": "掘金安东尼",
+      "score": 758,
+      "raw_score": 6234,
+      "comments": 5,
+      "author": "蝎子莱莱爱打怪",
       "created_at": "",
-      "summary": "Vercel 根据 AI Gateway 付费团队 2025 年 12 月至 2026 年 11 月的匿名聚合流量，复盘模型支出与 token 量的双轨竞赛、开源模型占多数 token、智能体约占九"
+      "summary": "Skydive 是 OpenAI 在 2026 年 12 月 14 日发布的新功能，内置在 ChatGPT 的 macOS 桌面端里。你说一句话或者打一行字，它就能看着你的屏幕，替你点鼠标......"
     },
     {
-      "title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！",
-      "url": "https://juejin.cn/post/7720133947695530024",
+      "title": "同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕",
+      "url": "https://juejin.cn/post/7720206215184007206",
       "source": "juejin",
-      "score": 392,
-      "raw_score": 92,
-      "comments": 0,
-      "author": "狂师",
+      "score": 612,
+      "raw_score": 1152,
+      "comments": 10,
+      "author": "有来技术",
       "created_at": "",
-      "summary": "现在用 AI Agent 写代码，已经不稀奇了。 Claude Code、Codex 这类 Agent，很多人一天到晚开着用。用一个已经不够了，不少人同时跑三四个Agent"
+      "summary": "4 个 AI Agent 同时运行，3:2 的屏幕能带来多少提升？从多窗口分区、代码可视行数，到强光下的屏幕反光、深夜编码和多设备连接，分享明基 RD280UG 一个多月的实际使用体验。"
     },
     {
-      "title": "Dart 3.14 修了一个 DNS Rebinding 安全问题，把 iOS 无线调试给修坏了",
-      "url": "https://juejin.cn/post/7720151528859172902",
+      "title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
+      "url": "https://juejin.cn/post/7720228514255011859",
       "source": "juejin",
-      "score": 363,
-      "raw_score": 66,
+      "score": 530,
+      "raw_score": 451,
       "comments": 0,
-      "author": "恋猫de小郭",
+      "author": "ENCI",
       "created_at": "",
-      "summary": "无语啊，最近 Dart 的 #65151 这个问题确实有些无语，升级到 Flutter 3.50.1 之后，iOS 真机通过 Wi-Fi 调试的时候，App 可以正常编译、安装和启动，但是 Flutt"
+      "summary": "AI 圈最厉害的技术可能是剪辑：GPT-6.3 封神视频里，3A 城市用了五个工具，隔空打字靠键盘声，静音读唇 90 字只猜中 40 个。附三个问题，帮你识破夸大宣传。"
     },
     {
-      "title": "vibe coding 做小游戏上线篇：真正的瓶颈在 38 天备案和严格审核",
-      "url": "https://juejin.cn/post/7720206215183220774",
+      "title": "2027：AI 迎来十倍加速",
+      "url": "https://juejin.cn/post/7720244161286897679",
+      "source": "juejin",
+      "score": 506,
+      "raw_score": 340,
+      "comments": 0,
+      "author": "XiaoLei_Liu",
+      "created_at": "",
+      "summary": "AI 能力增长得有多快，企业又能跟上多少？硅谷投资人 Elad Gil 从智能体蜂群、组织重塑和科研突破谈起，解释他为什么看好 2027 年。"
+    },
+    {
+      "title": "估值 75 亿美元的 Jev，才 3 个月就不火了？",
+      "url": "https://juejin.cn/post/7720318537223340032",
+      "source": "juejin",
+      "score": 455,
+      "raw_score": 190,
+      "comments": 0,
+      "author": "蝎子莱莱爱打怪",
+      "created_at": "",
+      "summary": "前阵子，AI 圈几乎每天都在刷一个名字：Jev。 9 月中旬刚露面，才过了 24 天，背后的 TypeSafe AI 就拿了 8.7 亿美元融资，估值直接冲到 75 亿美元。那会儿朋友圈里全是“不废话"
+    },
+    {
+      "title": "开源 3 天狂揽 2.6 万 Star！用嘴就能让 AI 操作电脑，开源版 Skydive",
+      "url": "https://juejin.cn/post/7720444547285499919",
+      "source": "juejin",
+      "score": 421,
+      "raw_score": 128,
+      "comments": 0,
+      "author": "JavaGuide",
+      "created_at": "",
+      "summary": "最近 OpenAI 的 Skydive 非常火，用过的朋友都知道效果有多猛了，真的是惊为天人啊！ 国外有一个大佬，用 OpneAI Skydive 对其自己进行了逆向工程，花了 30 分钟就做了一个替"
+    },
+    {
+      "title": "不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA",
+      "url": "https://juejin.cn/post/7720444547286056975",
+      "source": "juejin",
+      "score": 341,
+      "raw_score": 51,
+      "comments": 1,
+      "author": "Cosolar",
+      "created_at": "",
+      "summary": "从 2022 年 62 页立场论文到 2026 年 H-JEPA 开源，系统拆解 JEPA 的预测对象、三网络架构、表征坍塌四代解法，以及它与 LLM 的路线之争和三条检验标准。"
+    },
+    {
+      "title": "Skydive：把智能体带入实时语音时代，背后的原理是什么？",
+      "url": "https://juejin.cn/post/7720484966560579593",
       "source": "juejin",
       "score": 324,
       "raw_score": 42,
       "comments": 0,
-      "author": "ZzT",
+      "author": "编程干货铺_喜康",
       "created_at": "",
-      "summary": "12 月 16 日晚《合合战团》1.0.8 正式上线微信小游戏。从开工到发布共 53 天，最后 38 天全卡在改名、两轮备案、首屏排查和被拒后的 30 小时全军换皮上。"
+      "summary": " 现在，能让 AI 操作电脑的智能体已经不止一个。 打开软件、点击按钮、填写表格，这些能力本身并"
     },
     {
-      "title": "从 Android 到鸿蒙：ArkTS 状态管理，脑子先换个挡",
-      "url": "https://juejin.cn/post/7720151342278606890",
+      "title": "AI 帮我打电话追退款，真能要回来吗？我翻完 8 个真实案例，把金额和耗时列了张表",
+      "url": "https://juejin.cn/post/7720312377871532066",
       "source": "juejin",
-      "score": 313,
-      "raw_score": 37,
+      "score": 324,
+      "raw_score": 42,
       "comments": 0,
-      "author": "yuxiyu",
+      "author": "afumu",
       "created_at": "",
-      "summary": "前言 我是个老 Android 开发，今年才第一次写鸿蒙应用。没有任何鸿蒙开发经验，靠着 Codex 帮忙，用一周左右的闲暇时间，把两个小应用《掌中魔术》和《就诊备忘录》从构思、编码一路做到了上架。下"
+      "summary": "AI 帮我打电话追退款，真能要回来吗？8 个公开案例列成表：480 美元订阅、350 美元误订、125 美元延误赔偿，谁拿回来了，花多久，卡在哪。"
     },
     {
-      "title": "第 5 期：要素聚合与热力图（密集点位场景）",
-      "url": "https://juejin.cn/post/7720145818410287146",
+      "title": "为什么有的程序员一直在做需求，而有的人却主导大型项目？",
+      "url": "https://juejin.cn/post/7720503508432453672",
+      "source": "juejin",
+      "score": 306,
+      "raw_score": 34,
+      "comments": 0,
+      "author": "皮皮林551",
+      "created_at": "",
+      "summary": "思考：做需求与做需求的差异 业务需求该怎么做 再说「技术深度」 获取做有深度事情的授权 技术深度不是唯一标准 最后 看到一个讨论帖，原文如下： 平时的工作如何体现一个人的技术深度？平时工作中很多时候需"
+    },
+    {
+      "title": "棉花织进布里，Token 没有：Vibe Coding 不是珍妮纺织机",
+      "url": "https://juejin.cn/post/7720484966560317449",
+      "source": "juejin",
+      "score": 298,
+      "raw_score": 31,
+      "comments": 0,
+      "author": "喵个咪",
+      "created_at": "",
+      "summary": "棉花织进布里，Token 没有：Vibe Coding 不是珍妮纺织机 引言：这个类比的两副面孔 「AI 编程，特别是 Vibe Coding，就是当代的珍妮纺织机。」 这个类比这两年被反复引用，最主"
+    },
+    {
+      "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
+      "url": "https://juejin.cn/post/7720476973432733736",
       "source": "juejin",
       "score": 289,
       "raw_score": 28,
       "comments": 0,
-      "author": "小鹿小陆",
+      "author": "王若风",
       "created_at": "",
-      "summary": "点位很多时，把每个点都画成独立标记会互相压盖、渲染卡顿。两种常用表达：**聚合（Cluster）** 把视野内邻近的点合并成一个分组图标，显示组内数量，放大后自动拆分；"
+      "summary": "我用 Three.js 做了一趟可以随时停下来的太阳系导览。试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头。"
     },
     {
-      "title": "如何搭建智能体成倍放大工作效能？只需七步",
-      "url": "https://juejin.cn/post/7720188244268548096",
+      "title": "Flutter——面试题（持续更新中）",
+      "url": "https://juejin.cn/post/7720470660510203938",
       "source": "juejin",
-      "score": 279,
-      "raw_score": 25,
+      "score": 286,
+      "raw_score": 27,
       "comments": 0,
-      "author": "Baihai_IDP",
+      "author": "Haha_bj",
       "created_at": "",
-      "summary": "作者 | Greg Isenberg 编译 | 岳 扬 这大概是关于如何使用 AI 智能体、并把它们的能力发挥到极致的实用指南。如果你正准备创业、找工作，或者想争取加薪，这很可能是当下最值得学的一项技"
+      "summary": "1、 Dart VM 的编译模式 Debug 模式：JIT（Just-In-Time）编译，支持热重载（Hot Reload，靠增量编译 + 保留 Widget 树状态实现，不重启 App、State"
     },
     {
-      "title": "Redis 持久化 | 数据备份策略：备份脚本返回成功，不代表这份备份能恢复",
-      "url": "https://juejin.cn/post/7720087762707546147",
+      "title": "🐍 Day 13 ： datetime 深度实战",
+      "url": "https://juejin.cn/post/7720457842181226532",
       "source": "juejin",
       "score": 268,
       "raw_score": 22,
       "comments": 0,
-      "author": "IT规划师",
+      "author": "知行砚",
       "created_at": "",
-      "summary": "上周有人把生产机的 dump.rdb scp 下来，15 MB，灌进测试实例，Redis 起不来。文件大小对、mtime 也对，就是读不出数据。备份这件事的坑，八成不在「生成文件」那一步，而在「文件被"
+      "summary": "上海时间晚上八点交的作业，在纽约报表中属于哪一天？先区分事件的瞬间和当地的日期。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学习目标 区分日历与时长 转换秒、"
     },
     {
-      "title": "数字六天没动，是稳住了还是没在算",
-      "url": "https://juejin.cn/post/7720145818411089962",
+      "title": "🐍 Day 14 · re 正则表达式实战：从匹配到替换的完整指南",
+      "url": "https://juejin.cn/post/7720461857262256182",
       "source": "juejin",
       "score": 264,
       "raw_score": 21,
       "comments": 0,
-      "author": "lyshlc",
+      "author": "知行砚",
       "created_at": "",
-      "summary": "早上八点半，流水线跑完，我照例先看三个数：决策条数、成交条数、成本占比。今天分别是 157、6、1.25%。三个都在动。 然后我翻到回撤那一栏，看见一行：vision/jp 28.78%，最低点 12"
-    },
-    {
-      "title": "工程实践 互斥锁先查后写仍会双赢",
-      "url": "https://juejin.cn/post/7720098273212858422",
-      "source": "juejin",
-      "score": 255,
-      "raw_score": 19,
-      "comments": 0,
-      "author": "不可能片场",
-      "created_at": "",
-      "summary": "防并发的脚本写久了，很容易产生一种错觉：只要加了锁，重复执行就被解决了。最近复查发布值守的 _runlock.py，我发现它虽然叫运行锁，获取锁的核心却是两步——先 status() 看有没有人持有，"
-    },
-    {
-      "title": "飞书妙记和通义听悟能直接转抖音、小红书、视频号链接吗？免费额度与飞书表格工作流对比",
-      "url": "https://juejin.cn/post/7720174738861785114",
-      "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
-      "comments": 0,
-      "author": "xwchris7",
-      "created_at": "",
-      "summary": "飞书妙记与通义听悟都不能直接解析抖音、小红书、视频号分享链接；公开短视频链接批量转写并导进飞书多维表格，更合适的是链接直转工具。本文对比三者的输入来源、免费额度与飞书工作流衔接。"
-    },
-    {
-      "title": "Rspack 源码解析（四十）：ProgressPlugin 如何 tap 二十多个 Hook 渲染进度条",
-      "url": "https://juejin.cn/post/7720151342279000106",
-      "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
-      "comments": 0,
-      "author": "Amos_zz",
-      "created_at": "",
-      "summary": "构建流程是一条 Hook 链。ProgressPlugin 不参与任何编译计算，只是在每个 Hook 触发时更新进度数字。它 tap 的 Hook 列表几乎覆盖了完整构建生命周期："
-    },
-    {
-      "title": "通过 Rspack 源码学 Rust（十）：泛型 T 与 trait 约束，怎样让合并规则复用",
-      "url": "https://juejin.cn/post/7720169294269349907",
-      "source": "juejin",
-      "score": 246,
-      "raw_score": 17,
-      "comments": 0,
-      "author": "Amos_zz",
-      "created_at": "",
-      "summary": "从 Rspack 配置合并学习泛型参数、trait 约束与 Option<T> 的条件实现，通过可运行示例和编译错误理解类型推断、嵌套复用及重叠实现的边界。"
-    },
-    {
-      "title": "YARN 工作机制：一个 MapReduce 作业从提交到完成，经历了什么？",
-      "url": "https://juejin.cn/post/7720194689072316425",
-      "source": "juejin",
-      "score": 235,
-      "raw_score": 15,
-      "comments": 0,
-      "author": "isfox",
-      "created_at": "",
-      "summary": "YARN 工作机制：一个 MapReduce 作业从提交到完成，经历了什么？ 你写了一个 MapReduce 作业，打包成 JAR，执行 hadoop jar 提交到集群。 然后呢？这个作业怎么变成了"
-    },
-    {
-      "title": "@ohos/webrtc 源码解读（三）：渲染管线——GL 与 Raster 双渲染器、矩阵合成与 I420 上屏",
-      "url": "https://juejin.cn/post/7720160295810023433",
-      "source": "juejin",
-      "score": 229,
-      "raw_score": 14,
-      "comments": 0,
-      "author": "OH_TPC",
-      "created_at": "",
-      "summary": "远端视频帧在鸿蒙上屏有两条路：GL 渲染器把 OES/RGB 纹理或 I420 三平面纹理经矩阵合成后 SwapBuffers，Raster 渲染器用 libyuv 把 I420 转 ABGR 直接写"
+      "summary": "Day 14 · re 正则表达式实战：从匹配到替换的完整指南 日志中既有格式错误，也有不存在的日期。先用正则提取结构，再检查日历规则。 各 Python 代码块可以单独保存为脚本运行。"
     }
   ]
 }
