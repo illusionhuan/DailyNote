@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-19T03:07:26.835184+00:00",
+  "updated_at": "2026-12-19T16:15:54.154792+00:00",
   "articles": [
     {
-      "title": "从一个 AI 助理到一套组织能力：火山引擎五步路径拆解如何从个人提效到组织提效",
-      "url": "https://juejin.cn/post/7720517035235573760",
+      "title": "RAG 召回率别用眼睛扫——20 条标注 + recall@k / MRR 评估器，一张 7 词的别名表把 recall@1 从 0.80 推到 0.90",
+      "url": "https://juejin.cn/post/7720544832405815359",
       "source": "juejin",
-      "score": 279,
-      "raw_score": 25,
+      "score": 268,
+      "raw_score": 22,
       "comments": 0,
-      "author": "大模型真好玩",
+      "author": "海螺_AIHCC",
       "created_at": "",
-      "summary": "个人用Agent提效显著，组织提效却面临困境。火山引擎五步路径拆解：从AI助理、AI同事到知识沉淀、Agent基建与FDE驻场，都在解决如何把个人提效变成组织能力的重要问题。"
+      "summary": "先上一张表。 同一份 26 块语料、同一批 20 条标注、同一个检索器，只动查询侧一样东西（一张别名表），三套配置的指标： 配置 查询侧做了什么 recall@1 95% CI recall@3 re"
     },
     {
-      "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
-      "url": "https://juejin.cn/post/7720539858326650890",
-      "source": "juejin",
-      "score": 276,
-      "raw_score": 24,
-      "comments": 0,
-      "author": "afumu",
-      "created_at": "",
-      "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。"
-    },
-    {
-      "title": "第十节: 带你全面理解 vue3 生命周期钩子：每个钩子什么时候调、该干什么",
-      "url": "https://juejin.cn/post/7720517035235065856",
+      "title": "以为接了 Codex 就能靠 tool_search 躺平？换个国产模型，现实很骨感",
+      "url": "https://juejin.cn/post/7720533743165177897",
       "source": "juejin",
       "score": 264,
       "raw_score": 21,
-      "comments": 1,
-      "author": "程序员付杰",
-      "created_at": "",
-      "summary": "逐个讲官网 12 个组合式生命周期钩子：父子组件调用顺序、DOM 何时可用、错误捕获、调试钩子，以及 KeepAlive 和 SSR 专用钩子，附真实运行输出。"
-    },
-    {
-      "title": "第 6 期：轨迹动画与航线模拟（路径组织、插值与时间驱动）",
-      "url": "https://juejin.cn/post/7720468462960099369",
-      "source": "juejin",
-      "score": 260,
-      "raw_score": 20,
       "comments": 0,
-      "author": "小鹿小陆",
+      "author": "程工造Agent",
       "created_at": "",
-      "summary": "轨迹动画是让一个移动对象（无人机、车辆、巡检设备）沿一组路径点位，按时间或速度连续移动，并同步绘制已走过的轨迹线；核心是**路径点位组织**、**位置插值**和**时间驱动更新**三件事。"
+      "summary": "130+ MCP 工具接入 Codex，原厂靠 tool_search 按需加载，换国产模型+网关实测 0/5 失明。从源码拆解曝光规划、BM25、协议往返与演进史，给出 4 条工具管理选型路线。"
     },
     {
-      "title": "刚刚，Gemini Helium正式发布， 免费使用！",
-      "url": "https://juejin.cn/post/7720477902139965480",
+      "title": "手撕完 Transformer 就能训 GPT 了？我踩完过拟合、扩数据、消融的坑给你看",
+      "url": "https://juejin.cn/post/7720654631596294179",
       "source": "juejin",
       "score": 255,
       "raw_score": 19,
       "comments": 0,
-      "author": "JavaGuide",
+      "author": "师夷长技以自愈",
       "created_at": "",
-      "summary": "你好，我是小 G。 Google 刚发布了新模型 Gemini Helium，这次也开放给了 Gemini 免费用户。 不过，大家也别抱太大的希望。 Helium 本来就是 Gemini 家族里体量偏"
+      "summary": "咱们把 RoPE、RMSNorm、SwiGLU、多头注意力（带 GQA）和 KV Cache 这些零件一个个手搓了出来。这一篇先把它们拼成一个手搓版 MiniGPT，然后搬上 4090 显卡训练"
     },
     {
-      "title": "存储篇：K8s 存储详解：PV 三种访问模式（RWO / ROX / RWX）到底怎么选？",
-      "url": "https://juejin.cn/post/7720539858326192138",
+      "title": "从 0 到 1 搭建自己的 Coding Agent（四）：模型与 Provider，流式、前缀缓存与无状态请求",
+      "url": "https://juejin.cn/post/7720599369592225843",
       "source": "juejin",
       "score": 255,
       "raw_score": 19,
       "comments": 0,
-      "author": "风吹稻子",
+      "author": "echoVic",
       "created_at": "",
-      "summary": "一、前言：一个容易混淆的概念 关联文章： K8s 存储核心：一文搞懂 PV 与 PVC（附完整实战） StorageClass 动态供应实战（告别手动创建 PV） 在上一篇 PV/PVC 实战中，我们"
+      "summary": "流式返回里两个 read_file 的参数交错到达，该执行哪个？流尾报错时用量算不算？这篇讲 Provider 这层：按调用 ID 组装参数，整次正常结束才交付候选，再谈前缀缓存和按 ID 接回结果。"
     },
     {
-      "title": "4 个 Agent 并行，人工确认先分 3 档",
-      "url": "https://juejin.cn/post/7720539858326781962",
+      "title": "在 Rokid Glasses 上做一款五子棋：从棋盘绘制到语音落子",
+      "url": "https://juejin.cn/post/7720844882848317466",
       "source": "juejin",
       "score": 251,
       "raw_score": 18,
       "comments": 0,
-      "author": "王中阳讲AI",
+      "author": "用户004472953825",
       "created_at": "",
-      "summary": "4 个 Agent 并行后，卡住进度的成了人的确认。把确认分 3 档，批签排队看、交付带证据包、越权命令执行前拦截。"
+      "summary": "做这个原因 我这个项目的出发点很实际。Rokid Glasses 的显示和输入条件都比较特殊：屏幕是 480x352 的单色绿显，颜色只有几档绿色透明度可用；输入主要靠镜腿触控，操作方式有限；如果要加"
     },
     {
-      "title": "一个支持性能检测的鸿蒙开发调试工具",
-      "url": "https://juejin.cn/post/7720476973433159720",
-      "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
-      "comments": 0,
-      "author": "程序员一鸣",
-      "created_at": "",
-      "summary": "自己便综合几个功能，研发了一个开发阶段的调试工具，只需引入一个悬浮小窗，就能把日志、接口、性能和环境切换全部集中到眼前。"
-    },
-    {
-      "title": "Seedance 2.6 实测：动作不飘了，指令听懂了，但最让我意外的是这一点",
-      "url": "https://juejin.cn/post/7720477902139867176",
-      "source": "juejin",
-      "score": 246,
-      "raw_score": 17,
-      "comments": 0,
-      "author": "北辰alk",
-      "created_at": "",
-      "summary": "Seedance 2.6 实测：动作不飘了，指令听懂了，但最让我意外的是这一点 用了一年 Seedance 2.5，我一度以为 AI 视频的瓶颈就在“听话”和“好看”之间反复横跳。想要动作利落，画面就"
-    },
-    {
-      "title": "昨天报的6笔，今天变成36笔",
-      "url": "https://juejin.cn/post/7720529661302210601",
-      "source": "juejin",
-      "score": 240,
-      "raw_score": 16,
-      "comments": 0,
-      "author": "lyshlc",
-      "created_at": "",
-      "summary": "昨天日报里我写了一句“今日成交 6 笔”。今早再查同一个库，12 月 18 日这一天的成交变成了 36 笔。两个数都是真的，也没人改账。 一个日期，两个都对的数 库里两张表的分工不一样： decisi"
-    },
-    {
-      "title": "LeetCode 62 不同路径：一道题讲透 DP、滚动数组和组合数学的三层优化",
-      "url": "https://juejin.cn/post/7720517035235999744",
+      "title": "Redis 持久化 | 持久化故障急救：RDB AOF 损坏修复",
+      "url": "https://juejin.cn/post/7720567791032860707",
       "source": "juejin",
       "score": 235,
       "raw_score": 15,
       "comments": 0,
-      "author": "Rain的Java大神之路",
+      "author": "IT规划师",
       "created_at": "",
-      "summary": "这题在大厂面试里出现频率高得离谱——看着简单，但面试官真正想看的，是你能不能从暴力递归一路优化到 O(1) 空间。今天这篇把五种解法、踩坑清单、高频追问一次讲透，准备面试的同学可以直接收藏背稿。 一、"
+      "summary": "RDB 校验和覆盖全文件，坏了没有修复工具，只能回副本或备份；AOF 判读看截断偏移，偏移接近末尾才算尾部损坏，--fix 只截不补，可能丢掉已确认的写入。给出判读三态、六步应急流程与三种不要修的判据"
     },
     {
-      "title": "@ohos/webrtc 源码解读（四）：硬件编解码——AVCodec 桥接、Surface/Buffer 双模式与时间戳配对",
-      "url": "https://juejin.cn/post/7720552744633155594",
+      "title": "🐍 Day 15 · os/sys/subprocess 系统与进程管理实战",
+      "url": "https://juejin.cn/post/7720577043797033014",
+      "source": "juejin",
+      "score": 235,
+      "raw_score": 15,
+      "comments": 0,
+      "author": "知行砚",
+      "created_at": "",
+      "summary": "同一条命令在终端执行成功，定时运行却失败。先检查解释器、工作目录、环境和退出状态。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学习目标 检查运行环境 安全传递"
+    },
+    {
+      "title": "零界零信任WebVPN（ZeroBound）功能、技术栈、实现与部署全解析",
+      "url": "https://juejin.cn/post/7720607429013405734",
       "source": "juejin",
       "score": 229,
       "raw_score": 14,
       "comments": 0,
-      "author": "OH_TPC",
+      "author": "qiaoyurensheng",
       "created_at": "",
-      "summary": "WebRTC 的编码接口是同步的 Encode()，OHOS AVCodec 是异步的 buffer 回调模型。@ohos/webrtc 的硬件编解码适配用输入 buffer 队列加条件变量衔接两种模"
+      "summary": "一套部署在内网、可对内提供统一入口的 应用级零信任访问网关（WebVPN）：员工只需一个统一入口完成身份认证与授权即可安全访问被授权的内网 Web 应用；管理员通过细粒度 RBAC、访问策略、MFA。"
     },
     {
-      "title": "知识编译claim消歧：先判断是否该改，再决定怎么改",
-      "url": "https://juejin.cn/post/7720487037556293668",
+      "title": "从十道真题到一次发版：Fundlix Eval 的证据链",
+      "url": "https://juejin.cn/post/7720567791033303075",
+      "source": "juejin",
+      "score": 229,
+      "raw_score": 14,
+      "comments": 0,
+      "author": "hpoenixf",
+      "created_at": "",
+      "summary": "先绑定待发候选、题和规则；旧原答只能解释旧候选，不能替新代码过关。执行端保留同一次运行的原答与状态，评分端只读这些材料；原答缺失仍保留题目。规则变更用原答另存重评；模型或候选变更才产生新运行。"
+    },
+    {
+      "title": "用 HarmonyOS Dev Assistant 做多端适配：一次开发、四端部署的架构体检",
+      "url": "https://juejin.cn/post/7720647533143359524",
+      "source": "juejin",
+      "score": 229,
+      "raw_score": 14,
+      "comments": 0,
+      "author": "闫东阳LordGalaxy",
+      "created_at": "",
+      "summary": "目录 安装与登录 Dev Assistant 背景：趣开发这套模板骨架 第一步：把「架构是否合理」变成可回答的问题 评审结论：官方三层架构的严格超集 第二步：字号功能的专项评审 第三步：三项优化的落地"
+    },
+    {
+      "title": "娃的英语口语，是从点小喇叭开始的",
+      "url": "https://juejin.cn/post/7720810996856225819",
+      "source": "juejin",
+      "score": 229,
+      "raw_score": 14,
+      "comments": 0,
+      "author": "fxss",
+      "created_at": "",
+      "summary": "前阵子想给娃做点英语启蒙，又不想一上来就正经报班。就用AI做了 宝宝学识屋的「口语书」。 每句话都配一张插画，英文下面带拼音和中文，点绿色小喇叭就能听发音。 页面不花哨，但内容挺实在：454句日常口语"
+    },
+    {
+      "title": "FormMaking 公式编辑器配置实战：动态值、自定义函数与 AI Skill 接入",
+      "url": "https://juejin.cn/post/7720541188005429298",
       "source": "juejin",
       "score": 222,
       "raw_score": 13,
       "comments": 0,
-      "author": "沛东的认知和实践",
+      "author": "GavinZhulei43052",
       "created_at": "",
-      "summary": "本地文档问答需要把长文转成可独立理解、可追溯的知识声明claim。本文记录一次逐候选消歧实验：即使逐条输入、开启 thinking、给足原文上下文，第一版仍同时出现漏改与过改，以及判断标准如何逐步修正"
+      "summary": "本文详解FormMaking公式编辑器在低代码表单中的核心应用：支持动态值计算、条件隐藏/禁用、动作执行条件及必填规则四类表达式配置；强调函数需宿主显式注册、同步纯计算约束、实时诊断与试算能力"
     },
     {
-      "title": "Agent超时重试，工单建了两次：用Langfuse给发布流程加一道回归测试",
-      "url": "https://juejin.cn/post/7720468462959869993",
+      "title": "🐍 Day 16 · pathlib — 现代路径操作之道",
+      "url": "https://juejin.cn/post/7720577043797065782",
       "source": "juejin",
       "score": 222,
       "raw_score": 13,
       "comments": 0,
-      "author": "ColinLin",
+      "author": "知行砚",
       "created_at": "",
-      "summary": "6道合成报修题，Agent通过率从50%升到83.3%，却把同一次报修建成了两张工单。用Langfuse追踪工具调用，再查数据库验证实际结果。附可复现的Python实验、评测集和发布拦截规则。"
+      "summary": "给作业文件统一加前缀时，最危险的情况是改了一半才发现目标重名。先做计划，再动文件。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学习目标 组合路径与检查后缀 遍"
     },
     {
-      "title": "误差、残差、偏差与方差：模型评估里最容易被混用的四个词",
-      "url": "https://juejin.cn/post/7720544832405405759",
+      "title": "本地搭建文生图环境：一套引擎跑三个模型",
+      "url": "https://juejin.cn/post/7720577043796951094",
       "source": "juejin",
-      "score": 200,
-      "raw_score": 10,
+      "score": 208,
+      "raw_score": 11,
       "comments": 0,
-      "author": "databook",
+      "author": "生锈的键盘",
       "created_at": "",
-      "summary": "做模型评估，有四个词总一起出现：误差、残差、偏差、方差。 它们都描述\"预测得准不准\"，却不在同一个层面。有人拿训练残差当最终误差，有人把偏差大当成方差大，结论就打架。 本文按一条线把四个词拆开：先分清"
+      "summary": "不用装 Python，也不用配 ComfyUI。用 stable-diffusion.cpp，把下载好的文件摆好位置，就能在本机出图。这篇记录完整搭建过程：下载、组装、命令行出图、Web 界面出图、L"
+    },
+    {
+      "title": "我写了一个程序，让端口占用无路可逃",
+      "url": "https://juejin.cn/post/7720654631596343331",
+      "source": "juejin",
+      "score": 180,
+      "raw_score": 8,
+      "comments": 0,
+      "author": "皮皮林551",
+      "created_at": "",
+      "summary": "作为一个 Java 工程师，经常会遇到这么个场景：IDEA 里的程序正在运行，此时直接关闭了 IDEA 而没有先关闭正在运行的服务。 在绝大多数情境下，此方式都无伤大雅，但总有一些抽风的场景运行的程序"
     }
   ]
 }
