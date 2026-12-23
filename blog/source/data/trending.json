@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-23T04:01:44.538175+00:00",
+  "updated_at": "2026-12-23T18:25:13.319888+00:00",
   "articles": [
     {
-      "title": "Opus5.6卖家秀和买家秀完整版",
-      "url": "https://juejin.cn/post/7722033861765382163",
+      "title": "2026俊劫年总：跳槽、买房、养孩子、转全栈",
+      "url": "https://juejin.cn/post/7721649524662304831",
       "source": "juejin",
-      "score": 417,
-      "raw_score": 123,
+      "score": 662,
+      "raw_score": 2056,
+      "comments": 19,
+      "author": "俊劫",
+      "created_at": "",
+      "summary": "几件大事：跳槽、买房、孩子2岁、转全栈，等等吧，按照时间线乱写，纯手写，无 AI，放心观看，再期待一下 2027 年"
+    },
+    {
+      "title": "为什么大厂前端出来，在小公司反而干不下去？",
+      "url": "https://juejin.cn/post/7722305708806176806",
+      "source": "juejin",
+      "score": 546,
+      "raw_score": 538,
+      "comments": 5,
+      "author": "ErpanOmer",
+      "created_at": "",
+      "summary": "大厂高级前端阿远入职小公司四个月后离职，因缺乏基建、流程错位、老板重结果轻规范，揭示大厂与小公司能力模型差异，强调先拿结果换信任再推规范。"
+    },
+    {
+      "title": "写给 Captain 的一封信",
+      "url": "https://juejin.cn/post/7722332039302709284",
+      "source": "juejin",
+      "score": 453,
+      "raw_score": 185,
+      "comments": 8,
+      "author": "XCaptain",
+      "created_at": "",
+      "summary": "写给 Captain 的一封信 2026 年 12 月 23 日，距离这一年结束还有 8 天。 此刻的你正坐在去往机场的路上，去准备三天后的年度大会，我知道你可能有点疲惫，因为昨天的你 2 点才睡觉。"
+    },
+    {
+      "title": "模型内卷、MITNC 与 Kimi 3.2 Flash：说三件事",
+      "url": "https://juejin.cn/post/7722413897471803401",
+      "source": "juejin",
+      "score": 363,
+      "raw_score": 66,
+      "comments": 0,
+      "author": "stormzhangV",
+      "created_at": "",
+      "summary": "模型跑分交替领先，不必追着新品换，手里有两家顺手的就够；支持 MITNC 抵制 A 畜，它已无领先优势；Kimi 3.2 Flash 快且便宜，日常任务推理开 high 档即可。"
+    },
+    {
+      "title": "让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界",
+      "url": "https://juejin.cn/post/7722340985144868927",
+      "source": "juejin",
+      "score": 349,
+      "raw_score": 56,
+      "comments": 0,
+      "author": "Cosolar",
+      "created_at": "",
+      "summary": "凌晨 2 点 17 分，一条线路延迟告警写进了 Kafka。值班员 2 点 24 分才在手机上看到它，然后打开拓扑图确认影响范围，翻最近有没有配置变更，再去运维手册里找排查步骤——真正开始分析时，距离"
+    },
+    {
+      "title": "用 AI 搭项目，前端到底怎么选？从全链路到选型的一次梳理",
+      "url": "https://juejin.cn/post/7722320783217639439",
+      "source": "juejin",
+      "score": 348,
+      "raw_score": 55,
+      "comments": 0,
+      "author": "前端小张同学_全栈",
+      "created_at": "",
+      "summary": "大家好，我是前端小张同学。最近整理这一年的全栈学习，我发现一个普遍问题：很多人用 AI 写代码很快，但说不清一个项目前后端到底该选哪些技术。去年这个时候我还在上家单位专心写前端，今年来到新公司，已经在"
+    },
+    {
+      "title": "不写 Claude Code 了改用谁？我把 HN 那条 1328 分帖的 269 条回答数了一遍",
+      "url": "https://juejin.cn/post/7722332039303315492",
+      "source": "juejin",
+      "score": 344,
+      "raw_score": 53,
+      "comments": 0,
+      "author": "afumu",
+      "created_at": "",
+      "summary": "HN 一条 1328 分帖问「不写 Claude Code 了用谁」，269 条回答我按关键词数了一遍：OpenAI 101、中国模型 96、Google 83，附 5 个自测。"
+    },
+    {
+      "title": "后端单体还是微服务？Redis、MQ、MySQL 什么时候才该上",
+      "url": "https://juejin.cn/post/7722320783217655823",
+      "source": "juejin",
+      "score": 338,
+      "raw_score": 49,
       "comments": 1,
-      "author": "甲维斯",
+      "author": "前端小张同学_全栈",
       "created_at": "",
-      "summary": "最近这段时间被 AI 效果饱和式攻击了，大脑都麻了。 由于 GPT 6.3 太惊艳了，导致大家总结出来两条规律，一条就是“大睡理论”，一条就是“AI 时代的天才是 1% 的灵感加 99% 的 Toke"
+      "summary": "大家好，我是前端小张同学,上一篇把前端选型和全链路全景梳理完了，这篇聊后端。我自己是前端出身，后端这一年是边做边补的，不敢说把复杂企业架构都摸透了，但这套\"先看规模、再选组件\"的思路，是我踩过一些坑之"
     },
     {
-      "title": "操，GPT给我骂爽了",
-      "url": "https://juejin.cn/post/7722015328831225871",
+      "title": "Mistral 一天发了两样东西：$74.99 的 Max 档和一支「Bell Labs 式」的科学团队，我把两页公告对着读",
+      "url": "https://juejin.cn/post/7722374273641840666",
       "source": "juejin",
-      "score": 409,
-      "raw_score": 111,
-      "comments": 2,
-      "author": "小帅不太帅",
-      "created_at": "",
-      "summary": "年底 AI 总结大赛开始，我把群里流传的那句提示词发给了 GPT，让它按过去聊天记录放开了吐槽我，结果句句扎心直接给我骂爽了，一字未改贴出来。"
-    },
-    {
-      "title": "看短剧，取消烦人的广告！用 GKD 把红果短剧广告自动跳过",
-      "url": "https://juejin.cn/post/7722028853812314162",
-      "source": "juejin",
-      "score": 399,
-      "raw_score": 99,
-      "comments": 1,
-      "author": "SimonKing",
-      "created_at": "",
-      "summary": "最近红果短剧的的广告着实有点多，原来看一整季才出一两个广告，现在每隔一两集就一个广告，真的很烦人，要么忍受要么充值才能去广告。 之前用过类似李跳跳的软件，但是后来不能用了。"
-    },
-    {
-      "title": "Shorebird 终于支持 Flutter 资源热更新了，这波算是填了大坑了",
-      "url": "https://juejin.cn/post/7722011191166877705",
-      "source": "juejin",
-      "score": 387,
-      "raw_score": 87,
+      "score": 313,
+      "raw_score": 37,
       "comments": 0,
-      "author": "恋猫de小郭",
+      "author": "afumu",
       "created_at": "",
-      "summary": "以前用 Shorebird 给 Flutter 发热更新，你应该会遇到这种“莫名其妙”的问题，比如你就把页面上的 Icons.home 换成了 Icons.rocket_launch，结果打补丁的时候"
+      "summary": "12 月 22 日 Mistral 发了两样东西：$74.99 的 Vibe Max 档和 Discovery 科学团队。我把两页公告和 423 条 HN 评论对着读，附 4 条自查。"
     },
     {
-      "title": "英伟达开源 AI 操作电脑神器、手机跑 35B 大模型、游戏开发 Skills，GitHub 上这 4 个项目有点意思！",
-      "url": "https://juejin.cn/post/7721986132427718697",
+      "title": "既然有组件了，尤雨溪为什么还要设计插槽？",
+      "url": "https://juejin.cn/post/7722404239179726898",
       "source": "juejin",
-      "score": 352,
-      "raw_score": 58,
-      "comments": 2,
-      "author": "JavaGuide",
-      "created_at": "",
-      "summary": "英伟达最近开源了一个能让 AI 操作电脑的项目，叫 NOCA。你可以让它打开浏览器查车票，也可以让它照着批注改论文。 翻了下英伟达给的例子，我觉得最有意思的是让 AI 录一张 GIF。动图都存到桌面上"
-    },
-    {
-      "title": "GPT-6.3 Astra大家的玩法，GitHub 上有人整理了 700 多个案例。",
-      "url": "https://juejin.cn/post/7722015651049373736",
-      "source": "juejin",
-      "score": 346,
-      "raw_score": 54,
+      "score": 311,
+      "raw_score": 36,
       "comments": 0,
-      "author": "逛逛GitHub",
+      "author": "Mh",
       "created_at": "",
-      "summary": "前段时间我不是给大家分享过一个开源项目嘛，叫 Awesome Fable 5.2。 这个项目里面收录的小游戏，《黑神话：悟空》的制作人冯骥当时也玩了好几个。 不知道大家还记不记"
+      "summary": "你有没有想过一个问题：既然已经有组件了，为什么还要设计插槽呢？🤷 组件和插槽到底差在哪？插槽有什么是组件不具备的能力？ 以前学插槽，关心它是什么、有几种、怎么用。"
     },
     {
-      "title": "Superpowers 插件很可能正在让你的 AI 编码智能体变差",
-      "url": "https://juejin.cn/post/7722015328830570511",
+      "title": "我给 Windows 写了个免费开源五合一工具：剪贴板、截图标注、贴图、录屏，解压即用",
+      "url": "https://juejin.cn/post/7722478165332066314",
       "source": "juejin",
-      "score": 339,
-      "raw_score": 50,
+      "score": 308,
+      "raw_score": 35,
       "comments": 0,
-      "author": "掘金安东尼",
+      "author": "阿康zz",
       "created_at": "",
-      "summary": "以前有人建议每当新模型发布，就删掉你的智能体指令和技能，我总会对此不以为然。AGENTS.md 和技能告诉 AI 智能体你喜欢它怎样工作。如果一个插件能让我的编码智能体先写计划、测试代码、审查补丁，然"
+      "summary": "PastePlus v0.22.0 Windows 原生绿色便携版：不套 Electron，把晾衣架剪贴板、共享序号截图标注、屏幕钉图、本地 OCR 和自动运镜录屏收进一个免费开源工具，解压即用。"
     },
     {
-      "title": "追热点总慢半拍？我用GPT6.3重构了内容工作台",
-      "url": "https://juejin.cn/post/7722041049229344819",
+      "title": "FastAPI 最佳实践：从 lifespan 到全局异常的五层工程结构",
+      "url": "https://juejin.cn/post/7722351592587362330",
       "source": "juejin",
-      "score": 306,
-      "raw_score": 34,
+      "score": 303,
+      "raw_score": 33,
       "comments": 0,
-      "author": "橙序员小站",
+      "author": "SoaringHeart",
       "created_at": "",
-      "summary": "群里已经刷屏了，你才刚打开搜索框。等你写完，大家已经在聊下一件事。 以前我也以为这是手速问题。直到我花6天，把自己做的内容工作台拆了重做，才发现：真正慢的，是那条一直在等“开始键”的流程。 我是这个项"
+      "summary": "一、需求来源 / 问题背景 「写 FastAPI 接口时遇到一个痛点：路由里混着 session 创建、参数校验、异常处理，重复代码越写越厚。」 接口能跑不等于能上生产：资源要按序启停，依赖要能复用，"
     },
     {
-      "title": "AI Agent 数据太难洗？AgentLoop 智能管线，10 分钟对话直出！",
-      "url": "https://juejin.cn/post/7722059638014771219",
+      "title": "实测 5 大 AI Agent 画图工具（12 任务）：Mermaid 129 个 foreignObject 盲区与真实权衡",
+      "url": "https://juejin.cn/post/7722382025471000627",
       "source": "juejin",
       "score": 295,
       "raw_score": 30,
       "comments": 0,
-      "author": "阿里云云原生",
+      "author": "也无风雨也雾晴",
       "created_at": "",
-      "summary": "作者：执少 阿里云 AgentLoop 智能数据管线正式发布：所见即所得，对话构建 AI Agent 数据管线 AI Agent 爆发之后，为什么“洗数据”反而成立最大瓶颈？ 从企业自建的多智能体系统"
+      "summary": "让 Claude Code / Codex / Cursor 画架构图时，大家第一反应往往是 Mermaid。但它为什么一遇到复杂流程图、ERD 就连线重叠、标签被裁切？我们没有靠截图“体感评测”，而"
     },
     {
-      "title": "用 AI 写歌、做游戏：一个普通创作者的「个人媒体」实践",
-      "url": "https://juejin.cn/post/7722068196181688329",
+      "title": "Flutter 之 ColoredBox",
+      "url": "https://juejin.cn/post/7722332039303544868",
       "source": "juejin",
-      "score": 289,
-      "raw_score": 28,
+      "score": 279,
+      "raw_score": 25,
       "comments": 0,
-      "author": "Baihai_IDP",
+      "author": "好的佩奇",
       "created_at": "",
-      "summary": "作者 | Benj Edwards 编译 | 岳扬 2022 年底，我母亲摔断了髋骨，由此开启了一段漫长的搬家过程 —— 她要搬离那栋自1987年起就属于自己的房子。2024 年底，在清理房子的最后阶"
+      "summary": "ColoredBox 用指定颜色绘制多大的区域，取决于它最终拿到的尺寸。本文结合运行截图和 Flutter 3.50.4 源码，拆解组件的参数、布局、绘制与更新，并附上完整的可运行对照程序。"
     },
     {
-      "title": "AI Native SAST：白盒安全审计的工程化探索",
-      "url": "https://juejin.cn/post/7722041049230114867",
+      "title": "外包甲方最爱！12个最火开源后台，轻松搞定企业级项目",
+      "url": "https://juejin.cn/post/7722328608325386274",
       "source": "juejin",
       "score": 272,
       "raw_score": 23,
       "comments": 0,
-      "author": "货拉拉技术",
+      "author": "皮皮林551",
       "created_at": "",
-      "summary": "以工程化手段管理审计范围、共享认知与对抗性验证，让 AI 白盒代码审计在企业场景下持续、可信地运转。"
-    },
-    {
-      "title": "MySQL 实战(一):磁盘满了 —— 报错、卡死、起不来,以及每种文件怎么安全腾空间(5.7.44 实测)",
-      "url": "https://juejin.cn/post/7721973309405167667",
-      "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 0,
-      "author": "xiaoqiMikko",
-      "created_at": "",
-      "summary": "MySQL 5.7 磁盘满实测:表满报 1114、写 binlog 卡在 query end、超时的写入其实已提交;rm binlog 和慢日志的后果,OPTIMIZE 救不了急"
-    },
-    {
-      "title": "每日认知拓展 · 第 001 期：为什么一个各项指标都更优秀的系统，最终却输给了竞争对手？",
-      "url": "https://juejin.cn/post/7722015651049504808",
-      "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
-      "comments": 0,
-      "author": "掘金者阿豪",
-      "created_at": "",
-      "summary": "每日认知拓展 · 第 001 期 2026 年 12 月 23 日 为什么一个各项指标都更优秀的系统，最终却输给了竞争对手？ 01. 假如你正在决定淘汰一家 AI 模型供应商 假设你经营着一个 AI "
-    },
-    {
-      "title": "从 Thread 到协程：Android 现代化并发模型的分层落地实践",
-      "url": "https://juejin.cn/post/7721986132427407401",
-      "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
-      "comments": 0,
-      "author": "小巫debug日记",
-      "created_at": "",
-      "summary": "一、为什么要从传统并发模型迁移 Android 早期的并发手段是围绕操作系统线程和主线程消息循环搭建的：Thread + Handler/Looper 做线程间通信，AsyncTask 做轻量后台任务"
-    },
-    {
-      "title": "k8s集群\"幽灵证书\"故障排查复盘",
-      "url": "https://juejin.cn/post/7722011191165976585",
-      "source": "juejin",
-      "score": 208,
-      "raw_score": 11,
-      "comments": 0,
-      "author": "码农的日常",
-      "created_at": "",
-      "summary": "周四晚上十一点多发版时K8s 集群里多个Deployment 无法正常创建 Pod。但整个集群目前来说是正常的，已经在跑的服务还没有异常；事件信息里反复出现同一句话： x509 证书过期，看起来是个很"
+      "summary": "1. D2admin 图片 2. vue-element-admin 图片 3. JEECG-BOOT 图片 4. GIN-VUE-ADMIN 图片 5. vue-admin-beautiful im"
     }
   ]
 }
