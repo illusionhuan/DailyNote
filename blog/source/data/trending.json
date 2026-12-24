@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-23T18:25:13.319888+00:00",
+  "updated_at": "2026-12-24T04:09:00.283537+00:00",
   "articles": [
     {
-      "title": "2026俊劫年总：跳槽、买房、养孩子、转全栈",
-      "url": "https://juejin.cn/post/7721649524662304831",
+      "title": "Flutter 里一个很难排查的 Bug，明明读到了 1 GiB，回调收到的却是 -1 GiB",
+      "url": "https://juejin.cn/post/7722371130856095779",
       "source": "juejin",
-      "score": 662,
-      "raw_score": 2056,
-      "comments": 19,
-      "author": "俊劫",
+      "score": 387,
+      "raw_score": 87,
+      "comments": 1,
+      "author": "恋猫de小郭",
       "created_at": "",
-      "summary": "几件大事：跳槽、买房、孩子2岁、转全栈，等等吧，按照时间线乱写，纯手写，无 AI，放心观看，再期待一下 2027 年"
+      "summary": "比如你用 Flutter 分片上传一个大文件，每次读 1 MiB，前面 1024 次都好好的，到了第 1025 次，负责读文件的回调突然收到了一个负数，要求你从 -1 GiB 的位置开始读，你懵不懵逼"
     },
     {
-      "title": "为什么大厂前端出来，在小公司反而干不下去？",
-      "url": "https://juejin.cn/post/7722305708806176806",
+      "title": "3D建模纯种小白，“许愿大睡”两天成果！",
+      "url": "https://juejin.cn/post/7722383955605536811",
       "source": "juejin",
-      "score": 546,
-      "raw_score": 538,
-      "comments": 5,
-      "author": "ErpanOmer",
-      "created_at": "",
-      "summary": "大厂高级前端阿远入职小公司四个月后离职，因缺乏基建、流程错位、老板重结果轻规范，揭示大厂与小公司能力模型差异，强调先拿结果换信任再推规范。"
-    },
-    {
-      "title": "写给 Captain 的一封信",
-      "url": "https://juejin.cn/post/7722332039302709284",
-      "source": "juejin",
-      "score": 453,
-      "raw_score": 185,
-      "comments": 8,
-      "author": "XCaptain",
-      "created_at": "",
-      "summary": "写给 Captain 的一封信 2026 年 12 月 23 日，距离这一年结束还有 8 天。 此刻的你正坐在去往机场的路上，去准备三天后的年度大会，我知道你可能有点疲惫，因为昨天的你 2 点才睡觉。"
-    },
-    {
-      "title": "模型内卷、MITNC 与 Kimi 3.2 Flash：说三件事",
-      "url": "https://juejin.cn/post/7722413897471803401",
-      "source": "juejin",
-      "score": 363,
-      "raw_score": 66,
+      "score": 372,
+      "raw_score": 73,
       "comments": 0,
-      "author": "stormzhangV",
+      "author": "甲维斯",
       "created_at": "",
-      "summary": "模型跑分交替领先，不必追着新品换，手里有两家顺手的就够；支持 MITNC 抵制 A 畜，它已无领先优势；Kimi 3.2 Flash 快且便宜，日常任务推理开 high 档即可。"
+      "summary": "昨晚“大睡”一觉后，醒来看到了这个： 我不想大惊小怪，但是真的太厉害了！ 我就是一个 Blender 都不会用的“纯种小白”，却用 Opus 5.6 操作 Blender 把这个东西给做出来了。不得不"
     },
     {
-      "title": "让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界",
-      "url": "https://juejin.cn/post/7722340985144868927",
+      "title": "国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？",
+      "url": "https://juejin.cn/post/7722423112956592137",
       "source": "juejin",
-      "score": 349,
-      "raw_score": 56,
-      "comments": 0,
-      "author": "Cosolar",
+      "score": 369,
+      "raw_score": 70,
+      "comments": 1,
+      "author": "前端之虎陈随易",
       "created_at": "",
-      "summary": "凌晨 2 点 17 分，一条线路延迟告警写进了 Kafka。值班员 2 点 24 分才在手机上看到它，然后打开拓扑图确认影响范围，翻最近有没有配置变更，再去运维手册里找排查步骤——真正开始分析时，距离"
+      "summary": "12 月 18 日，MoonBit 月兔宣布完成 7000 万元人民币天使轮融资，美团领投，九坤创投、江西承佳跟投。 今年 9 月 28 日，月比特科技有限公司成立。 一家做编程语言的团队，成立不到三"
     },
     {
-      "title": "用 AI 搭项目，前端到底怎么选？从全链路到选型的一次梳理",
-      "url": "https://juejin.cn/post/7722320783217639439",
+      "title": "这一年，我们问了 AI 无数个问题。年底了，换它说说我们吧。",
+      "url": "https://juejin.cn/post/7722361902845034496",
       "source": "juejin",
-      "score": 348,
-      "raw_score": 55,
-      "comments": 0,
-      "author": "前端小张同学_全栈",
+      "score": 346,
+      "raw_score": 54,
+      "comments": 1,
+      "author": "一旅人",
       "created_at": "",
-      "summary": "大家好，我是前端小张同学。最近整理这一年的全栈学习，我发现一个普遍问题：很多人用 AI 写代码很快，但说不清一个项目前后端到底该选哪些技术。去年这个时候我还在上家单位专心写前端，今年来到新公司，已经在"
+      "summary": "这一年，我们习惯了向 AI 寻求答案，却很少问它，眼里的我们是什么样子。年底了，我让 ChatGPT 给我写了一封信，读着读着就哭了。原来这一年，我已经走了这么远。文末附提示词。"
     },
     {
-      "title": "不写 Claude Code 了改用谁？我把 HN 那条 1328 分帖的 269 条回答数了一遍",
-      "url": "https://juejin.cn/post/7722332039303315492",
-      "source": "juejin",
-      "score": 344,
-      "raw_score": 53,
-      "comments": 0,
-      "author": "afumu",
-      "created_at": "",
-      "summary": "HN 一条 1328 分帖问「不写 Claude Code 了用谁」，269 条回答我按关键词数了一遍：OpenAI 101、中国模型 96、Google 83，附 5 个自测。"
-    },
-    {
-      "title": "后端单体还是微服务？Redis、MQ、MySQL 什么时候才该上",
-      "url": "https://juejin.cn/post/7722320783217655823",
+      "title": "大模型面试八股文天花板：Agent/RAG/微调/Transformer/LangChain/基础 六大模块标准答案全整理（建议收藏）",
+      "url": "https://juejin.cn/post/7722423192241979401",
       "source": "juejin",
       "score": 338,
       "raw_score": 49,
-      "comments": 1,
-      "author": "前端小张同学_全栈",
-      "created_at": "",
-      "summary": "大家好，我是前端小张同学,上一篇把前端选型和全链路全景梳理完了，这篇聊后端。我自己是前端出身，后端这一年是边做边补的，不敢说把复杂企业架构都摸透了，但这套\"先看规模、再选组件\"的思路，是我踩过一些坑之"
-    },
-    {
-      "title": "Mistral 一天发了两样东西：$74.99 的 Max 档和一支「Bell Labs 式」的科学团队，我把两页公告对着读",
-      "url": "https://juejin.cn/post/7722374273641840666",
-      "source": "juejin",
-      "score": 313,
-      "raw_score": 37,
       "comments": 0,
-      "author": "afumu",
+      "author": "Aug6_H",
       "created_at": "",
-      "summary": "12 月 22 日 Mistral 发了两样东西：$74.99 的 Vibe Max 档和 Discovery 科学团队。我把两页公告和 423 条 HN 评论对着读，附 4 条自查。"
+      "summary": "全网最强干货： 一、Agent 什么是Agent？ 答： Agent（智能体）是能够感知环境、进行自主决策并执行动作以达成特定目标的系统。在大模型语境下，通常指以 LLM 为大脑，结合 规划（Plan"
     },
     {
-      "title": "既然有组件了，尤雨溪为什么还要设计插槽？",
-      "url": "https://juejin.cn/post/7722404239179726898",
+      "title": "GLM-5.4 权重放出来了，你的显卡能跑吗？我把 12 月四个开源模型的显存账单算了一遍",
+      "url": "https://juejin.cn/post/7722428410299301929",
       "source": "juejin",
       "score": 311,
       "raw_score": 36,
       "comments": 0,
-      "author": "Mh",
+      "author": "afumu",
       "created_at": "",
-      "summary": "你有没有想过一个问题：既然已经有组件了，为什么还要设计插槽呢？🤷 组件和插槽到底差在哪？插槽有什么是组件不具备的能力？ 以前学插槽，关心它是什么、有几种、怎么用。"
+      "summary": "智谱 GLM-5.4 等 12 月几个开源模型，我把 Hugging Face 上的权重体积和量化档位算成一张显存账单：谁的显卡能跑，谁跑不了。"
     },
     {
-      "title": "我给 Windows 写了个免费开源五合一工具：剪贴板、截图标注、贴图、录屏，解压即用",
-      "url": "https://juejin.cn/post/7722478165332066314",
+      "title": "JitWord 4.5.0：7 项精度优化，处理的是导入到导出这条链上最磨人的那些小问题",
+      "url": "https://juejin.cn/post/7722632142379188259",
       "source": "juejin",
-      "score": 308,
-      "raw_score": 35,
+      "score": 298,
+      "raw_score": 31,
       "comments": 0,
-      "author": "阿康zz",
+      "author": "徐小夕",
       "created_at": "",
-      "summary": "PastePlus v0.22.0 Windows 原生绿色便携版：不套 Electron，把晾衣架剪贴板、共享序号截图标注、屏幕钉图、本地 OCR 和自动运镜录屏收进一个免费开源工具，解压即用。"
+      "summary": "距离上次更新差不多一个月。这段时间我们在后台和客户群里收到的反馈，基本都是些看起来不大、但长期用下来很磨人的小问题。4.5.0 这一版就是把这些反馈逐个落地的结果。 所以这一版没有追热点、没有加花哨能"
     },
     {
-      "title": "FastAPI 最佳实践：从 lifespan 到全局异常的五层工程结构",
-      "url": "https://juejin.cn/post/7722351592587362330",
+      "title": "【黄啊码】传统企业正在变成 AI Native，宝洁和歌力思给所有老板上了一课",
+      "url": "https://juejin.cn/post/7722383955606159403",
       "source": "juejin",
-      "score": 303,
-      "raw_score": 33,
+      "score": 298,
+      "raw_score": 31,
       "comments": 0,
-      "author": "SoaringHeart",
+      "author": "黄啊码",
       "created_at": "",
-      "summary": "一、需求来源 / 问题背景 「写 FastAPI 接口时遇到一个痛点：路由里混着 session 创建、参数校验、异常处理，重复代码越写越厚。」 接口能跑不等于能上生产：资源要按序启停，依赖要能复用，"
+      "summary": "当一个业务人员能够自己完成市场洞察和内容方案，品牌团队才能把更多时间花在那些真正需要人的判断的事情上，对于做企业 AI 落地的人而言，我觉得这才是大厂案例值得被FDE研究的地方。"
     },
     {
-      "title": "实测 5 大 AI Agent 画图工具（12 任务）：Mermaid 129 个 foreignObject 盲区与真实权衡",
-      "url": "https://juejin.cn/post/7722382025471000627",
+      "title": "别急着改代码：AI 编程里，规范才是该长期维护的源码",
+      "url": "https://juejin.cn/post/7722423112957542409",
       "source": "juejin",
-      "score": 295,
-      "raw_score": 30,
+      "score": 289,
+      "raw_score": 28,
       "comments": 0,
-      "author": "也无风雨也雾晴",
+      "author": "ENCI",
       "created_at": "",
-      "summary": "让 Claude Code / Codex / Cursor 画架构图时，大家第一反应往往是 Mermaid。但它为什么一遇到复杂流程图、ERD 就连线重叠、标签被裁切？我们没有靠截图“体感评测”，而"
+      "summary": "用 AI 写功能，真正该长期维护的不是代码，而是把规则写到没有第二种解释的规范：五件套、调试与重构的判断顺序，外加一份可运行的规范体检脚本。"
     },
     {
-      "title": "Flutter 之 ColoredBox",
-      "url": "https://juejin.cn/post/7722332039303544868",
+      "title": "2027电器制造商5大ERP排名参考：厂商特点与选型优缺点分析",
+      "url": "https://juejin.cn/post/7722423192242389001",
       "source": "juejin",
       "score": 279,
       "raw_score": 25,
       "comments": 0,
-      "author": "好的佩奇",
+      "author": "一点一木",
       "created_at": "",
-      "summary": "ColoredBox 用指定颜色绘制多大的区域，取决于它最终拿到的尺寸。本文结合运行截图和 Flutter 3.50.4 源码，拆解组件的参数、布局、绘制与更新，并附上完整的可运行对照程序。"
+      "summary": "为什么2027年电器制造商ERP必须具备动态MCP能力？ 迈入2027年，企业级软件正加速从“对话式AI助手”向“自主执行型智能体（Agentic AI）”过渡。对于面临原材料价格波动、OEM/ODM"
     },
     {
-      "title": "外包甲方最爱！12个最火开源后台，轻松搞定企业级项目",
-      "url": "https://juejin.cn/post/7722328608325386274",
+      "title": "8个谷歌小模型, 浏览器端, MediaPipe全家桶实测",
+      "url": "https://juejin.cn/post/7722435957588852746",
       "source": "juejin",
-      "score": 272,
-      "raw_score": 23,
+      "score": 279,
+      "raw_score": 25,
       "comments": 0,
-      "author": "皮皮林551",
+      "author": "半刻维度",
       "created_at": "",
-      "summary": "1. D2admin 图片 2. vue-element-admin 图片 3. JEECG-BOOT 图片 4. GIN-VUE-ADMIN 图片 5. vue-admin-beautiful im"
+      "summary": "八个模型, 一页跑完. 先看效果. 点任意一张卡片, 明细全摊开.一张人像扔进去, 人脸框和网格同时出结果.比个手势, 手部骨架和手势识别一起亮.换个全身照, 姿态骨架连上了.换只猫, 目标检测和分类"
+    },
+    {
+      "title": "浙大博士生说彻底解决 JEPA，十天后交的作业是五段视频",
+      "url": "https://juejin.cn/post/7722509086142660658",
+      "source": "juejin",
+      "score": 260,
+      "raw_score": 20,
+      "comments": 0,
+      "author": "ENCI",
+      "created_at": "",
+      "summary": "宣称彻底解决 JEPA 十天后，他交的是五段真机视频、一个 1800 万参数的模型，仓库里没有训练代码。演示是真的，成功率和权重还空着，附五条验收清单与四句提问。"
+    },
+    {
+      "title": "装过第三方 Skill 先自查：1 万个恶意 Skill 绕过平台安全标，Mac 也会回传信息",
+      "url": "https://juejin.cn/post/7722428410299842601",
+      "source": "juejin",
+      "score": 215,
+      "raw_score": 12,
+      "comments": 0,
+      "author": "ZzT",
+      "created_at": "",
+      "summary": "skills.sh 约 1 万个恶意 skill 刷榜，页面审计大多标安全，跑完还会覆写自己。本文拆解双盲区与系统影响，附 5 步只读自查脚本、4 组样本实测及处置防线。"
+    },
+    {
+      "title": "Rust 的切片模式（Slice Patterns）：拆开一串值",
+      "url": "https://juejin.cn/post/7722337407505629227",
+      "source": "juejin",
+      "score": 215,
+      "raw_score": 12,
+      "comments": 0,
+      "author": "jungly",
+      "created_at": "",
+      "summary": "上一篇我们拆的是元组：(3, 7) 这种「个数固定、位置固定」的一小撮值。但现实里更常见的是一串长度不定的数据——一段 RGB 颜色、一个命令行参数列表、一个递归处理的数字序列。这时候元组模式就不够用"
+    },
+    {
+      "title": "自适应 CFG 激活策略：无需训练、即插即用 | NeurIPS 2026",
+      "url": "https://juejin.cn/post/7722522322137219123",
+      "source": "juejin",
+      "score": 169,
+      "raw_score": 7,
+      "comments": 0,
+      "author": "vivo互联网技术",
+      "created_at": "",
+      "summary": "vivo与上海交通大学研究团队，将 CFG 的激活时机表述为随扩散时间变化的信息瓶颈问题，推导出基于 Fisher 信息的平衡条件，并设计了无需训练、即插即用的自适应 CFG 激活策略。"
     }
   ]
 }
