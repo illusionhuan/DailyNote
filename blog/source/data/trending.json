@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-24T18:04:28.506145+00:00",
+  "updated_at": "2026-12-25T03:53:15.431916+00:00",
   "articles": [
     {
-      "title": "为什么大厂前端出来，在小公司反而干不下去？",
-      "url": "https://juejin.cn/post/7722305708806176806",
+      "title": "Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？",
+      "url": "https://juejin.cn/post/7722741374046846991",
       "source": "juejin",
-      "score": 635,
-      "raw_score": 1512,
-      "comments": 20,
-      "author": "ErpanOmer",
-      "created_at": "",
-      "summary": "大厂高级前端阿远入职小公司四个月后离职，因缺乏基建、流程错位、老板重结果轻规范，揭示大厂与小公司能力模型差异，强调先拿结果换信任再推规范。"
-    },
-    {
-      "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
-      "url": "https://juejin.cn/post/7722404239180300338",
-      "source": "juejin",
-      "score": 598,
-      "raw_score": 988,
-      "comments": 10,
-      "author": "柳杉",
-      "created_at": "",
-      "summary": "本文以我为母校南昌大学共青学院制作的数字校园为例，演示如何把 GPT Astra 6.3、可视化工作流和素材组件 Skill 接入同一个 React 项目，完成从校园资料整理、三维建模到浏览器实时交互"
-    },
-    {
-      "title": "我和 GPT-6.3 Astra 做游戏的两天，从二郎腿到痛哭流涕",
-      "url": "https://juejin.cn/post/7722509086143774770",
-      "source": "juejin",
-      "score": 572,
-      "raw_score": 729,
-      "comments": 5,
-      "author": "Ctrl97",
-      "created_at": "",
-      "summary": "这两天，我和 GPT-6.3 Astra 做了款叫《从废铁开始》的游戏，它的第一个包只有 268 KB，一局 98 秒。 这是一款开出租车的肉鸽游戏。 老葛的公司倒闭了，欠他三个月工资，拿辆破出租车抵"
-    },
-    {
-      "title": "不敢相信，OpenClaw 竟然是今年的事！",
-      "url": "https://juejin.cn/post/7722675179206705187",
-      "source": "juejin",
-      "score": 456,
-      "raw_score": 191,
+      "score": 413,
+      "raw_score": 117,
       "comments": 0,
-      "author": "JavaGuide",
+      "author": "恋猫de小郭",
       "created_at": "",
-      "summary": "你好，我是小 G。 要是有人问我：“前两年大家抢着装的那个小龙虾叫啥来着？” 我估计张口就能答上来：“OpenClaw 啊！” 压根儿都意识不到“前两年”有啥问题。 结果一看，今年 1 月底它才改名叫"
+      "summary": "哈哈哈，最近又有一堆人问我，都 AI 时代了为什么还要用 Flutter？且不说项目 3 个端还是 5 个端的成本，其实就光 Flutter 现在原生能做的这些 3D 效果，还是无缝原生交互的就已经很"
     },
     {
-      "title": "团队用上 AI 半年，加班时长没降反升！",
-      "url": "https://juejin.cn/post/7722742431653740570",
-      "source": "juejin",
-      "score": 409,
-      "raw_score": 112,
-      "comments": 0,
-      "author": "ErpanOmer",
-      "created_at": "",
-      "summary": "通过考勤、需求、代码提交等数据对比，展示团队接入AI后交付量增长58%，但加班、评审时长与返工率同步上升，指出效率提升被排期压缩和需求扩张吞噬，需靠管理分配产能。"
-    },
-    {
-      "title": "忆鸿洋：鸿洋之后 那些停更的博客，和我们还要自己走的 Android 路",
-      "url": "https://juejin.cn/post/7722699410458820608",
-      "source": "juejin",
-      "score": 361,
-      "raw_score": 64,
-      "comments": 1,
-      "author": "潜龙勿用之化骨龙",
-      "created_at": "",
-      "summary": "平安夜前夕，有人回忆前任，我回忆鸿洋 平安夜了。 有人回忆前任，有人准备约会，而我，一个写了十几年 Android 的老程序员，想回忆了一个人：鸿洋。 如果你是十年前左右入行的 Android 开发者"
-    },
-    {
-      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
-      "url": "https://juejin.cn/post/7722734622572003362",
-      "source": "juejin",
-      "score": 306,
-      "raw_score": 34,
-      "comments": 0,
-      "author": "afumu",
-      "created_at": "",
-      "summary": "Claude 5.6 起结构化输出可能永远不符合你的 schema：返 200、照计费、SDK 不重试。4 处必查，附一段现在就能跑的自测。"
-    },
-    {
-      "title": "失业半月谈",
-      "url": "https://juejin.cn/post/7722698251677925391",
+      "title": "很多人学了 Go 这么久，还是没真正搞懂管道",
+      "url": "https://juejin.cn/post/7722795138578169906",
       "source": "juejin",
       "score": 289,
       "raw_score": 28,
       "comments": 0,
-      "author": "野生的码农",
+      "author": "云浪",
       "created_at": "",
-      "summary": "转眼间，距离 12 月 8 日被刀已经半个月了，简单记录下这段时间的生活吧，非要凑齐 50 个字？？"
+      "summary": "如果你刚开始学 Go，大概率会被两个词吓到： goroutine channel 前者听起来像黑魔法，后者看起来像操作系统课程。 其实没那么可怕。 你可以先把 Go 管道（channel） 想象成一条"
     },
     {
-      "title": "OpenFeign 首次调用卡 3 秒？八年老开发扒透 5 个坑，实战优化到 100ms！",
-      "url": "https://juejin.cn/post/7722699410459148288",
+      "title": "和 Personal Agent 聊完之后：AI 时代，我们还需要那么多中间层吗？",
+      "url": "https://juejin.cn/post/7722831957390147625",
       "source": "juejin",
-      "score": 289,
-      "raw_score": 28,
+      "score": 286,
+      "raw_score": 27,
       "comments": 0,
-      "author": "皮皮林551",
+      "author": "前端小小栈",
       "created_at": "",
-      "summary": "开篇：那个让测试妹子抓狂的延迟 一、先看业务场景：哪些时候会栽在 “首次调用” 上？ 二、深扒原因：首次调用的 “成本爆发” 到底藏在哪？ 三、怎么验证这些原因？实测代码 + 日志说话 四、优化实战："
+      "summary": "AI让专用代码变便宜后，中间层可大胆砍掉，真正值钱的是验证契约与判断力：决定什么不能错、什么可以拿掉，仍属人。"
     },
     {
-      "title": "NVIDIA NOCA和Agentic RL的距离-REA硬核拆解",
-      "url": "https://juejin.cn/post/7722699410459279360",
-      "source": "juejin",
-      "score": 282,
-      "raw_score": 26,
-      "comments": 0,
-      "author": "吴佳浩Alben",
-      "created_at": "",
-      "summary": "NVIDIA NOCA和Agentic RL的距离-REA硬核拆解 引言： 最近有点忙，先和筒子们说声抱歉 最近一直在忙工作和开源，断更了一段时间，先和筒子们说声抱歉。 首先恭喜我最近几个月深度参与的"
-    },
-    {
-      "title": "从「三个网关来回切」到「一个列表随便选」——一次完整的 Codex 配置改造复盘",
-      "url": "https://juejin.cn/post/7722675179207426083",
-      "source": "juejin",
-      "score": 279,
-      "raw_score": 25,
-      "comments": 0,
-      "author": "IT小辉同学",
-      "created_at": "",
-      "summary": "从「三个网关来回切」到「一个列表随便选」——一次完整的 Codex 配置改造复盘 一、改造前的状态：能用，但很别扭 原始配置的思路是「一个网关对应一个模型清单」。核心部分大致是这样： 同时在 ~/.c"
-    },
-    {
-      "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面",
-      "url": "https://juejin.cn/post/7722734622571905058",
-      "source": "juejin",
-      "score": 276,
-      "raw_score": 24,
-      "comments": 0,
-      "author": "Flynt",
-      "created_at": "",
-      "summary": "NOCA 一天涨了 2957 颗星。Lite 模式不接模型跑通：命令 57ms 回包，审计库每请求一行，password 字段自动 [redacted]，第二个会话直接被拒。安全控制全在模型外面。"
-    },
-    {
-      "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
-      "url": "https://juejin.cn/post/7722742431655034906",
+      "title": "Claude Code 作者一年前后的 12 条变化：哪些习惯他自己都不用了？（附实测）",
+      "url": "https://juejin.cn/post/7722800244233240576",
       "source": "juejin",
       "score": 272,
       "raw_score": 23,
       "comments": 0,
-      "author": "ENCI",
+      "author": "ZzT",
       "created_at": "",
-      "summary": "AI Coding 的质量瓶颈不是让 AI 写更多代码，而是最小上下文+可判定约束+人写验收。把整份代码库塞进上下文，关键约束会被埋进中间位置被模型遗忘。附 6 类症状对照表与上下文体检脚本。"
+      "summary": "对比 Claude Code 作者年初 13 条与年末 12 条用法，8 类不稳定测试 12 轮实测：写死步骤 6/6 糊弄只修 2/7 根因，只给目标 120/120 全绿且仅贵 3–4 美分。"
     },
     {
-      "title": "写给女儿的圣诞礼物：一棵会回应小手的极光圣诞树",
-      "url": "https://juejin.cn/post/7722675179207458851",
+      "title": "不折腾 BBDown 和本地 Whisper：把 B 站公开课链接直接转成 TXT 笔记与 SRT 字幕的轻量做法",
+      "url": "https://juejin.cn/post/7722793851727691785",
       "source": "juejin",
-      "score": 268,
-      "raw_score": 22,
+      "score": 255,
+      "raw_score": 19,
       "comments": 0,
-      "author": "Mh",
+      "author": "xwchris7",
       "created_at": "",
-      "summary": "圣诞礼物可以装在盒子里，也可以藏在屏幕里。 今年想送给女儿一点不一样的东西：不是买一个摆在床头的圣诞树，而是做一棵她伸出小手就能施魔法的圣诞树。"
+      "summary": "只想把 B 站公开课转成 TXT 笔记或 SRT 字幕，不必先配 BBDown、FFmpeg 和本地 Whisper：粘贴公开链接即可在线出稿，无 CC 字幕也能解析；每账号每月免费 10 分钟。"
     },
     {
-      "title": "前端与设计协作踩坑实录：Canvas/PSD 导出图片偏色与透明边缘黑边根因排查",
-      "url": "https://juejin.cn/post/7722675179207720995",
+      "title": "蛟龙入海 —— Flutter Windows  WebView 与安装升级排查",
+      "url": "https://juejin.cn/post/7722813111992991754",
       "source": "juejin",
-      "score": 229,
-      "raw_score": 14,
+      "score": 246,
+      "raw_score": 17,
       "comments": 0,
-      "author": "图叮AI",
+      "author": "人形打码机",
       "created_at": "",
-      "summary": "做过电商活动页、在线图片编辑器或者设计稿切图上线的同学，大概率都碰过这两个让人头疼的怪现象： 设计师发来的 PSD 切图在 macOS 预览里通透鲜亮，传到网页或者经过 Canvas 二次导出之后，整"
+      "summary": "软件都已经关了，为什么还没办法正常升级？ 没有使用过内嵌 WebView 的应用，为什么提前为它准备了一整套图形资源？"
+    },
+    {
+      "title": "只读 SQL 接进 Agent，8 万字符进了上下文",
+      "url": "https://juejin.cn/post/7722741374047567887",
+      "source": "juejin",
+      "score": 222,
+      "raw_score": 13,
+      "comments": 0,
+      "author": "王中阳讲AI",
+      "created_at": "",
+      "summary": "给 Agent 只读 SQL 不等于安全：实测 14 条语句放行 9 条，整表 8 万字符进上下文，靠白名单加预算兜住。"
+    },
+    {
+      "title": "写完文章还要折腾排版和搬运？我给自己做了个顺手的 Markdown 写作工具",
+      "url": "https://juejin.cn/post/7722872751862906918",
+      "source": "juejin",
+      "score": 222,
+      "raw_score": 13,
+      "comments": 0,
+      "author": "Maic",
+      "created_at": "",
+      "summary": "写技术文章或长文的人，大概都有过类似的瞬间： 花两三个小时把内容写完了，本来觉得可以松一口气，结果真正的体力活才刚开始—— 先要把 Markdown 贴进公众号后台，发现标题层次淡了、代码块换行乱了"
+    },
+    {
+      "title": "Oracle 数据库迁移到金仓数据库：我的八步走法，和几个真正会翻车的地方",
+      "url": "https://juejin.cn/post/7722675179207704611",
+      "source": "juejin",
+      "score": 222,
+      "raw_score": 13,
+      "comments": 0,
+      "author": "鸽芷咕",
+      "created_at": "",
+      "summary": "Oracle 换金仓数据库，这几年我做的项目不算少。工具链成熟，KDMS 一键出评估报告，KDTS 全量搬迁，KFS 在线追平，割接还能双轨运行、一键回退。但项目延期、割接当晚回退的事，我也见过几次。"
+    },
+    {
+      "title": "本地 Agent 跑久了架构长歪怎么办？我拆掉了万能上下文，改成了插件化微内核",
+      "url": "https://juejin.cn/post/7722793738465493002",
+      "source": "juejin",
+      "score": 215,
+      "raw_score": 12,
+      "comments": 0,
+      "author": "忆想不到的晖",
+      "created_at": "",
+      "summary": "做个人本地 Agent 时，最先让我难受的其实不是模型能力不够，而是代码库越写越拧巴。 刚开始这套跑在自己 Mac 上的个人中枢很简单：单一执行引擎（Codex）配一个 QQ 聊天入口，状态全存在本地"
+    },
+    {
+      "title": "fetch 请求成功，解析前先检查响应类型",
+      "url": "https://juejin.cn/post/7722793851727118345",
+      "source": "juejin",
+      "score": 200,
+      "raw_score": 10,
+      "comments": 0,
+      "author": "木雷坞",
+      "created_at": "",
+      "summary": "fetch 收到 200 后，错误的默认值可能把缺字段显示成空列表。用五条模拟请求和三个异常输入测试读取函数，让响应类型错误、解析失败和字段缺失分别报错。"
+    },
+    {
+      "title": "稳定性建设之路：金融客服工作台1v100背后的性能攻坚与架构升级",
+      "url": "https://juejin.cn/post/7722813111996547082",
+      "source": "juejin",
+      "score": 190,
+      "raw_score": 9,
+      "comments": 0,
+      "author": "京东云开发者",
+      "created_at": "",
+      "summary": "一、背景：大促下的效率与稳定性挑战 金融客服工作台是京东面向科技全域金融客服坐席的 Web 前端项目，基于 React / TypeScript 构建，覆盖在线、语音、企微三条核心业务线。经过 6 年"
+    },
+    {
+      "title": "一个外包程序员的 AI 自救实战",
+      "url": "https://juejin.cn/post/7722800244233355264",
+      "source": "juejin",
+      "score": 190,
+      "raw_score": 9,
+      "comments": 0,
+      "author": "沙蒿同学",
+      "created_at": "",
+      "summary": "我是一个驻场外包程序员。被一扇刷不开的玻璃门困住后，我用 AI 把\"喊人开门\"做成了一个三端实时系统。这篇文章不讲概念，完整复盘我从真实窘境到代码落地的每一步判断，你可以照着这套方法，解决自己身边的问"
+    },
+    {
+      "title": "Jackson 2.12.6.1 解析模型输出报 Unrecognized token '好的'：两种修法实测",
+      "url": "https://juejin.cn/post/7722767361112473642",
+      "source": "juejin",
+      "score": 190,
+      "raw_score": 9,
+      "comments": 0,
+      "author": "唐悦玮",
+      "created_at": "",
+      "summary": "模型输出带 ```json 围栏与寒暄时，Jackson 2.12.6.1 报 Unrecognized token '好的'。本机 JDK 25 复现完整报错、^$ 锚定反例，并给出围栏块提取与花括号切片两种修法及真实输出。"
+    },
+    {
+      "title": "订单接口调了一下自己，3 个请求在 1.5 秒后一起超时：连接池不认识「自己人」",
+      "url": "https://juejin.cn/post/7722745755891171382",
+      "source": "juejin",
+      "score": 169,
+      "raw_score": 7,
+      "comments": 0,
+      "author": "GuWenyue",
+      "created_at": "",
+      "summary": "订单接口内部调库存，却和入口共用只有 2 条连接的池子：3 个请求 1.5 秒后一起超时，库存一条日志都没有。本地实测 6 个把连接耗光的写法，附 4 套解法。"
     }
   ]
 }
