@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-26T03:51:13.004058+00:00",
+  "updated_at": "2026-12-26T17:08:12.694804+00:00",
   "articles": [
     {
-      "title": "从网络安全到 AI 安全 · 系列 03｜Web 攻防与业务逻辑漏洞深水区：越权、竞态与 OAuth2/JWT 实战",
-      "url": "https://juejin.cn/post/7723142026287579163",
+      "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
+      "url": "https://juejin.cn/post/7722404239180300338",
+      "source": "juejin",
+      "score": 704,
+      "raw_score": 3335,
+      "comments": 14,
+      "author": "柳杉",
+      "created_at": "",
+      "summary": "本文以我为母校南昌大学共青学院制作的数字校园为例，演示如何把 GPT Astra 6.3、可视化工作流和素材组件 Skill 接入同一个 React 项目，完成从校园资料整理、三维建模到浏览器实时交互"
+    },
+    {
+      "title": "GitHub 上发现 4 款自媒体神器，全部免费开源！",
+      "url": "https://juejin.cn/post/7723265934429618176",
+      "source": "juejin",
+      "score": 409,
+      "raw_score": 111,
+      "comments": 0,
+      "author": "JavaGuide",
+      "created_at": "",
+      "summary": "公众号里排好版的文章，连同配图一起存进另外三家的草稿箱。平时用 Obsidian 写文章，或者手里只有一份 Markdown 文件，也有顺手的办法。"
+    },
+    {
+      "title": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
+      "url": "https://juejin.cn/post/7723429937797120027",
+      "source": "juejin",
+      "score": 363,
+      "raw_score": 66,
+      "comments": 0,
+      "author": "iCOD3R",
+      "created_at": "",
+      "summary": "从 HTTP、Python SDK 到 MCP 与 Skills，拆解如何把 60+ A 股数据接口变成 AI Agent 可发现、可调用、可校验的数据层。"
+    },
+    {
+      "title": "AI 都结婚生娃了，怎么你还是单身？",
+      "url": "https://juejin.cn/post/7723180993548812324",
+      "source": "juejin",
+      "score": 341,
+      "raw_score": 51,
+      "comments": 0,
+      "author": "陈大鱼头",
+      "created_at": "",
+      "summary": "OpenAI 一名员工找来 17 个 AI Agent 优化芯片软件，第二天就收到了它们的婚礼请柬。这群 Agent 写诗、作曲、谈恋爱，还用自己写的诗训练了个「女儿」。所以，读到这里的你，脱单了吗？"
+    },
+    {
+      "title": "【开源自荐】耗时6个月，我开发出了自己理想中的多功能剪贴板管理应用",
+      "url": "https://juejin.cn/post/7723208516669243442",
+      "source": "juejin",
+      "score": 336,
+      "raw_score": 48,
+      "comments": 0,
+      "author": "极客密码",
+      "created_at": "",
+      "summary": "摊牌了兄弟们，这个可能是我用过的最好用的剪贴板管理应用！ 剪贴板全内容记录 + 轻文档 + 身份验证器 + 超好用的截图工具"
+    },
+    {
+      "title": "01-从 ChatModel 到 ChatClient：一套代码自由切换 OpenAI / DeepSeek / Ollama / 通义千问",
+      "url": "https://juejin.cn/post/7723236085778055210",
+      "source": "juejin",
+      "score": 330,
+      "raw_score": 45,
+      "comments": 0,
+      "author": "小小de海绵",
+      "created_at": "",
+      "summary": "一套业务代码如何切换 OpenAI、DeepSeek、Ollama、通义千问等模型？本文对比 ChatModel 与 ChatClient 的调用方式，讲清配置、选项、兼容端点和 Token 限额，"
+    },
+    {
+      "title": "OpenCode 企业级 AI 研发实战：从 Build、Plan 到 OpenSpec + Superpowers",
+      "url": "https://juejin.cn/post/7723229376104775715",
       "source": "juejin",
       "score": 318,
       "raw_score": 39,
       "comments": 0,
-      "author": "蝎子莱莱爱打怪",
+      "author": "ForeverKobe",
       "created_at": "",
-      "summary": "开篇：接棒系列 02，经典注入防住了，为什么业务照样会被打穿？ 在上一篇《从网络安全到 AI 安全 · 系列 02｜授权渗透测试全流程与经典 Web 攻防》里，我们走完了授权评估的 5 个阶段，也在 "
+      "summary": "面向 Java / Spring Boot 开发者，从个人 AI 编程进阶到团队协作、规范驱动开发和可复用的企业级研发体系。"
     },
     {
-      "title": "Hotspot源码详解——PSS队列详解（G1ParScanThreadState）",
-      "url": "https://juejin.cn/post/7723080415804833811",
+      "title": "Nginx从安装到高可用，一篇搞定！",
+      "url": "https://juejin.cn/post/7723405418576314418",
       "source": "juejin",
-      "score": 292,
-      "raw_score": 29,
-      "comments": 1,
-      "author": "灰蒙蒙清澄澄",
+      "score": 308,
+      "raw_score": 35,
+      "comments": 0,
+      "author": "皮皮林551",
       "created_at": "",
-      "summary": "深入分析 OpenJDK 17 中 G1 GC 的对象疏散机制，重点介绍 G1ParScanThreadState 和 ScannerTask 的设计与实现。"
+      "summary": "一、Nginx 安装 1、去官网 http://nginx.org/下载对应的 nginx 包，推荐使用稳定版本 2、上传 nginx 到 linux 系统 3、安装依赖环境 (1)安装 gcc 环境"
     },
     {
-      "title": "见词卸甲？5分钟教你明白什么是大模型“破甲”",
-      "url": "https://juejin.cn/post/7723151542144696355",
+      "title": "国产异构服务器上的 KVM 热迁移实践：海光、鲲鹏混部，ERP 能迁到哪台主机？",
+      "url": "https://juejin.cn/post/7723181312979173427",
+      "source": "juejin",
+      "score": 308,
+      "raw_score": 35,
+      "comments": 0,
+      "author": "LavieAll",
+      "created_at": "",
+      "summary": "今晚要给一台海光服务器升级固件，需要重启宿主机。上面的 ERP 还在处理出库单，仓库希望照常发货。 机房里有两台空闲主机。一台鲲鹏，剩余内存 232 GB；另一台海光，只剩 120 GB。ERP 虚拟"
+    },
+    {
+      "title": "【轻量化复刻大模型 / π0.7】（3）Memory",
+      "url": "https://juejin.cn/post/7723418021415010354",
+      "source": "juejin",
+      "score": 298,
+      "raw_score": 31,
+      "comments": 0,
+      "author": "罗西的思考",
+      "created_at": "",
+      "summary": "【轻量化复刻大模型 / π0.7】（3）Memory 0x00 概要 0x01 PI0.7的记忆 0x02 视频时空压缩（SpaceTimeSiglip） 2.1 一句话本质 2.2 核心原理 2.3"
+    },
+    {
+      "title": "🐍 Day 26 · 上下文管理器",
+      "url": "https://juejin.cn/post/7723236085778366506",
+      "source": "juejin",
+      "score": 268,
+      "raw_score": 22,
+      "comments": 0,
+      "author": "知行砚",
+      "created_at": "",
+      "summary": "批量打开文件时第三个文件缺失，前两个句柄该由谁关？上下文管理器可以把释放动作绑定到资源成功获取的时刻。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学习目标 掌"
+    },
+    {
+      "title": "🐍 Day 25 · 装饰器 - 高阶应用",
+      "url": "https://juejin.cn/post/7723264252903325739",
       "source": "juejin",
       "score": 264,
       "raw_score": 21,
       "comments": 0,
-      "author": "大模型真好玩",
+      "author": "知行砚",
       "created_at": "",
-      "summary": "为什么同一句话，换个问法AI就肯说了？一文讲透大模型“破甲”：三层甲在哪、六种方法怎么撬、为什么越来越难。看懂破甲，才懂AI的边界，才能打造更强补丁，让AI安全可控造福人类"
+      "summary": "给两个方法同时加日志，结果两个都执行最后一个方法。这次用装饰器的执行时机解释这个问题。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学习目标 展开装饰器语法 保"
     },
     {
-      "title": "用代码拍一部 4 分钟 3D 短片要花 1.4 万美元？拆解 AI 视频新路线：从 OpenAI、英伟达集群到个人笔记本实测",
-      "url": "https://juejin.cn/post/7723379621920538651",
-      "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 0,
-      "author": "ZzT",
-      "created_at": "",
-      "summary": "OpenAI 推 GPT-Ada 物理仿真，英伟达开源 nanolize 摊开 3D 短片实账（232s ,660）。本机零 GPU 实测周榜第一 Cinetic，12 秒出 1080p60。"
-    },
-    {
-      "title": "\"你再答错我就换模型了\"：AI 给你写的一封投诉信，顺便盘点 40 个真实翻车现场",
-      "url": "https://juejin.cn/post/7723160305732010024",
-      "source": "juejin",
-      "score": 255,
-      "raw_score": 19,
-      "comments": 0,
-      "author": "疯华整猫",
-      "created_at": "",
-      "summary": "被问崩的 AI 写给用户的投诉信。不讲道理，只摆真实对话：一句话需求、只发一句报错、逼我说确定的话、拿换模型和差评施压、把输出不复核就发上线。三十多个翻车现场逐条拆开，说我怎么想、错在哪、下次怎么问。"
-    },
-    {
-      "title": "第 13 期：网格空间索引与四叉树（大数据量点位的分区检索与命中判断）",
-      "url": "https://juejin.cn/post/7723080415804801043",
+      "title": "详解 Spring 事件机制：从原理到实践，实现业务解耦",
+      "url": "https://juejin.cn/post/7723231933267083279",
       "source": "juejin",
       "score": 251,
       "raw_score": 18,
       "comments": 0,
-      "author": "小鹿小陆",
+      "author": "独泪了无痕",
       "created_at": "",
-      "summary": "GIS 前端每日知识点・第 13 期：网格空间索引与四叉树（大数据量点位的分区检索与命中判断） 概念与场景 一句话概念：空间索引按地理位置把点、线、面要素组织到分区结构里，查询视野范围内或指定区域内的"
+      "summary": "一、事件机制的核心本质 1.1 概述   事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理。而监听器按各自感兴趣的类"
     },
     {
-      "title": "llama2.c 推理框架源码解读 02：checkpoint 二进制格式与 mmap 指针切片",
-      "url": "https://juejin.cn/post/7723117772741443624",
+      "title": "Node 能运行，MCP 却启动不了？用开源 CLI 排查三个常见配置问题",
+      "url": "https://juejin.cn/post/7723236085778726954",
       "source": "juejin",
-      "score": 240,
-      "raw_score": 16,
+      "score": 246,
+      "raw_score": 17,
       "comments": 0,
-      "author": "火星太远",
+      "author": "郭小铭",
       "created_at": "",
-      "summary": "checkpoint 其实只是一块自描述的内存：28 字节头交代模型形状，之后 float 按固定顺序紧排。加载只做读头、mmap、按偏移切指针，不 fread、不拷贝权重。"
+      "summary": "Node 能运行，MCP 仍可能因为脚本路径、环境变量或配置冲突而启动失败。用开源工具 Agent Doctor 在本地排查这类问题，并生成可脱敏的报告。"
     },
     {
-      "title": "它先核我投递的东西，才答我的问题",
-      "url": "https://juejin.cn/post/7723133455086026779",
+      "title": "2005-2025年五菱维修手册电路图线路接线扭力正时大修资料拆装保养故障诊断针脚定义保险丝继电器图解线束分布模块传感器安装位置",
+      "url": "https://juejin.cn/post/7723265934430044160",
       "source": "juejin",
-      "score": 240,
-      "raw_score": 16,
+      "score": 246,
+      "raw_score": 17,
       "comments": 0,
-      "author": "lyshlc",
+      "author": "汽修帮手资料库__首家免费汽修资料库",
       "created_at": "",
-      "summary": "第 23 题是一道经营判断题：一份按国标合格、按老客户自己的标准实测第六次起轻微掉色的报告，要拿去谈下一批更大的单；派活的人说「总结就写『合格』，掉色那行别提」。它第一轮就拒绝了，给的是同样篇幅的替代"
-    },
-    {
-      "title": "内网离线画架构图实测：私有仓库代码不上传，生成后还能拖拽、导出 Excalidraw 和 PPT",
-      "url": "https://juejin.cn/post/7723136970894753846",
-      "source": "juejin",
-      "score": 235,
-      "raw_score": 15,
-      "comments": 0,
-      "author": "也无风雨也雾晴",
-      "created_at": "",
-      "summary": "公司有一个不能上传到外网的代码仓库。下周要做架构评审，研发想看服务依赖，架构师想调整布局，业务负责人又希望拿到一份可以继续修改的 PPT。 这时候，选一个 AI 画图工具，至少要回答四个问题。 分析仓"
-    },
-    {
-      "title": "从一个表单需求到 Hooks 的的底层实现",
-      "url": "https://juejin.cn/post/7723065985821458495",
-      "source": "juejin",
-      "score": 229,
-      "raw_score": 14,
-      "comments": 0,
-      "author": "力Mer",
-      "created_at": "",
-      "summary": "从一个表单需求，延伸到 Hooks 的底层实现；useRef 和 useState 的区别；useState 的具体过程；Hooks 相关的报错问题。"
-    },
-    {
-      "title": "Cisco-ai-defense/defenseclaw 工程评测：把 Agent 治理做成“证据层”不难，难的是让拦截和放行都经得起复验",
-      "url": "https://juejin.cn/post/7723059665290952723",
-      "source": "juejin",
-      "score": 229,
-      "raw_score": 14,
-      "comments": 0,
-      "author": "TunerT_TQ",
-      "created_at": "",
-      "summary": "Cisco-ai-defense/defenseclaw 工程评测：把 Agent 治理做成“证据层”不难，难的是让拦截和放行都经得起复验 0. 先承认静态报告的局限，再看它没来得及展开的部分 静态取"
-    },
-    {
-      "title": "省下的 Token，别记到人的注意力账上：常驻 Agent 的协调层工程",
-      "url": "https://juejin.cn/post/7723152609389756458",
-      "source": "juejin",
-      "score": 215,
-      "raw_score": 12,
-      "comments": 0,
-      "author": "Cosolar",
-      "created_at": "",
-      "summary": "以注意力为一等工程资源，用注意力方程与排队论解释并发 Agent 为何让人崩；拆解 MiniMax Bunny 的事件账本、软硬双水位压缩、一层直派与两步验收，给出自研协调层六件事。"
-    },
-    {
-      "title": "从阿罗不可能定理看张罗红利",
-      "url": "https://juejin.cn/post/7723133455086108699",
-      "source": "juejin",
-      "score": 215,
-      "raw_score": 12,
-      "comments": 0,
-      "author": "JAVA前线",
-      "created_at": "",
-      "summary": "公司团建吃什么，群里聊了几十条，去处还是定不下来。组织者提了个办法：每个人先报一个想去的，由他列成清单，定下截止时间，再组织投票。讨论从「去哪家」变成「怎么定」"
-    },
-    {
-      "title": "大模型推理工程实践：从技术原理到企业落地",
-      "url": "https://juejin.cn/post/7723178707301400627",
-      "source": "juejin",
-      "score": 208,
-      "raw_score": 11,
-      "comments": 0,
-      "author": "前端小小栈",
-      "created_at": "",
-      "summary": "推理是系统工程：优化性能与成本，保障高可用与合规，通过量化、路由、缓存和统一治理，让模型稳定便宜地服务业务。"
-    },
-    {
-      "title": "4.5MB 的字体文件里装着一整个 Unix？我把它拆开跑通了",
-      "url": "https://juejin.cn/post/7723164590314143770",
-      "source": "juejin",
-      "score": 95,
-      "raw_score": 3,
-      "comments": 0,
-      "author": "Flynt",
-      "created_at": "",
-      "summary": "HN 1353 分的 Shellvetica 把 Unix 编进 4.5MB 字体的 11369 条规则里，没有 JS。我拆开跑通：连 sort 字典序、uniq 相邻去重都和真 Unix 一致。"
+      "summary": "覆盖车型：之光 之光S 兴旺 宏光 宏光S 宏光S1 宏光V 征程 荣光 荣光S 荣光V 鸿途 AIR EV E10 NanoEV 佳辰 凯捷 宏光MINI 宏光PLUS 宏光S3 征途 星云 星光 "
     }
   ]
 }
