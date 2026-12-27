@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-27T03:28:15.053745+00:00",
+  "updated_at": "2026-12-27T17:37:47.317392+00:00",
   "articles": [
     {
-      "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
-      "url": "https://juejin.cn/post/7719435503519891471",
+      "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
+      "url": "https://juejin.cn/post/7723487755476549672",
       "source": "juejin",
-      "score": 844,
-      "raw_score": 16672,
-      "comments": 6,
-      "author": "蝎子莱莱爱打怪",
-      "created_at": "",
-      "summary": "Skydive 是 OpenAI 在 2026 年 12 月 14 日发布的新功能，内置在 ChatGPT 的 macOS 桌面端里。你说一句话或者打一行字，它就能看着你的屏幕，替你点鼠标......"
-    },
-    {
-      "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
-      "url": "https://juejin.cn/post/7722404239180300338",
-      "source": "juejin",
-      "score": 713,
-      "raw_score": 3674,
-      "comments": 16,
-      "author": "柳杉",
-      "created_at": "",
-      "summary": "本文以我为母校南昌大学共青学院制作的数字校园为例，演示如何把 GPT Astra 6.3、可视化工作流和素材组件 Skill 接入同一个 React 项目，完成从校园资料整理、三维建模到浏览器实时交互"
-    },
-    {
-      "title": "2026俊劫年总：跳槽、买房、养孩子、转全栈",
-      "url": "https://juejin.cn/post/7721649524662304831",
-      "source": "juejin",
-      "score": 705,
-      "raw_score": 3356,
-      "comments": 33,
-      "author": "俊劫",
-      "created_at": "",
-      "summary": "几件大事：跳槽、买房、孩子2岁、转全栈，等等吧，按照时间线乱写，纯手写，无 AI，放心观看，再期待一下 2027 年"
-    },
-    {
-      "title": "GitHub 上发现 4 款自媒体神器，全部免费开源！",
-      "url": "https://juejin.cn/post/7723265934429618176",
-      "source": "juejin",
-      "score": 445,
-      "raw_score": 169,
+      "score": 407,
+      "raw_score": 109,
       "comments": 1,
-      "author": "JavaGuide",
+      "author": "去伪存真",
       "created_at": "",
-      "summary": "公众号里排好版的文章，连同配图一起存进另外三家的草稿箱。平时用 Obsidian 写文章，或者手里只有一份 Markdown 文件，也有顺手的办法。"
+      "summary": "本文针对AI生成前端“能跑但不好用”的痛点，用幽默风格与正反例对比图解梳理了15条交互设计原则，并将其沉淀为跨框架、跨工具的通用AI Skill与验收清单，帮助开发者高效保证前端交互质量。"
     },
     {
-      "title": "Node 能运行，MCP 却启动不了？用开源 CLI 排查三个常见配置问题",
-      "url": "https://juejin.cn/post/7723236085778726954",
+      "title": "2026 年终总结｜从前端到 AI 全栈，还有一份迟了两年的菜谱",
+      "url": "https://juejin.cn/post/7723510779283292195",
       "source": "juejin",
-      "score": 344,
-      "raw_score": 53,
+      "score": 339,
+      "raw_score": 50,
       "comments": 0,
-      "author": "郭小铭",
+      "author": "开发江鸟",
       "created_at": "",
-      "summary": "Node 能运行，MCP 仍可能因为脚本路径、环境变量或配置冲突而启动失败。用开源工具 Agent Doctor 在本地排查这类问题，并生成可脱敏的报告。"
+      "summary": "今年我从前端转到 AI 全栈，在掘金写了 26 篇文章，还把两年前惦记的菜谱捡了起来。自己搭的五路验稿给小说放了行，三天后，我这个读者却把稿子毙了。"
     },
     {
-      "title": "用 Claude 3D Builds 把想法变成实体物件",
-      "url": "https://juejin.cn/post/7723403609488687139",
+      "title": "AI视频的下一场竞争，可能发生在模型之外",
+      "url": "https://juejin.cn/post/7723616282721157171",
       "source": "juejin",
-      "score": 338,
-      "raw_score": 49,
-      "comments": 0,
-      "author": "掘金安东尼",
-      "created_at": "",
-      "summary": "今天，我们推出 Claude 3D Builds。这是一种新的作品形式（artifact），用来和 Claude 一起设计三维物体。描述你想做的东西，比如定制收纳，或者会自己动起来的玩具，Claude"
-    },
-    {
-      "title": "在 Gemini 平台上用 Harbor 评估沙箱智能体",
-      "url": "https://juejin.cn/post/7723231933267312655",
-      "source": "juejin",
-      "score": 336,
-      "raw_score": 48,
-      "comments": 0,
-      "author": "掘金安东尼",
-      "created_at": "",
-      "summary": "假设你让一个智能体根据 CSV 文件和公司政策规则，审核一份多币种的差旅报销单。它读完文件，运行脚本，保存 report.json，并回复说每一行都核对无误。那么，总额对吗？ 单看最终回复，或者单看轨"
-    },
-    {
-      "title": "详解 Spring 事件机制：从原理到实践，实现业务解耦",
-      "url": "https://juejin.cn/post/7723231933267083279",
-      "source": "juejin",
-      "score": 336,
-      "raw_score": 48,
+      "score": 328,
+      "raw_score": 44,
       "comments": 1,
-      "author": "独泪了无痕",
+      "author": "苍何",
       "created_at": "",
-      "summary": "一、事件机制的核心本质 1.1 概述   事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理。而监听器按各自感兴趣的类"
+      "summary": "大家好，我是苍何。 今年年底，AI 视频模型又迎来了一轮密集更新。 我越来越明显地感受到，模型更新的速度，已经快要超过我积累使用经验的速度了。 从12月7日到16日，短短十天， HappyWan、FL"
     },
     {
-      "title": "如果数据分析智能体能在两次请求之间学习，会怎样？",
-      "url": "https://juejin.cn/post/7723265934430339072",
+      "title": "元宝搜索登顶 AA 榜，腾讯摊牌了！",
+      "url": "https://juejin.cn/post/7723569355498176538",
       "source": "juejin",
       "score": 318,
       "raw_score": 39,
       "comments": 0,
-      "author": "掘金安东尼",
+      "author": "苍何",
       "created_at": "",
-      "summary": "这是迈向能够自我改进的数据分析智能体的第一步。 今年早些时候，我们构建了一个由 Copilot 驱动的数据分析智能体，用来检索数据，让各个团队能够自己动手获取所需的数据和洞察。 我们把这个智能体叫作 "
+      "summary": "大家好，我是苍何。 如果你有关注最近的 AA 榜单，你会发现腾讯又悄悄干了一件大事。 元宝搜索旗舰版在 Artificial Analysis Search Index 的 16 家服务商的 29 款"
     },
     {
-      "title": "jquick-pdf 医疗器械产品合格证实战：七轮评审追问，把卡片版式逼到能用",
-      "url": "https://juejin.cn/post/7723472864703922202",
+      "title": "Java 虚拟线程实战：真正改变的不是速度，而是高并发的写法与容量边界",
+      "url": "https://juejin.cn/post/7723573279244206080",
+      "source": "juejin",
+      "score": 308,
+      "raw_score": 35,
+      "comments": 0,
+      "author": "Rain的Java大神之路",
+      "created_at": "",
+      "summary": "程池从 200 调到 500，吞吐没涨，P99 却先失控；换成虚拟线程后，数据库又可能第一个倒下。问题往往不在那行开关，而在旧模型消失后，没人接住背压。这篇文章从线程模型讲到生产迁移，适合正在被高并发"
+    },
+    {
+      "title": "2026 AI写给我的一封信",
+      "url": "https://juejin.cn/post/7723581620900921395",
+      "source": "juejin",
+      "score": 298,
+      "raw_score": 31,
+      "comments": 0,
+      "author": "代码小学僧",
+      "created_at": "",
+      "summary": "发送如下提示词给你的AI。我发给我比较喜欢用的哈基米gemini,不得不说，哈基米，你这个家伙还是太有人味了😂 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时"
+    },
+    {
+      "title": "别再给每个 Agent 学一套操作了！让 Kona 统一管理",
+      "url": "https://juejin.cn/post/7723616472899633190",
       "source": "juejin",
       "score": 295,
       "raw_score": 30,
       "comments": 0,
-      "author": "泡海椒",
+      "author": "学什么前端",
       "created_at": "",
-      "summary": "jquick-pdf 医疗器械产品合格证实战：七轮评审追问，把卡片版式逼到能用 官网示例： 真实渲染效果预览 先看效果：这一篇咱们要做出什么 大家好，这一篇咱们一起把 医疗器械产品合格证 这份 PDF"
+      "summary": "为了多 Agent 管理的极致操作体验而来：Kona 用一套操作体验统一管理 20+ Coding Agent。"
     },
     {
-      "title": "用 tldraw + Hono + 乐观锁状态机设计开源 AI 创作画布：Berryon 架构实践",
-      "url": "https://juejin.cn/post/7723236085778513962",
+      "title": "微服务十年，MQ 越用越多？从 CAP、最终一致性到 Kafka/RocketMQ/RabbitMQ 收敛实战",
+      "url": "https://juejin.cn/post/7723550381817004032",
+      "source": "juejin",
+      "score": 289,
+      "raw_score": 28,
+      "comments": 0,
+      "author": "Rain的Java大神之路",
+      "created_at": "",
+      "summary": "一个系统拆了十年，线上 6 套 MQ 集群、200 多个 Topic：订单链路怕丢消息，Kafka 一积压就扩容，运维却连哪些 Topic 没人消费都说不清。这篇文章从业务边界、CAP 和最终一致性讲"
+    },
+    {
+      "title": "Elixir Commanded 的 Event Sourcing 边界",
+      "url": "https://juejin.cn/post/7723569355498242074",
       "source": "juejin",
       "score": 286,
       "raw_score": 27,
       "comments": 0,
-      "author": "howell8",
+      "author": "独立开发阿平",
       "created_at": "",
-      "summary": "先展示 4 个真实双画布与 Flow Agent 运行实例，再深入拆解 Berryon 的双运行形态架构、tldraw 空间 Agent 资源引用解耦闭环与 6 态乐观锁异步状态机。"
+      "summary": "我在一个空 Mix 项目里用 Commanded 搭了库存预占的最小例子。跑通后最想写清楚的是它把命令、聚合、事件、投影拆开之后，哪些事它替我管了，哪些业务判断还得自己写。"
     },
     {
-      "title": "训练模型不是把资料丢进去等奇迹",
-      "url": "https://juejin.cn/post/7723498154347347994",
+      "title": "用闲置的 AI 积分，做了一个军事装备展示台",
+      "url": "https://juejin.cn/post/7723621169450631222",
       "source": "juejin",
-      "score": 268,
-      "raw_score": 22,
+      "score": 282,
+      "raw_score": 26,
       "comments": 0,
-      "author": "databook",
+      "author": "修己xj",
       "created_at": "",
-      "summary": "工作里常听到一句话：「我这儿有份数据，你帮我训个模型。」听上去很像把菜丢进锅里，开火等熟就行。 但训练到底在干嘛、数据要先过什么坎、epoch 和学习率这些词又说的是啥，很多人其实没概念。 下面就拿一"
+      "summary": "这是一个「军事爱好者系列展示台」仓库。每个装备一个独立目录，纯静态单页，全部资源本地存放，双击 `index.html` 就能离线浏览。"
     },
     {
-      "title": "中兴 ZXHN E2628 刷 OpenWrt 走通了：串口在哪四个焊盘、引导程序怎么选槽、怎么给自己留退路",
-      "url": "https://juejin.cn/post/7723399333562957878",
+      "title": "2018-2023年威马W6 E5 EX5-Z PRO EX6plus维修手册电路图线路接线拆装扭力故障诊断新能源高压电池维修断电开关驱动电机BMS整车控制器线",
+      "url": "https://juejin.cn/post/7723587974281707560",
       "source": "juejin",
-      "score": 260,
-      "raw_score": 20,
-      "comments": 1,
-      "author": "用户11791048833",
-      "created_at": "",
-      "summary": "中兴 ZXHN E2628 刷 OpenWrt：串口四个焊盘怎么接、引导程序按版本头选槽、版本头为什么必须最后写、备份与回原厂，以及 7 个实测的坑。"
-    },
-    {
-      "title": "Redis 内存管理 | 热 Key 检测与分散",
-      "url": "https://juejin.cn/post/7723229376104398883",
-      "source": "juejin",
-      "score": 246,
-      "raw_score": 17,
-      "comments": 1,
-      "author": "IT规划师",
-      "created_at": "",
-      "summary": "集群整体 CPU 只有 20%，某一个分片却打满 100%；接口 P99 从 8 ms 抬到 900 ms，随后数据库连接池被打穿。运维把分片从 4 个加到 8 个，延迟纹丝不动——压力还留在原来那个"
-    },
-    {
-      "title": "它的答案先报覆盖范围，再报不能数的两项",
-      "url": "https://juejin.cn/post/7723431735726243890",
-      "source": "juejin",
-      "score": 235,
-      "raw_score": 15,
+      "score": 279,
+      "raw_score": 25,
       "comments": 0,
-      "author": "lyshlc",
+      "author": "汽修帮手资料库__首家免费汽修资料库",
       "created_at": "",
-      "summary": "12-24 晚上，我把一份三千多字符的判词切成八段发给一个 AI。它没有直接答题，先回了一段「这次到了什么、没到什么」，然后才答它能答的部分。这段前置声明比我见过的多数完整答案都有用，值得拆开看。 一"
+      "summary": "覆盖车型： 2022年威马EX5Z维修手册和电路图 2022年威马E5电路图 2021年威马W6维修手册和电路图 2021年威马EX5Z维修手册和电路图 2021年威马E5维修手册和电路图 2020年"
+    },
+    {
+      "title": "🐍 Day 28 · 函数式编程",
+      "url": "https://juejin.cn/post/7723619048780677162",
+      "source": "juejin",
+      "score": 276,
+      "raw_score": 24,
+      "comments": 0,
+      "author": "知行砚",
+      "created_at": "",
+      "summary": "批量处理名单时，提取、过滤和计算写在同一循环里会掩盖每一步的输入输出。把步骤拆成小函数，再决定哪些需要惰性执行。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学"
+    },
+    {
+      "title": "2018-2026年蔚来维修手册电路图线路接线拆装扭力故障诊断针脚定义EC6 ES6 ES8 ET7 ET5 EC7 ES7 ET5T ET9 萤火虫线束保险丝",
+      "url": "https://juejin.cn/post/7723587974281789480",
+      "source": "juejin",
+      "score": 272,
+      "raw_score": 23,
+      "comments": 0,
+      "author": "汽修帮手资料库__首家免费汽修资料库",
+      "created_at": "",
+      "summary": "覆盖车型：EC6ES6ES8ET7ET5EC7ES7ET5TET9萤火虫 2026年蔚来萤火虫维修手册和电路图 2026年蔚来ES8维修手册和电路图 2025年蔚来ET9维修手册和电路图 2024年蔚"
+    },
+    {
+      "title": "⏱ rAF 和 rIC：一个抢帧，一个捡漏",
+      "url": "https://juejin.cn/post/7723511332868653110",
+      "source": "juejin",
+      "score": 255,
+      "raw_score": 19,
+      "comments": 0,
+      "author": "PineappleCoder",
+      "created_at": "",
+      "summary": "浏览器什么时候动手改样式、什么时候干活，也是有讲究的。两个调度 API：`requestAnimationFrame`和 `requestIdleCallback`。名字都带 request。"
+    },
+    {
+      "title": "从浏览器多标签到独立桌面端：Electron集成原生图层编辑器与AI智能体桥接实战",
+      "url": "https://juejin.cn/post/7723581620901937203",
+      "source": "juejin",
+      "score": 222,
+      "raw_score": 13,
+      "comments": 0,
+      "author": "图叮AI",
+      "created_at": "",
+      "summary": "做高频图像创作和 AI 修图工具的开发者大多绕不开同一个体验死胡同：网页端确实打开即用，但用户真干起活来，浏览器里同时挂着几十个电商后台、参考素材站和生图标签页，稍微切几个窗口就会出现标签休眠、Web"
     }
   ]
 }
