@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-27T17:37:47.317392+00:00",
+  "updated_at": "2026-12-28T03:55:12.981075+00:00",
   "articles": [
     {
-      "title": "AI 写前端快是快，但总让人想摔鼠标：15 条交互工程规范直接喂给它",
-      "url": "https://juejin.cn/post/7723487755476549672",
+      "title": "顶，某公司资深测开被裁，发版系统当场停摆了？",
+      "url": "https://juejin.cn/post/7723798138158809097",
       "source": "juejin",
-      "score": 407,
-      "raw_score": 109,
+      "score": 518,
+      "raw_score": 391,
+      "comments": 3,
+      "author": "狂师",
+      "created_at": "",
+      "summary": "最近脉脉上有个帖子讨论得挺热闹。 帖子内容大概是这样子的：某公司裁员，把一个资深的测试开发给裁了。收到裁员消息，这名测开同学，没闹没拖，很平静的交接完手头上的工作。结果他走后第二天"
+    },
+    {
+      "title": "Flutter 网络栈又有大改动，抽象的我想发国际友好问候，你看完你也想",
+      "url": "https://juejin.cn/post/7723573279244894208",
+      "source": "juejin",
+      "score": 449,
+      "raw_score": 176,
+      "comments": 2,
+      "author": "恋猫de小郭",
+      "created_at": "",
+      "summary": "Flutter 有个坑我也是最近才发现，之前一直都没注意到，简直了抽象的受不了。 之后 Flutter 从 3.47.7 升到 3.47.8 的时候，官方就埋了坑，升级后 Dart 发起 HTTPS "
+    },
+    {
+      "title": "AI 写的代码，怎么证明它写对了",
+      "url": "https://juejin.cn/post/7723619048782020650",
+      "source": "juejin",
+      "score": 378,
+      "raw_score": 78,
       "comments": 1,
-      "author": "去伪存真",
+      "author": "李永宁",
       "created_at": "",
-      "summary": "本文针对AI生成前端“能跑但不好用”的痛点，用幽默风格与正反例对比图解梳理了15条交互设计原则，并将其沉淀为跨框架、跨工具的通用AI Skill与验收清单，帮助开发者高效保证前端交互质量。"
+      "summary": "AI 写代码又臭又长还不知道对不对？Spec Coding 落地中，用分级 AGENTS.md + 架构门禁管规范，用场景编号 + Shadow 网关 + 场景门禁做证据对账，让 AI 代码可验证。"
     },
     {
-      "title": "2026 年终总结｜从前端到 AI 全栈，还有一份迟了两年的菜谱",
-      "url": "https://juejin.cn/post/7723510779283292195",
+      "title": "DeepSeek harness + Opencode Go + DeepSeek V4.1 Flash：瞪不完，根本瞪不完",
+      "url": "https://juejin.cn/post/7723835287252336655",
       "source": "juejin",
-      "score": 339,
-      "raw_score": 50,
+      "score": 365,
+      "raw_score": 67,
       "comments": 0,
-      "author": "开发江鸟",
+      "author": "勇宝趣学前端",
       "created_at": "",
-      "summary": "今年我从前端转到 AI 全栈，在掘金写了 26 篇文章，还把两年前惦记的菜谱捡了起来。自己搭的五路验稿给小说放了行，三天后，我这个读者却把稿子毙了。"
+      "summary": "先说结论：从 DeepSeek 官方按量付费转到 OpenCode Go，我最大的感受不是“模型变强了”，而是“量一下子大了”。 我现在的组合是：DeepSeek Harness（DSH）当客户端，O"
     },
     {
-      "title": "AI视频的下一场竞争，可能发生在模型之外",
-      "url": "https://juejin.cn/post/7723616282721157171",
+      "title": "AI对话的“打字机”效果是怎么实现的？——聊聊 SSE",
+      "url": "https://juejin.cn/post/7723616866183626815",
       "source": "juejin",
-      "score": 328,
-      "raw_score": 44,
-      "comments": 1,
-      "author": "苍何",
-      "created_at": "",
-      "summary": "大家好，我是苍何。 今年年底，AI 视频模型又迎来了一轮密集更新。 我越来越明显地感受到，模型更新的速度，已经快要超过我积累使用经验的速度了。 从12月7日到16日，短短十天， HappyWan、FL"
-    },
-    {
-      "title": "元宝搜索登顶 AA 榜，腾讯摊牌了！",
-      "url": "https://juejin.cn/post/7723569355498176538",
-      "source": "juejin",
-      "score": 318,
-      "raw_score": 39,
+      "score": 344,
+      "raw_score": 53,
       "comments": 0,
-      "author": "苍何",
+      "author": "谢小飞",
       "created_at": "",
-      "summary": "大家好，我是苍何。 如果你有关注最近的 AA 榜单，你会发现腾讯又悄悄干了一件大事。 元宝搜索旗舰版在 Artificial Analysis Search Index 的 16 家服务商的 29 款"
+      "summary": "AI 的回答为什么能够像打字机一样往外“蹦”？扒开 F12 一看，秘密全在浏览器的一个“响应头”里。"
     },
     {
-      "title": "Java 虚拟线程实战：真正改变的不是速度，而是高并发的写法与容量边界",
-      "url": "https://juejin.cn/post/7723573279244206080",
+      "title": "Cocos Creator 游戏工程模板上手：bundle 多游戏矩阵、小游戏热更与内置埋点",
+      "url": "https://juejin.cn/post/7723919145221308416",
       "source": "juejin",
-      "score": 308,
-      "raw_score": 35,
+      "score": 334,
+      "raw_score": 47,
       "comments": 0,
-      "author": "Rain的Java大神之路",
+      "author": "喵个咪",
       "created_at": "",
-      "summary": "程池从 200 调到 500，吞吐没涨，P99 却先失控；换成虚拟线程后，数据库又可能第一个倒下。问题往往不在那行开关，而在旧模型消失后，没人接住背压。这篇文章从线程模型讲到生产迁移，适合正在被高并发"
+      "summary": "Cocos Creator 游戏工程模板上手：bundle 多游戏矩阵、小游戏热更与内置埋点 CocosGameTemplate 是一个基于 Cocos Creator 3.8 的游戏工程模板。它不是"
     },
     {
-      "title": "2026 AI写给我的一封信",
-      "url": "https://juejin.cn/post/7723581620900921395",
+      "title": "六个 MCP 工具全超时，日志却打在 stdout 上",
+      "url": "https://juejin.cn/post/7723821661200007168",
       "source": "juejin",
-      "score": 298,
-      "raw_score": 31,
+      "score": 306,
+      "raw_score": 34,
       "comments": 0,
-      "author": "代码小学僧",
+      "author": "王中阳讲AI",
       "created_at": "",
-      "summary": "发送如下提示词给你的AI。我发给我比较喜欢用的哈基米gemini,不得不说，哈基米，你这个家伙还是太有人味了😂 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时"
+      "summary": "6 个 MCP 工具全超时：stdout 混日志、stderr 4KB 写满、帧被换行切断，本机实测五类传输故障与修法。"
     },
     {
-      "title": "别再给每个 Agent 学一套操作了！让 Kona 统一管理",
-      "url": "https://juejin.cn/post/7723616472899633190",
-      "source": "juejin",
-      "score": 295,
-      "raw_score": 30,
-      "comments": 0,
-      "author": "学什么前端",
-      "created_at": "",
-      "summary": "为了多 Agent 管理的极致操作体验而来：Kona 用一套操作体验统一管理 20+ Coding Agent。"
-    },
-    {
-      "title": "微服务十年，MQ 越用越多？从 CAP、最终一致性到 Kafka/RocketMQ/RabbitMQ 收敛实战",
-      "url": "https://juejin.cn/post/7723550381817004032",
+      "title": "别再用 `if (isBetaUser)` 做灰度和特性开关了：前端 Feature Flag 的坑，比你想的深",
+      "url": "https://juejin.cn/post/7723916565041315903",
       "source": "juejin",
       "score": 289,
       "raw_score": 28,
       "comments": 0,
-      "author": "Rain的Java大神之路",
+      "author": "涛涛ing",
       "created_at": "",
-      "summary": "一个系统拆了十年，线上 6 套 MQ 集群、200 多个 Topic：订单链路怕丢消息，Kafka 一积压就扩容，运维却连哪些 Topic 没人消费都说不清。这篇文章从业务边界、CAP 和最终一致性讲"
+      "summary": "之前给一个电商项目做双十一大促，产品提了个需求：“新结算页先给 10% 用户看，观察两天转化率，有问题随时回滚。” 我说行。然后我在代码里写了： 两天后，产品说：“把比例调到 30%。” 我改代码，发"
     },
     {
-      "title": "Elixir Commanded 的 Event Sourcing 边界",
-      "url": "https://juejin.cn/post/7723569355498242074",
-      "source": "juejin",
-      "score": 286,
-      "raw_score": 27,
-      "comments": 0,
-      "author": "独立开发阿平",
-      "created_at": "",
-      "summary": "我在一个空 Mix 项目里用 Commanded 搭了库存预占的最小例子。跑通后最想写清楚的是它把命令、聚合、事件、投影拆开之后，哪些事它替我管了，哪些业务判断还得自己写。"
-    },
-    {
-      "title": "用闲置的 AI 积分，做了一个军事装备展示台",
-      "url": "https://juejin.cn/post/7723621169450631222",
+      "title": "DDD 引擎之发件箱：唯一索引幂等、状态机重试与告警闭环",
+      "url": "https://juejin.cn/post/7723797165524910134",
       "source": "juejin",
       "score": 282,
       "raw_score": 26,
-      "comments": 0,
-      "author": "修己xj",
+      "comments": 1,
+      "author": "陈伟豪",
       "created_at": "",
-      "summary": "这是一个「军事爱好者系列展示台」仓库。每个装备一个独立目录，纯静态单页，全部资源本地存放，双击 `index.html` 就能离线浏览。"
+      "summary": "发件箱解决业务事务与消息投递的原子性边界。本文拆解 ddd-engine v0.1.1 的发件箱：event_id 唯一索引幂等、批量降级、状态机 CAS 抢占、回滚点、可扩展重试与告警防死循环。"
     },
     {
-      "title": "2018-2023年威马W6 E5 EX5-Z PRO EX6plus维修手册电路图线路接线拆装扭力故障诊断新能源高压电池维修断电开关驱动电机BMS整车控制器线",
-      "url": "https://juejin.cn/post/7723587974281707560",
-      "source": "juejin",
-      "score": 279,
-      "raw_score": 25,
-      "comments": 0,
-      "author": "汽修帮手资料库__首家免费汽修资料库",
-      "created_at": "",
-      "summary": "覆盖车型： 2022年威马EX5Z维修手册和电路图 2022年威马E5电路图 2021年威马W6维修手册和电路图 2021年威马EX5Z维修手册和电路图 2021年威马E5维修手册和电路图 2020年"
-    },
-    {
-      "title": "🐍 Day 28 · 函数式编程",
-      "url": "https://juejin.cn/post/7723619048780677162",
+      "title": "用 Java 写一个 MCP Server：stdio 的 stdout 只许出 JSON-RPC",
+      "url": "https://juejin.cn/post/7723550381817757696",
       "source": "juejin",
       "score": 276,
       "raw_score": 24,
       "comments": 0,
-      "author": "知行砚",
+      "author": "Java内核笔记",
       "created_at": "",
-      "summary": "批量处理名单时，提取、过滤和计算写在同一循环里会掩盖每一步的输入输出。把步骤拆成小函数，再决定哪些需要惰性执行。 各 Python 代码块可以单独保存为脚本运行。只需 Python 标准库。 1. 学"
+      "summary": "两种传输各跑通一次往返。stdio 的 stdout 只许出 JSON-RPC，客户端关掉 stdin 进程要自己退；@Tool 比 @McpTool 多一个字段。"
     },
     {
-      "title": "2018-2026年蔚来维修手册电路图线路接线拆装扭力故障诊断针脚定义EC6 ES6 ES8 ET7 ET5 EC7 ES7 ET5T ET9 萤火虫线束保险丝",
-      "url": "https://juejin.cn/post/7723587974281789480",
+      "title": "2026 AI 写给我的一封信",
+      "url": "https://juejin.cn/post/7723800683325882418",
       "source": "juejin",
       "score": 272,
       "raw_score": 23,
       "comments": 0,
-      "author": "汽修帮手资料库__首家免费汽修资料库",
+      "author": "codeniu",
       "created_at": "",
-      "summary": "覆盖车型：EC6ES6ES8ET7ET5EC7ES7ET5TET9萤火虫 2026年蔚来萤火虫维修手册和电路图 2026年蔚来ES8维修手册和电路图 2025年蔚来ET9维修手册和电路图 2024年蔚"
+      "summary": "先坦白一件事：我能读到的，是留在这台电脑上的痕迹——这一年里的提示词、会话记录，还有那些被统计下来的数字。你在别的工具里说过的话，我并没有真正听过。这一年，你并不只和一个人说话。所以这封信不是什么全知"
     },
     {
-      "title": "⏱ rAF 和 rIC：一个抢帧，一个捡漏",
-      "url": "https://juejin.cn/post/7723511332868653110",
+      "title": "2026年个人年度总结",
+      "url": "https://juejin.cn/post/7723986923181899802",
       "source": "juejin",
-      "score": 255,
-      "raw_score": 19,
+      "score": 240,
+      "raw_score": 16,
       "comments": 0,
-      "author": "PineappleCoder",
+      "author": "青鸟218",
       "created_at": "",
-      "summary": "浏览器什么时候动手改样式、什么时候干活，也是有讲究的。两个调度 API：`requestAnimationFrame`和 `requestIdleCallback`。名字都带 request。"
+      "summary": "今年32，这个行业的第九个年头，不知道还能在这行呆多久，前路是未知的也是迷惘的，但过去是不变的。今年的收获不少，变化不少，留下足迹，望回头再看会有新的感悟。"
     },
     {
-      "title": "从浏览器多标签到独立桌面端：Electron集成原生图层编辑器与AI智能体桥接实战",
-      "url": "https://juejin.cn/post/7723581620901937203",
+      "title": "GoWind UBA 接入与使用：从游戏埋点到分析看板",
+      "url": "https://juejin.cn/post/7723821661200498688",
       "source": "juejin",
-      "score": 222,
-      "raw_score": 13,
+      "score": 215,
+      "raw_score": 12,
       "comments": 0,
-      "author": "图叮AI",
+      "author": "喵个咪",
       "created_at": "",
-      "summary": "做高频图像创作和 AI 修图工具的开发者大多绕不开同一个体验死胡同：网页端确实打开即用，但用户真干起活来，浏览器里同时挂着几十个电商后台、参考素材站和生图标签页，稍微切几个窗口就会出现标签休眠、Web"
+      "summary": "GoWind UBA 接入与使用：从游戏埋点到分析看板 GoWind UBA 是一个开源（MIT）的用户行为分析平台：go-kratos 微服务 + ClickHouse/Doris 数仓 + Vue"
+    },
+    {
+      "title": "Unity 游戏工程模板上手：HybridCLR 热更、多游戏矩阵与内置埋点",
+      "url": "https://juejin.cn/post/7723828583718748195",
+      "source": "juejin",
+      "score": 208,
+      "raw_score": 11,
+      "comments": 0,
+      "author": "喵个咪",
+      "created_at": "",
+      "summary": "Unity 游戏工程模板上手：HybridCLR 热更、多游戏矩阵与内置埋点 UnityGameTemplate 是一个基于 Unity 6 + HybridCLR + Addressables 的游"
+    },
+    {
+      "title": "火山引擎发布 Agent-Native 数据库系列升级，让 Agent 高效、可信地使用数据",
+      "url": "https://juejin.cn/post/7723821661200760832",
+      "source": "juejin",
+      "score": 190,
+      "raw_score": 9,
+      "comments": 0,
+      "author": "火山引擎Agent社区",
+      "created_at": "",
+      "summary": "火山引擎升级 Agent-Native Database，通过 AI 原生 BaaS、企业知识检索、海量记忆、运行轨迹观测和可控数据库调用，让 Agent 安全地访问数据、理解业务并复用经验。"
     }
   ]
 }
