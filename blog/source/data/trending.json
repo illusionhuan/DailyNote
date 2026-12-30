@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-30T04:11:24.623128+00:00",
+  "updated_at": "2026-12-30T18:52:14.326046+00:00",
   "articles": [
+    {
+      "title": "顶，某公司资深测开被裁，发版系统当场停摆了？",
+      "url": "https://juejin.cn/post/7723798138158809097",
+      "source": "juejin",
+      "score": 727,
+      "raw_score": 4338,
+      "comments": 13,
+      "author": "狂师",
+      "created_at": "",
+      "summary": "最近脉脉上有个帖子讨论得挺热闹。 帖子内容大概是这样子的：某公司裁员，把一个资深的测试开发给裁了。收到裁员消息，这名测开同学，没闹没拖，很平静的交接完手头上的工作。结果他走后第二天"
+    },
+    {
+      "title": "为什么越来越多人用Skydive？",
+      "url": "https://juejin.cn/post/7724197178704986154",
+      "source": "juejin",
+      "score": 665,
+      "raw_score": 2121,
+      "comments": 7,
+      "author": "苏三说技术",
+      "created_at": "",
+      "summary": "大家好，我是苏三，又跟大家见面了。 前言 最近后台收到好几条留言，问的都是同一个东西：Skydive。 有个小伙伴说，他们团队上周开技术分享会，五个人里有三个在聊 Skydive，剩下两个在问“Sky"
+    },
     {
       "title": "Android 18 要改 GC 了，又要整大活了",
       "url": "https://juejin.cn/post/7724631263613108251",
       "source": "juejin",
-      "score": 468,
-      "raw_score": 219,
+      "score": 553,
+      "raw_score": 584,
       "comments": 0,
       "author": "恋猫de小郭",
       "created_at": "",
       "summary": "内存贵了之后，谷歌的骚操作也多了，这次为了给手机省内存，Google 居然打算让一些 App 多用点内存，而且还会是一个默认操作，和 targetsdk 无关。 比如你在 Android 上做了一个信"
     },
     {
-      "title": "Codex 写给我的年终信：你说「我们」的时候，算上我了吗？",
-      "url": "https://juejin.cn/post/7724645915449344015",
+      "title": "受够了给 React 的设计哲学擦屁股？是时候试试 Svelte 5 了",
+      "url": "https://juejin.cn/post/7724707568652271626",
       "source": "juejin",
-      "score": 392,
-      "raw_score": 92,
-      "comments": 0,
-      "author": "不如摸鱼去",
+      "score": 448,
+      "raw_score": 175,
+      "comments": 4,
+      "author": "ssshooter",
       "created_at": "",
-      "summary": "我请 Codex 翻翻今年的聊天记录，给我写一封年终信。它记得我嫌配音太快，也记得我问过，AI 写代码这么快了，我花那么多周末维护一个开源组件库，还有意义吗？"
+      "summary": "受够了 React 的 useEffect 屎山和满屏 Hooks？Svelte 5 用极简直观的编译时响应式彻底告别心智负担，独立项目和小团队强烈推荐！"
     },
     {
-      "title": "skydive平替freefall做UI自动化，快是真的快...",
-      "url": "https://juejin.cn/post/7724673266463588403",
+      "title": "常用AI 编程工具介绍",
+      "url": "https://juejin.cn/post/7724875257610371113",
+      "source": "juejin",
+      "score": 419,
+      "raw_score": 125,
+      "comments": 2,
+      "author": "时光足迹",
+      "created_at": "",
+      "summary": "主要介绍常用的AI编程工具，Copilot、Cursor、Claude、Codex、Gemini、Trae、Qoder、WorkBuddy、DeepSeek"
+    },
+    {
+      "title": "年底了，发布一个年终产品",
+      "url": "https://juejin.cn/post/7724909124698456102",
+      "source": "juejin",
+      "score": 383,
+      "raw_score": 83,
+      "comments": 0,
+      "author": "stormzhangV",
+      "created_at": "",
+      "summary": "年底发布自研 AI 时代工作台 One 公测：基于 Rust + GPU 打造，全平台轻量原生、支持国内外一线 CLI Agent 且无封号风险，纯本地存储、鼠标小白操作，现已免费开放下载。"
+    },
+    {
+      "title": "企业级消息推送架构设计，太强了！",
+      "url": "https://juejin.cn/post/7724947265790640166",
       "source": "juejin",
       "score": 341,
       "raw_score": 51,
       "comments": 0,
-      "author": "狂师",
+      "author": "皮皮林551",
       "created_at": "",
-      "summary": "12月14日，OpenAI为ChatGPT桌面版上线新Agent功能Skydive：实时理解屏幕与语音，直接操控鼠标键盘，响应快17倍。但仅限macOS、需Pro/Business订阅（周限时长）"
+      "summary": "目录 推送能力的演进 第一阶段（模块化）：各自为政、各自封装 第二阶段（框架化）：集成框架 第三阶段（服务化）：推送服务 推送服务在业务系统中的位置 推送服务功能要求 推送非功能性需求（NFR） 推送"
     },
     {
-      "title": "C 盘一夜少了 34 GB、抓包里翻出自家源码：AI Agent 的\"远程操控\"和代码上传，其实是三条不同的链路",
-      "url": "https://juejin.cn/post/7724645915449393167",
+      "title": "生产力跃升之后，新需求在哪里？",
+      "url": "https://juejin.cn/post/7724939270662848522",
       "source": "juejin",
       "score": 341,
       "raw_score": 51,
+      "comments": 0,
+      "author": "掘金酱",
+      "created_at": "",
+      "summary": "2026 JueJinXLab 年度大会在深圳举行，大会开场，字节跳动开发者社区产品运营负责人宋蕴真带来开场致辞，围绕 AI 带来的生产力变革，分享了对当前 AI 产业发展阶段的观察。"
+    },
+    {
+      "title": "22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半",
+      "url": "https://juejin.cn/post/7724967312226730010",
+      "source": "juejin",
+      "score": 330,
+      "raw_score": 45,
       "comments": 1,
-      "author": "疯华整猫",
+      "author": "孟健AI编程",
       "created_at": "",
-      "summary": "AI 自己跑命令、抓包见源码、C 盘爆红，是三件不同的事：模型只写字、本机执行命令；上下文塞片段才能推理，隐私模式不等于不上传。拆解权限闸门、索引缓存与四份拷贝代价，附迁移脚本、排障表和完整治理清单。"
+      "summary": "GitHub 22.4 万星 MIT 开源 Orca 保姆级教程：一个窗口管多家 AI 并行干活不打架，实测 11,066 次智能体、3,159 个 PR，旗舰额度省一大半，手机 5 秒远程改代码。"
     },
     {
-      "title": "抖音一周200万播放：我用 TRAE 在终端养了一只“奶蛙”",
-      "url": "https://juejin.cn/post/7724636605741219850",
+      "title": "2026 年度总结：AI 给我带来压迫、迷茫、无力的一年",
+      "url": "https://juejin.cn/post/7724970283995906075",
       "source": "juejin",
-      "score": 338,
-      "raw_score": 49,
+      "score": 324,
+      "raw_score": 42,
       "comments": 0,
-      "author": "TRAE_ai",
+      "author": "Setsuna_F_Seiei",
       "created_at": "",
-      "summary": "终端是理性的，但写代码的人是感性的。一只奶蛙在命令行里流了一滴眼泪，200 多万人停下来看完了它。工具本身是冷的。你往里面放什么，它就是什么。如果让你选一个角色住进命令行，你会选谁？"
+      "summary": "2026年职场与气温双冷。AI从代码提示跃升为能操作电脑的Agent，重创初级岗位，全面AI化。同行裸辞被裁，公司借AI压榨；技术贬值，学习停滞。年过30前路迷茫，幸无负债有存款，容错率只在一念间。"
     },
     {
-      "title": "Java 线上排障实战：从 jps、jstack 到 JFR，把 CPU 100%、OOM 和死锁一次讲透",
-      "url": "https://juejin.cn/post/7724641920483524627",
+      "title": "我做了个跨境独立站，进价 0.78 美元的手套，结账要 18.99 美元",
+      "url": "https://juejin.cn/post/7724947265790558246",
       "source": "juejin",
-      "score": 338,
-      "raw_score": 49,
+      "score": 315,
+      "raw_score": 38,
       "comments": 0,
-      "author": "Rain的Java大神之路",
+      "author": "航栈",
       "created_at": "",
-      "summary": "凌晨两点，订单服务 CPU 打满、接口超时。真正考验人的不是能背多少 JDK 命令，而是先敲哪条、哪些命令会让故障更重。这篇文章把日常开发命令和线上诊断串成一套 SOP，覆盖 CPU、GC、OOM、死"
+      "summary": "换我买，看到结账页多出来的 6 美元运费，大概会先去别家看看。这 6 美元是我自己写进代码里的。最近我用 Next.js 做了个卖宠物清洁用品的独立站。买家用 PayPal 付款，我再向 CJdrop"
     },
     {
-      "title": "为什么 AI Code Review 的「通过率」不能当质量指标？两台 AI 裁判审 60 个 Diff 分歧过半（附双模型盲审实测）",
-      "url": "https://juejin.cn/post/7724651946582114367",
-      "source": "juejin",
-      "score": 322,
-      "raw_score": 41,
-      "comments": 1,
-      "author": "ZzT",
-      "created_at": "",
-      "summary": "60 份盲审两台 AI 裁判分歧 32 次（81.7% vs 28.3%）。本机 12 份真值 Diff 实测 Gemini 与 Codex：真 Bug 全抓，换裁判通过率腰斩，附门禁模板。"
-    },
-    {
-      "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
-      "url": "https://juejin.cn/post/7724633464372985891",
-      "source": "juejin",
-      "score": 311,
-      "raw_score": 36,
-      "comments": 0,
-      "author": "Baihai_IDP",
-      "created_at": "",
-      "summary": "当 AI 模型能力以指数级速度持续复利跃升，而大众认知与产业落地仍在线性轨道上缓慢推进，2027 年的 AI 行业将迎来怎样的量级突破？这场技术跃迁又会如何重构商业、科学与社会组织的底层运行逻辑？"
-    },
-    {
-      "title": "用 AI 协作搭建 K8s 集群：让工具负责执行，让人负责判断",
-      "url": "https://juejin.cn/post/7724633464373002275",
-      "source": "juejin",
-      "score": 308,
-      "raw_score": 35,
-      "comments": 0,
-      "author": "stark张宇",
-      "created_at": "",
-      "summary": "记录借助 AI 完成 Kubernetes 部署、日志分析、拓扑梳理和故障定位的过程。AI 能显著提升效率，但最终仍需工程师理解原理、验证结果并承担决策责任。"
-    },
-    {
-      "title": "同样的工作，成本高出 5 倍：智能体框架如何悄无声息地破坏提示缓存",
-      "url": "https://juejin.cn/post/7724628187339259940",
+      "title": "vite 开发服务器暴露漏洞",
+      "url": "https://juejin.cn/post/7724927875980869651",
       "source": "juejin",
       "score": 303,
       "raw_score": 33,
-      "comments": 1,
-      "author": "掘金安东尼",
+      "comments": 0,
+      "author": "夕水",
       "created_at": "",
-      "summary": "> ✨ 涂阿燃 · AI Agent 工程师（FDE）· 技术作者 · 社区 KOL · 社会观察，粉丝 5 万+，内容月曝光百万+ > 📚 持续出版多部[技术作品](https://2aran.co"
+      "summary": "Vite 启动的开发服务器（`npm run dev`）有一个**远程代码执行**漏洞。所以**对你的站点访问者没影响**，但**对你自己（开发者）有风险**，还没有修复的赶紧去修复吧。"
     },
     {
-      "title": "Ai基础扫盲",
-      "url": "https://juejin.cn/post/7724669417891954723",
+      "title": "1.3K Star！真正的开源\"导演\"工作台，写脚本、分镜、剪辑一条龙！",
+      "url": "https://juejin.cn/post/7724975450510049343",
       "source": "juejin",
       "score": 301,
       "raw_score": 32,
       "comments": 0,
-      "author": "Haha_bj",
+      "author": "开源星探",
       "created_at": "",
-      "summary": "### 1. 机器学习 ML（Machine Learning） **概念**：是人工智能的一个分支，核心思路不是硬写全部规则，而是让计算机从大量数据里自动学习规律、模式，形成模型，之后用来做预测、分"
+      "summary": "最近 AI 视频生成彻底进入了\"大模型军备竞赛\"阶段。 Seedance、Kling、HappyWan、MiniMax H3、MAGI、Muse……各家模型轮着刷榜，谁都想定义下一代视频生成的标准。 "
     },
     {
-      "title": "它先把「怎么算过」写死，再拿这条尺子量自己",
-      "url": "https://juejin.cn/post/7724632593636032538",
+      "title": "深入浅出 Ponytail - 2: 它解决什么问题？",
+      "url": "https://juejin.cn/post/7724924160876118067",
+      "source": "juejin",
+      "score": 301,
+      "raw_score": 32,
+      "comments": 0,
+      "author": "三金得鑫",
+      "created_at": "",
+      "summary": "AI 写代码为什么总爱过度工程？从用户、模型、上下文三层拆解原因，讲清 Ponytail 的七级决策梯：先理解问题，再停在第一个站得住的梯级。"
+    },
+    {
+      "title": "一座楚墓，三卷帛书，八十年归途",
+      "url": "https://juejin.cn/post/7724967312226877466",
       "source": "juejin",
       "score": 268,
       "raw_score": 22,
       "comments": 0,
-      "author": "lyshlc",
+      "author": "玄魂",
       "created_at": "",
-      "summary": "一个 AI 助手在连续几轮自我复核里做了件不太常见的事：它没有先声明自己做得对不对，而是先把「怎么算过」写成可以拿去对照的条款，再拿条款回头量自己。下面全是它的原话，我只做分段。 ## 一、它先点出自"
-    },
-    {
-      "title": "为 Gemini 增设专门的密码分析防护",
-      "url": "https://juejin.cn/post/7724651946582097983",
-      "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 0,
-      "author": "掘金安东尼",
-      "created_at": "",
-      "summary": "防止有人用 Gemini 破解广泛使用的密码方案 现代密码学支撑着互联网的安全，从私人通信、金融系统，到软件更新和云基础设施，都靠它来保护。不过，密码分析（研究如何攻击密码方案的领域）最近的进展表明，"
-    },
-    {
-      "title": "议题征集丨1.15 广州开发者沙龙，一起聊聊企业级 Agent 的构建与治理实践",
-      "url": "https://juejin.cn/post/7724633464373575715",
-      "source": "juejin",
-      "score": 251,
-      "raw_score": 18,
-      "comments": 0,
-      "author": "阿里云云原生",
-      "created_at": "",
-      "summary": "2027 年 1 月 15 日，「智能体构建与治理——Agent 开源开发者沙龙」广州站将聚焦企业级 Agent 的工程实践。本期沙龙我们将公开征集议题，欢迎企业技术负责人、架构师、平台与应用研发工程"
-    },
-    {
-      "title": "智能体构建与治理——Agent 开源开发者沙龙·北京站精彩回顾 & PPT 下载",
-      "url": "https://juejin.cn/post/7724669417892593699",
-      "source": "juejin",
-      "score": 222,
-      "raw_score": 13,
-      "comments": 0,
-      "author": "阿里云云原生",
-      "created_at": "",
-      "summary": "近日，智能体构建与治理——Agent 开源开发者沙龙·北京站圆满落幕。本场活动吸引了 120+ 名技术从业者深度参与，现场围绕企业智能体的持久运行与多智能体协作展开，涵盖 HiRoute 智能路由、A"
+      "summary": "一只竹箱、一只铁筒和一只旧鞋盒盖，怎样串起三卷帛书的归途？沿着档案与实物线索，回看从长沙出土到三卷团圆的八十年。文中五幅时间图和神话插画为 AI 示意。"
     }
   ]
 }
