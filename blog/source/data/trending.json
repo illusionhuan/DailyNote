@@ -1,170 +1,170 @@
 {
-  "updated_at": "2026-12-31T04:21:59.176434+00:00",
+  "updated_at": "2026-12-31T19:14:34.499157+00:00",
   "articles": [
     {
-      "title": "程序员被裁别先签“个人原因”！从取证、写仲裁申请书到强制执行，一篇讲透 N 与 2N",
-      "url": "https://juejin.cn/post/7725009021103800335",
+      "title": "“我真的好想好想有个女朋友啊”",
+      "url": "https://juejin.cn/post/7724985518815625251",
       "source": "juejin",
-      "score": 408,
-      "raw_score": 110,
-      "comments": 1,
-      "author": "疯华整猫",
+      "score": 567,
+      "raw_score": 688,
+      "comments": 7,
+      "author": "小流苏生",
       "created_at": "",
-      "summary": "程序员被裁别急着签个人原因辞职。本文结合2025年最新司法解释，彻底讲透证据收集、仲裁时效与流程、N与2N算法、申请书模板、自辩质证话术、请律师开销测算、庭前调解防坑与强制执行实操要点，附可运行代码。"
+      "summary": "“好想有个女朋友啊。在冬日的傍晚，一起并肩散步在夕阳下，我偶尔看看地，偶尔看看天，偶尔看看她。浅浅的余晖挂在她通红的脸颊。她双手放在嘴边呼气，然后捧在我脸上，她笑眯眯地看着我，我笑呵呵地看着她……”"
     },
     {
-      "title": "目标检测的王yolo都26了，但是他亲爹早就不管他了？他到底有几个好义父?",
-      "url": "https://juejin.cn/post/7724985518816772131",
+      "title": "外包程序员的第一年副业：我做了 27 个项目，只赚了 2000 多",
+      "url": "https://juejin.cn/post/7725063359649349667",
       "source": "juejin",
-      "score": 358,
-      "raw_score": 62,
+      "score": 557,
+      "raw_score": 611,
+      "comments": 7,
+      "author": "沙蒿同学",
+      "created_at": "",
+      "summary": "一个外包程序员的副业年终总结：没暴富，没逆袭，只有 201 天、27 个项目、639 块闲鱼财报，和一堆不知道有没有用的尝试。"
+    },
+    {
+      "title": "货拉拉MOSS-基于Harness在数据开发AI Agent的落地实践",
+      "url": "https://juejin.cn/post/7725286089095053352",
+      "source": "juejin",
+      "score": 389,
+      "raw_score": 89,
       "comments": 0,
-      "author": "半刻维度",
+      "author": "货拉拉技术",
       "created_at": "",
-      "summary": "先看一眼啥叫目标检测。 目标检测这把交椅，换了好几茬人。 版本号从1干到26，新的一定比老的吗。 先看全家福。 开山那几代，先把路趟出来 2015年，华盛顿大学。 Redmon整出初代YOLO。 别人"
+      "summary": "本文以数据开发 AI Agent MOSS 为背景，分享 Harness 工程落地：以「项目—任务」模型串联 8 阶段、6 闸门、4 编排，用证据链与前置校验保障可信交付，并探讨人机边界、规范强制力与"
     },
     {
-      "title": "Spring AI 2.1.1 一口气修了 3 个高危 CVE：我在本地把 MCP 端点打出了 OOM，升级后直接 413",
-      "url": "https://juejin.cn/post/7725061498124812315",
+      "title": "是 AI 的一年，不是我的一年 | 2026 年终总结",
+      "url": "https://juejin.cn/post/7725323486566531108",
+      "source": "juejin",
+      "score": 361,
+      "raw_score": 64,
+      "comments": 0,
+      "author": "pany",
+      "created_at": "",
+      "summary": "在写这篇文章前，我试着努力回忆了一下距离上一次发行业&技术相关的文章是多久，我总觉得是很久很久以前，总觉得肯定是古法时代做的事，起码也有一两年了吧？但实际上只是五个月前"
+    },
+    {
+      "title": "因为剪切板开始收费，我开发并开源了免费剪切板",
+      "url": "https://juejin.cn/post/7725286959540011059",
+      "source": "juejin",
+      "score": 348,
+      "raw_score": 55,
+      "comments": 0,
+      "author": "方圆想当图灵",
+      "created_at": "",
+      "summary": "最近做了一件比较有意思的事情，因为最近一直在使用的 Mac 剪贴板工具 Clipen 开始收费，而且价格很高（14 美元），为了省下这笔小钱并将 Codex 额度用光，我便基于另外一款开源的剪贴板工具"
+    },
+    {
+      "title": "如何教你的 Agent 画高级条漫",
+      "url": "https://juejin.cn/post/7725317486623539250",
+      "source": "juejin",
+      "score": 318,
+      "raw_score": 39,
+      "comments": 0,
+      "author": "小酒星小杜",
+      "created_at": "",
+      "summary": "最近一周跟 Agent 跑了 60 多轮实验死磕手机条漫。没微调生图底模，从 3 分插画硬拼到拆解 12 种题材空间叙事、用本地脚本卡死草稿滑读与审稿门禁，把动作戏拉到了 8.5 分。"
+    },
+    {
+      "title": "Agent 架构设计的两大难题：不确定性与复杂性",
+      "url": "https://juejin.cn/post/7725299278420164635",
+      "source": "juejin",
+      "score": 315,
+      "raw_score": 38,
+      "comments": 0,
+      "author": "hpoenixf",
+      "created_at": "",
+      "summary": "从一个电子的落点讲到一份不该推送的日报。用八条架构原则，追究模型可以自由选择什么、谁能兑现用户的约定，以及多加一道保护何时反而会帮倒忙。"
+    },
+    {
+      "title": "为什么给 Agent 更多工具，却希望它做更少的决定？",
+      "url": "https://juejin.cn/post/7725346378768220187",
+      "source": "juejin",
+      "score": 313,
+      "raw_score": 37,
+      "comments": 0,
+      "author": "hpoenixf",
+      "created_at": "",
+      "summary": "两种改法都把四条提醒减到两条，留下的时刻却完全错开。从盯盘回放到工具设计，用控制论解释怎样把重复判断交给程序，又给系统留够纠错的余地。"
+    },
+    {
+      "title": "10 天 7K Star！又一款热门的 OpenAI Skydive 的开源替代品！仅 15MB！",
+      "url": "https://juejin.cn/post/7725342908622356534",
+      "source": "juejin",
+      "score": 311,
+      "raw_score": 36,
+      "comments": 0,
+      "author": "开源星探",
+      "created_at": "",
+      "summary": "最近一个月，GitHub 上最炸的一条产品线，是 OpenAI 的 Skydive——那个让 ChatGPT 直接\"盯着你的屏幕、替你点鼠标\"的桌面 Agent。 Demo 视频出来那天，朋友圈几乎"
+    },
+    {
+      "title": "家庭账本不是流水相加：怎样让 Agent 做可信的现金流盘点",
+      "url": "https://juejin.cn/post/7725317486623572018",
+      "source": "juejin",
+      "score": 306,
+      "raw_score": 34,
+      "comments": 0,
+      "author": "hpoenixf",
+      "created_at": "",
+      "summary": "家庭财务的难点不是增加一张表，而是区分真实收支、计划、内部转账和债务偿还。由公开 Fundlix 月度事实与审阅模块出发，解释储蓄率、版本、完整性及权限的工程设计。"
+    },
+    {
+      "title": "Android 17 硬件加速渲染(1)创建",
+      "url": "https://juejin.cn/post/7725342908622110774",
+      "source": "juejin",
+      "score": 306,
+      "raw_score": 34,
+      "comments": 0,
+      "author": "大胃粥",
+      "created_at": "",
+      "summary": "本文梳理 Android HWUI 硬件加速渲染初始化流程：从 ViewRootImpl 开启硬件加速，到创建 ThreadedRenderer、RootRenderNode、RenderProxy"
+    },
+    {
+      "title": "Chrome 扩展直连桌面端与 PS 实战：MV3 跨进程桥接、二进制直传与安全边界",
+      "url": "https://juejin.cn/post/7725285847298686976",
+      "source": "juejin",
+      "score": 303,
+      "raw_score": 33,
+      "comments": 0,
+      "author": "图叮AI",
+      "created_at": "",
+      "summary": "做设计师效率工具时，经常会遇到一个典型的跨进程协作场景：用户在 Chrome 浏览器里刷到一张高清参考图，希望点一下扩展按钮，图片就直接落进本机正在运行的 Photoshop 或桌面设计客户端画板里，"
+    },
+    {
+      "title": "从合并 PR 到生产上线：Fundlix 的 AI 自动化部署与运维全景",
+      "url": "https://juejin.cn/post/7725317486623588402",
+      "source": "juejin",
+      "score": 292,
+      "raw_score": 29,
+      "comments": 0,
+      "author": "hpoenixf",
+      "created_at": "",
+      "summary": "Fundlix 怎样把同一份包交给下载者和线上服务？从一份晨报出发，看懂候选验收、主机切换、邮件送达和故障恢复各自需要的证据。"
+    },
+    {
+      "title": "2026年跨年日记：我的这篇文章，是从26年开始裂变生长的",
+      "url": "https://juejin.cn/post/7725309403390623787",
       "source": "juejin",
       "score": 282,
       "raw_score": 26,
       "comments": 0,
-      "author": "程序员欣宸",
+      "author": "字节逆旅",
       "created_at": "",
-      "summary": "当前线上使用 Spring AI 2.1.0 或 2.0.x 对外暴露 WebMVC MCP 端点的项目，正面临一个现实问题：2026-12-17 Spring 官方连续发布 CVE-2026-594"
+      "summary": "马上就是2027了，我刚加完班。现在是2026年23点25分，我正坐在家里的办公桌前，准备敲一篇跨年日记。如果这时候窗外飘着2026的雪就更好了，这样当零点到来时，从天上落下的雪就是从去年送来的礼物。"
     },
     {
-      "title": "Agent 点错按钮，多半不是模型看不清",
-      "url": "https://juejin.cn/post/7724985518816854051",
-      "source": "juejin",
-      "score": 272,
-      "raw_score": 23,
-      "comments": 1,
-      "author": "王中阳讲AI",
-      "created_at": "",
-      "summary": "点击成功不等于点对：四组本地实测拆开序号、坐标、遮挡、状态四类漂移，给出前置、命中、后置三关校验与代价。"
-    },
-    {
-      "title": "TEA 架构与实践：用持久脚本运行时和 Markdown 图谱重构移动端 AI 测试",
-      "url": "https://juejin.cn/post/7725032982894411810",
-      "source": "juejin",
-      "score": 268,
-      "raw_score": 22,
-      "comments": 0,
-      "author": "晴天小庭",
-      "created_at": "",
-      "summary": "开源移动端 AI 测试框架 TEA 架构解析：以 4 个 MCP 工具与持久脚本沙箱，把确定步骤交给代码、意外现场交回模型决策，并用 Markdown 图谱沉淀测试证据与长期记忆。"
-    },
-    {
-      "title": "验收全绿，页面空白：给 AI Agent 加提醒为什么没用",
-      "url": "https://juejin.cn/post/7724985308610248730",
-      "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 1,
-      "author": "樊小肆",
-      "created_at": "",
-      "summary": "AI Agent 换了模型后调研收不住，加提醒没用，改结构才管用；过程指标全过，一查产物，13 跑只有 2 跑能直接用。两处改动：让方案落进文件，给验收表加上产物检查。"
-    },
-    {
-      "title": "一个人把直播功能做出来：Agora   推拉流、实时聊天、打赏触发任务",
-      "url": "https://juejin.cn/post/7724939270663127050",
-      "source": "juejin",
-      "score": 264,
-      "raw_score": 21,
-      "comments": 0,
-      "author": "光星",
-      "created_at": "",
-      "summary": "Agora RTC 做音视频，Agora Chat 做聊天和状态同步，Express 服务端负责打赏与直播生命周期，覆盖开播、观看、聊天和打赏的完整链路"
-    },
-    {
-      "title": "AI 把测试改绿之后，判据被改软了",
-      "url": "https://juejin.cn/post/7724975450510786623",
+      "title": "从被裁前端到重做桌面 AI 管家：Agent 开发连载（01）｜模型之外的那层 Harness",
+      "url": "https://juejin.cn/post/7725308639753928738",
       "source": "juejin",
       "score": 246,
       "raw_score": 17,
-      "comments": 1,
-      "author": "不要试图纠正别人",
-      "created_at": "",
-      "summary": "热榜文说 AI 自修测试会悄悄放松断言，却没量代价。两套覆盖率 100% 的测试跑 12 个变异：弱断言只抓到 1 个。附断言审计与变异抽检代码。"
-    },
-    {
-      "title": "从传统 CLI 到 Agent-Native CLI：五大问题、六项能力与社区现状",
-      "url": "https://juejin.cn/post/7725054417531322409",
-      "source": "juejin",
-      "score": 229,
-      "raw_score": 14,
-      "comments": 1,
-      "author": "前端小小栈",
-      "created_at": "",
-      "summary": "传统CLI面向人类，Agent调用易遇结果语义不清、交互阻塞等问题。Agent-Native CLI需具备结构化输出、语义化错误码、非交互执行等六项能力。"
-    },
-    {
-      "title": "[HarmonyOS][闵吉]两个课程 ID 明明差 1，为什么 JSON 解析完却相等？",
-      "url": "https://juejin.cn/post/7724923193304285219",
-      "source": "juejin",
-      "score": 208,
-      "raw_score": 11,
-      "comments": 1,
-      "author": "闵吉",
-      "created_at": "",
-      "summary": "两门课的进度怎么串到一起了？从一对相邻整数追到第一次 JSON 解析，看看 ArkTS 里的 BigIntMode 和字符串 ID 分别解决了什么问题。"
-    },
-    {
-      "title": "从网络安全到 AI 安全 · 系列 04｜Nginx 网关安全加固：5 大配置坑、CC 限流与 TLS 1.3 实战",
-      "url": "https://juejin.cn/post/7725048846205059081",
-      "source": "juejin",
-      "score": 200,
-      "raw_score": 10,
       "comments": 0,
-      "author": "蝎子莱莱爱打怪",
+      "author": "ai_coder_小村儿",
       "created_at": "",
-      "summary": "前面两篇聊了经典 Web 注入和后端业务逻辑，但线上不少安全事故根本没走到 Java 代码那一层，在最外层的 **Nginx 入口网关** 就已经穿了。"
-    },
-    {
-      "title": "从 SSE 到 RAG 再到 MCP：BookHub AI 阅读助手的全链路实践",
-      "url": "https://juejin.cn/post/7724997962058285096",
-      "source": "juejin",
-      "score": 190,
-      "raw_score": 9,
-      "comments": 0,
-      "author": "约翰_麦卡岩",
-      "created_at": "",
-      "summary": "BookHub AI 阅读助手全链路：SSE 流式对话、pgvector RAG 章节检索、MCP 工具调用与模型降级实践。"
-    },
-    {
-      "title": "上次用 OpenClaw，这次用 Codex，我又把个人网站重做了一遍",
-      "url": "https://juejin.cn/post/7725010225564418098",
-      "source": "juejin",
-      "score": 180,
-      "raw_score": 8,
-      "comments": 0,
-      "author": "Ferries",
-      "created_at": "",
-      "summary": "9 个月前，我用 OpenClaw 搭建了自己的第一个个人网站。这次，我决定用 Codex 彻底重构。从页面设计、Next.js、Spring Boot、MySQL 到 Docker 部署，再到迁移"
-    },
-    {
-      "title": "Rspack 2.4 发布：新的一年，少一点等待",
-      "url": "https://juejin.cn/post/7725054417531600937",
-      "source": "juejin",
-      "score": 139,
-      "raw_score": 5,
-      "comments": 0,
-      "author": "WebInfra",
-      "created_at": "",
-      "summary": "Rspack 2.4 现已发布！本次更新带来了显著的性能提升，优化了产物体积，以及让 HMR 开发体验更加稳定可靠，并引入了一些新特性。"
-    },
-    {
-      "title": "音频与视频播放：AVPlayer 的状态机你按对了吗",
-      "url": "https://juejin.cn/post/7725009021103472655",
-      "source": "juejin",
-      "score": 139,
-      "raw_score": 5,
-      "comments": 0,
-      "author": "ovenslove",
-      "created_at": "",
-      "summary": "AVPlayer 九态状态机、url/fd 两种设源、XComponent 出画面、事件监听与七个高频坑。"
+      "summary": "好久没在掘金更新了。前阵子公司业务一直很忙，直到 2026 年 12 月 7 日，人事找我聊了一下，拿到了裁员通知。 干了好几年前端，突然停下来那两天，逛技术社区其实挺容易心慌的。满屏都是新模..."
     }
   ]
 }
